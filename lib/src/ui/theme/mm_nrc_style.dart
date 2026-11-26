@@ -2,6 +2,7 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 import '../../core/mm_nrc_locale.dart';
+import 'mm_nrc_label_placement.dart';
 import 'mm_nrc_platform.dart';
 import 'mm_nrc_theme.dart';
 import 'mm_nrc_theme_data.dart';
@@ -26,6 +27,7 @@ class MmNrcStyle {
   const MmNrcStyle({
     required this.platform,
     required this.locale,
+    required this.labelPlacement,
     required this.brightness,
     required this.primaryColor,
     required this.errorColor,
@@ -63,9 +65,21 @@ class MmNrcStyle {
       theme.platform,
     );
     final locale = data.locale ?? _localeOf(context);
-    return platform == MmNrcPlatform.cupertino
+    final style = platform == MmNrcPlatform.cupertino
         ? _cupertino(context, data, locale)
         : _material(theme, data, locale);
+    final placement = switch (data.labelPlacement ?? MmNrcLabelPlacement.auto) {
+      MmNrcLabelPlacement.auto =>
+        locale == MmNrcLocale.myanmar
+            ? MmNrcLabelPlacement.above
+            : MmNrcLabelPlacement.floating,
+      final explicit => explicit,
+    };
+    return style._withPlacement(
+      platform == MmNrcPlatform.cupertino
+          ? MmNrcLabelPlacement.above
+          : placement,
+    );
   }
 
   static MmNrcLocale _localeOf(BuildContext context) =>
@@ -93,6 +107,7 @@ class MmNrcStyle {
     return MmNrcStyle(
       platform: MmNrcPlatform.material,
       locale: locale,
+      labelPlacement: MmNrcLabelPlacement.floating,
       brightness: theme.brightness,
       primaryColor: data.primaryColor ?? scheme.primary,
       errorColor: error,
@@ -142,6 +157,7 @@ class MmNrcStyle {
     return MmNrcStyle(
       platform: MmNrcPlatform.cupertino,
       locale: locale,
+      labelPlacement: MmNrcLabelPlacement.floating,
       brightness: CupertinoTheme.brightnessOf(context),
       primaryColor: data.primaryColor ?? resolve(theme.primaryColor),
       errorColor: error,
@@ -178,6 +194,37 @@ class MmNrcStyle {
 
   /// Language for labels, messages and names.
   final MmNrcLocale locale;
+
+  /// Where fields show labels: [MmNrcLabelPlacement.floating] or
+  /// [MmNrcLabelPlacement.above], never `auto`. Always `above` for
+  /// Cupertino.
+  final MmNrcLabelPlacement labelPlacement;
+
+  /// Whether labels go above fields rather than inside them.
+  bool get labelsAbove => labelPlacement == MmNrcLabelPlacement.above;
+
+  MmNrcStyle _withPlacement(MmNrcLabelPlacement placement) => MmNrcStyle(
+    platform: platform,
+    locale: locale,
+    labelPlacement: placement,
+    brightness: brightness,
+    primaryColor: primaryColor,
+    errorColor: errorColor,
+    foregroundColor: foregroundColor,
+    backgroundColor: backgroundColor,
+    fillColor: fillColor,
+    borderColor: borderColor,
+    disabledColor: disabledColor,
+    borderRadius: borderRadius,
+    spacing: spacing,
+    filled: filled,
+    density: density,
+    textStyle: textStyle,
+    labelStyle: labelStyle,
+    hintStyle: hintStyle,
+    itemTextStyle: itemTextStyle,
+    errorStyle: errorStyle,
+  );
 
   /// Light or dark, from the app theme.
   final Brightness brightness;

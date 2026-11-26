@@ -123,6 +123,16 @@ class ControlsPanel extends StatelessWidget {
             ],
           ),
         ),
+        section('Labels (Material)'),
+        segmented(
+          const {
+            MmNrcLabelPlacement.auto: 'Auto',
+            MmNrcLabelPlacement.floating: 'Floating',
+            MmNrcLabelPlacement.above: 'Above',
+          },
+          s.labelPlacement,
+          (v) => onChanged(s.copyWith(labelPlacement: v)),
+        ),
         section('State'),
         SwitchListTile(
           title: const Text('Show errors'),

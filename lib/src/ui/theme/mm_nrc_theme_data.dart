@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../../core/mm_nrc_locale.dart';
+import 'mm_nrc_label_placement.dart';
 import 'mm_nrc_platform.dart';
 
 /// Customization for NRC widgets.
@@ -25,6 +26,7 @@ class MmNrcThemeData extends ThemeExtension<MmNrcThemeData>
   const MmNrcThemeData({
     this.platform,
     this.locale,
+    this.labelPlacement,
     this.primaryColor,
     this.errorColor,
     this.fillColor,
@@ -46,6 +48,10 @@ class MmNrcThemeData extends ThemeExtension<MmNrcThemeData>
   /// Language for labels, messages and names. Defaults to Myanmar when the
   /// app locale's language is `my`, otherwise English.
   final MmNrcLocale? locale;
+
+  /// Where Material fields show labels. Defaults to
+  /// [MmNrcLabelPlacement.auto]: above for Myanmar, floating otherwise.
+  final MmNrcLabelPlacement? labelPlacement;
 
   /// Accent for focus, selection and active states.
   final Color? primaryColor;
@@ -91,6 +97,7 @@ class MmNrcThemeData extends ThemeExtension<MmNrcThemeData>
   MmNrcThemeData copyWith({
     MmNrcPlatform? platform,
     MmNrcLocale? locale,
+    MmNrcLabelPlacement? labelPlacement,
     Color? primaryColor,
     Color? errorColor,
     Color? fillColor,
@@ -108,6 +115,7 @@ class MmNrcThemeData extends ThemeExtension<MmNrcThemeData>
     return MmNrcThemeData(
       platform: platform ?? this.platform,
       locale: locale ?? this.locale,
+      labelPlacement: labelPlacement ?? this.labelPlacement,
       primaryColor: primaryColor ?? this.primaryColor,
       errorColor: errorColor ?? this.errorColor,
       fillColor: fillColor ?? this.fillColor,
@@ -133,6 +141,7 @@ class MmNrcThemeData extends ThemeExtension<MmNrcThemeData>
     return copyWith(
       platform: other.platform,
       locale: other.locale,
+      labelPlacement: other.labelPlacement,
       primaryColor: other.primaryColor,
       errorColor: other.errorColor,
       fillColor: other.fillColor,
@@ -157,6 +166,7 @@ class MmNrcThemeData extends ThemeExtension<MmNrcThemeData>
     return MmNrcThemeData(
       platform: pick(platform, other.platform),
       locale: pick(locale, other.locale),
+      labelPlacement: pick(labelPlacement, other.labelPlacement),
       primaryColor: Color.lerp(primaryColor, other.primaryColor, t),
       errorColor: Color.lerp(errorColor, other.errorColor, t),
       fillColor: Color.lerp(fillColor, other.fillColor, t),
@@ -181,6 +191,7 @@ class MmNrcThemeData extends ThemeExtension<MmNrcThemeData>
     return other is MmNrcThemeData &&
         other.platform == platform &&
         other.locale == locale &&
+        other.labelPlacement == labelPlacement &&
         other.primaryColor == primaryColor &&
         other.errorColor == errorColor &&
         other.fillColor == fillColor &&
@@ -200,6 +211,7 @@ class MmNrcThemeData extends ThemeExtension<MmNrcThemeData>
   int get hashCode => Object.hash(
     platform,
     locale,
+    labelPlacement,
     primaryColor,
     errorColor,
     fillColor,
@@ -223,6 +235,13 @@ class MmNrcThemeData extends ThemeExtension<MmNrcThemeData>
         EnumProperty<MmNrcPlatform>('platform', platform, defaultValue: null),
       )
       ..add(EnumProperty<MmNrcLocale>('locale', locale, defaultValue: null))
+      ..add(
+        EnumProperty<MmNrcLabelPlacement>(
+          'labelPlacement',
+          labelPlacement,
+          defaultValue: null,
+        ),
+      )
       ..add(ColorProperty('primaryColor', primaryColor, defaultValue: null))
       ..add(ColorProperty('errorColor', errorColor, defaultValue: null))
       ..add(ColorProperty('fillColor', fillColor, defaultValue: null))

@@ -10,6 +10,7 @@
 library;
 
 export 'mm_nrc.dart';
+export 'src/ui/theme/mm_nrc_label_placement.dart';
 export 'src/ui/theme/mm_nrc_platform.dart';
 export 'src/ui/theme/mm_nrc_style.dart';
 export 'src/ui/theme/mm_nrc_theme.dart';

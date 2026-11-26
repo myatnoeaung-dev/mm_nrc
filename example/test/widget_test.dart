@@ -28,6 +28,7 @@ void main() {
       filled: true,
       density: VisualDensity.compact,
       themeMode: ThemeMode.dark,
+      labelPlacement: MmNrcLabelPlacement.above,
     );
     final code = settings.themeCode;
     for (final part in [
@@ -38,6 +39,7 @@ void main() {
       'filled: true',
       'VisualDensity.compact',
       'ThemeMode.dark',
+      'MmNrcLabelPlacement.above',
     ]) {
       expect(code, contains(part));
     }

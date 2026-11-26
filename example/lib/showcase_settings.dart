@@ -12,6 +12,7 @@ class ShowcaseSettings {
     this.seedColor = Colors.indigo,
     this.borderRadius = 12,
     this.filled = false,
+    this.labelPlacement = MmNrcLabelPlacement.auto,
     this.density = VisualDensity.standard,
     this.showErrors = false,
     this.enabled = true,
@@ -43,6 +44,7 @@ class ShowcaseSettings {
   final Color seedColor;
   final double borderRadius;
   final bool filled;
+  final MmNrcLabelPlacement labelPlacement;
   final VisualDensity density;
   final bool showErrors;
   final bool enabled;
@@ -53,6 +55,7 @@ class ShowcaseSettings {
     borderRadius: borderRadius,
     filled: filled,
     density: density,
+    labelPlacement: labelPlacement,
   );
 
   ThemeData theme(Brightness brightness) => ThemeData(
@@ -71,6 +74,7 @@ class ShowcaseSettings {
     Color? seedColor,
     double? borderRadius,
     bool? filled,
+    MmNrcLabelPlacement? labelPlacement,
     VisualDensity? density,
     bool? showErrors,
     bool? enabled,
@@ -84,6 +88,7 @@ class ShowcaseSettings {
       seedColor: seedColor ?? this.seedColor,
       borderRadius: borderRadius ?? this.borderRadius,
       filled: filled ?? this.filled,
+      labelPlacement: labelPlacement ?? this.labelPlacement,
       density: density ?? this.density,
       showErrors: showErrors ?? this.showErrors,
       enabled: enabled ?? this.enabled,
@@ -119,6 +124,7 @@ MaterialApp(
       borderRadius: ${borderRadius.round()},
       filled: $filled,
       density: VisualDensity.$densityName,
+      labelPlacement: MmNrcLabelPlacement.${labelPlacement.name},
     ),
     child: const MyHomePage(),
   ),

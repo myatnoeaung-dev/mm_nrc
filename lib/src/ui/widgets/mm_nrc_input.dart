@@ -226,7 +226,8 @@ class _MmNrcInputState extends State<MmNrcInput> {
           onPressed: _clear,
         ),
     ];
-    return TextField(
+    final label = widget.decoration.labelText ?? l10n.numberLabel;
+    final field = TextField(
       controller: _controller,
       focusNode: _focusNode,
       enabled: widget.enabled,
@@ -242,13 +243,21 @@ class _MmNrcInputState extends State<MmNrcInput> {
       decoration: materialDecoration(
         style: style,
         decoration: widget.decoration,
-        label: widget.decoration.labelText ?? l10n.numberLabel,
+        label: style.labelsAbove ? null : label,
         hint: widget.decoration.hintText ?? l10n.numberHint,
         errorText: errorText,
         suffix: suffix.isEmpty
             ? null
             : Row(mainAxisSize: MainAxisSize.min, children: suffix),
       ),
+    );
+    if (!style.labelsAbove) return field;
+    return labelAbove(
+      style: style,
+      label: label,
+      hasError: (widget.decoration.errorText ?? errorText) != null,
+      enabled: widget.enabled,
+      child: field,
     );
   }
 

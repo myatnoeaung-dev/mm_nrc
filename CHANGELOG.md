@@ -46,6 +46,9 @@ the README ("Upgrading from 0.0.x") for migration notes on the breaking changes 
   * `MmNrcPicker.show`: returns an `MmNrcValue`; bottom sheet or Cupertino
     modal on phones, dialog on wide screens.
   * `MmNrcDisplay` (compact/expanded, copy) and `MmNrcCard` (list/grid).
+* `MmNrcLabelPlacement` (`MmNrcThemeData.labelPlacement`): Material
+  labels float inside fields, or sit above them. The default `auto` puts
+  Myanmar labels above so they are not cut off.
 * `MmNrcLocalizations` with English and Myanmar built in; custom labels by
   subclassing, other languages through a `LocalizationsDelegate`.
 * README rewritten with screenshots; every public API is documented

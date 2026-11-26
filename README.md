@@ -268,6 +268,20 @@ MmNrcTheme(
 MmNrcFormField(theme: const MmNrcThemeData(primaryColor: Colors.red));
 ```
 
+### Label placement
+
+Material fields float their labels inside the outline by default. Myanmar
+labels are taller and longer, so with `MmNrcLabelPlacement.auto` (the
+default) they go above the field instead, as on Cupertino. Choose
+explicitly with `labelPlacement`:
+
+```dart
+MmNrcTheme(
+  data: const MmNrcThemeData(labelPlacement: MmNrcLabelPlacement.above),
+  child: child,
+)
+```
+
 `MmNrcThemeData` never changes the app's own `Theme`. Custom builders
 receive an `MmNrcStyle` with the resolved colors, shapes and text styles.
 
@@ -339,8 +353,6 @@ flutter run -d chrome   # or windows, macos, linux, an emulator or a device
 - A few township short codes are shared by more than one township in the
   dataset (for example `7/KAKANA`). Parsing picks the first;
   `MmNrcData.findTownships` returns all of them.
-- On narrow phones, long Myanmar labels in the Material dropdowns are
-  shortened with an ellipsis.
 
 ## API documentation
 

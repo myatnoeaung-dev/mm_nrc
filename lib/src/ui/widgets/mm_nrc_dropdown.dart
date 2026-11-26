@@ -152,7 +152,14 @@ class _MmNrcDropdownState<T> extends State<MmNrcDropdown<T>> {
 
   @override
   Widget build(BuildContext context) {
-    final style = MmNrcStyle.of(context, widget.theme);
+    final style = MmNrcStyle.of(
+      context,
+      widget.locale == null
+          ? widget.theme
+          : (widget.theme ?? const MmNrcThemeData()).copyWith(
+              locale: widget.locale,
+            ),
+    );
     final l10n = MmNrcLocalizations.of(context, widget.locale);
     if (widget.readOnly) return _readOnly(style, l10n);
     return style.isCupertino ? _cupertino(style, l10n) : _material(style, l10n);
@@ -194,16 +201,24 @@ class _MmNrcDropdownState<T> extends State<MmNrcDropdown<T>> {
         ),
       );
     }
-    return InputDecorator(
+    final decorator = InputDecorator(
       isEmpty: widget.value == null,
       decoration: materialDecoration(
         style: style,
         decoration: widget.decoration,
-        label: widget.decoration.labelText,
+        label: style.labelsAbove ? null : widget.decoration.labelText,
         errorText: widget.errorText,
       ),
       child: text,
     );
+    return style.labelsAbove
+        ? labelAbove(
+            style: style,
+            label: widget.decoration.labelText,
+            hasError: widget.errorText != null,
+            child: decorator,
+          )
+        : decorator;
   }
 
   // ---------------------------------------------------------------------------
@@ -263,11 +278,11 @@ class _MmNrcDropdownState<T> extends State<MmNrcDropdown<T>> {
     final decoration = materialDecoration(
       style: style,
       decoration: widget.decoration,
-      label: widget.decoration.labelText,
+      label: style.labelsAbove ? null : widget.decoration.labelText,
       hint: widget.decoration.hintText,
       errorText: widget.errorText,
     );
-    return LayoutBuilder(
+    final menu = LayoutBuilder(
       builder: (context, constraints) => DropdownMenu<int>(
         key: ValueKey(widget.items.length),
         controller: _textController,
@@ -323,6 +338,14 @@ class _MmNrcDropdownState<T> extends State<MmNrcDropdown<T>> {
           widget.onChanged?.call(widget.items[index]);
         },
       ),
+    );
+    if (!style.labelsAbove) return menu;
+    return labelAbove(
+      style: style,
+      label: widget.decoration.labelText,
+      hasError: (widget.decoration.errorText ?? widget.errorText) != null,
+      enabled: _interactive,
+      child: menu,
     );
   }
 

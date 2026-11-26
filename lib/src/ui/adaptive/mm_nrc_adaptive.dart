@@ -64,6 +64,49 @@ InputDecoration materialDecoration({
   );
 }
 
+/// A fixed line height for labels above fields, so fields in the same row
+/// line up even when Myanmar labels have different stacked marks.
+const _labelStrut = StrutStyle(
+  fontSize: 14,
+  height: 1.6,
+  forceStrutHeight: true,
+);
+
+/// Shows [label] above [child]; used by Material fields when
+/// `MmNrcStyle.labelsAbove` is true. Returns [child] unchanged when there
+/// is no label.
+Widget labelAbove({
+  required MmNrcStyle style,
+  required String? label,
+  required Widget child,
+  bool hasError = false,
+  bool enabled = true,
+}) {
+  if (label == null || label.isEmpty) return child;
+  return Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      Padding(
+        padding: const EdgeInsets.only(bottom: 6, left: 2),
+        child: Text(
+          label,
+          strutStyle: _labelStrut,
+          style: style.labelStyle.copyWith(
+            fontSize: 14,
+            color: hasError
+                ? style.errorColor
+                : enabled
+                ? null
+                : style.disabledColor,
+          ),
+        ),
+      ),
+      child,
+    ],
+  );
+}
+
 /// A Cupertino field frame: optional label above, a bordered or filled
 /// box around [child], and helper or error text below.
 class CupertinoFieldShell extends StatelessWidget {
@@ -122,6 +165,7 @@ class CupertinoFieldShell extends StatelessWidget {
             padding: const EdgeInsets.only(bottom: 6, left: 2),
             child: Text(
               effectiveLabel,
+              strutStyle: _labelStrut,
               style: style.labelStyle.copyWith(
                 fontSize: 13,
                 color: error != null ? style.errorColor : null,
