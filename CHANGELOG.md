@@ -32,6 +32,19 @@
   `MmNrcThemeData` (also usable as a `ThemeData` extension), `MmNrcTheme`
   with `MmNrcTheme.merge`, and `MmNrcStyle`, which resolves widget,
   `MmNrcTheme`, extension and app-theme values in that order.
+* Adaptive widgets (Material 3 or Cupertino):
+  * `MmNrcFormField`: complete NRC entry with `Form` validate/save/reset,
+    `MmNrcController`, required/optional, read-only and disabled states,
+    custom item builders and a responsive one- or two-row layout.
+  * `MmNrcInput`: registration number input with digit filtering, Myanmar
+    digit display, clear button and validation.
+  * `MmNrcDropdown`: searchable selector (`DropdownMenu` on Material, a
+    modal list on Cupertino) with empty and loading states.
+  * `MmNrcPicker.show`: returns an `MmNrcValue`; bottom sheet or Cupertino
+    modal on phones, dialog on wide screens.
+  * `MmNrcDisplay` (compact/expanded, copy) and `MmNrcCard` (list/grid).
+* `MmNrcLocalizations` with English and Myanmar built in; custom labels by
+  subclassing, other languages through a `LocalizationsDelegate`.
 
 ### Changed
 
