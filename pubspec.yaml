@@ -5,7 +5,7 @@ homepage: https://github.com/myatnoeaung-dev/mm_nrc.git
 
 environment:
   sdk: '>=3.2.0 <4.0.0'
-  flutter: ">=1.17.0"
+  flutter: ">=3.16.0"
 
 dependencies:
   flutter:
@@ -15,13 +15,12 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^2.0.0
+  flutter_lints: ^6.0.0
 
 flutter:
 
   assets:
       - assets/jsons/
-      - assets/images/
 
 
 repository: https://github.com/myatnoeaung-dev/mm_nrc

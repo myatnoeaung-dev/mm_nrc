@@ -1,6 +1,6 @@
 [
     {
-        "id": "W_7wtdGa_p8AZ4hq",
+        "id": "a9cf5371-17d7-4748-aaff-d3d640332a95",
         "code": "HOPIN",
         "short": {
             "en": "HAPANA",
@@ -10,11 +10,11 @@
             "en": "HO PIN",
             "mm": "ဟိုပင်"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "cAy7xIR6FwHJHMU8",
+        "id": "890aad07-1dcf-4e0e-83d7-0923afba1c31",
         "code": "KANYEIKTI",
         "short": {
             "en": "KAPATA",
@@ -24,11 +24,11 @@
             "en": "KAN YEIK TI",
             "mm": "ကမ်ပတီ"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "mKK_kRmtjzFCfaSZ",
+        "id": "a1b540b7-5277-471d-ad04-d8d14736c1f4",
         "code": "KHAWBUDAE",
         "short": {
             "en": "KHABADA",
@@ -38,11 +38,11 @@
             "en": "KHAW BU DAE",
             "mm": "ခေါ်ဘူဒဲ"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "_XkhjBIER0i7APgS",
+        "id": "520cc925-2ea1-49e7-a650-a27ff52a7f57",
         "code": "PHAKANT",
         "short": {
             "en": "PHAKANA",
@@ -52,11 +52,11 @@
             "en": "PHA KANT",
             "mm": "ဖားကန့်"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "YwSNNC_QhN79Y_GM",
+        "id": "ea675459-ed13-4e98-a9a2-58d667ad821b",
         "code": "MACHANBAW",
         "short": {
             "en": "MAKHABA",
@@ -66,11 +66,11 @@
             "en": "MA CHAN BAW",
             "mm": "မချမ်းဘော"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "-PhegWB56SRfAvEI",
+        "id": "ae729f3c-6313-4fe2-abf4-ff7d77239867",
         "code": "DOTPHONEYAN",
         "short": {
             "en": "DAPHAYA",
@@ -80,11 +80,11 @@
             "en": "DOT PHONE YAN",
             "mm": "ဒေါ့ဖုန်းယန်"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "vJ36EQIzjQ_pnWG-",
+        "id": "b8e8fd32-b39c-44bc-a32a-f008b16f66f9",
         "code": "PANWAR",
         "short": {
             "en": "PAWANA",
@@ -94,11 +94,11 @@
             "en": "PANWAR",
             "mm": "ပန်ဝါ"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "U5DTeH4YCTY_UpVc",
+        "id": "2c10959c-8bf0-499c-b5fc-48fd2a4175eb",
         "code": "PANNANDIN",
         "short": {
             "en": "PANADA",
@@ -108,11 +108,11 @@
             "en": "PAN NAN DIN",
             "mm": "ပန်နန်းဒင်"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "aMI7h3E5rsntyvz9",
+        "id": "a785b33b-7304-4d9b-95ac-47e14acf7351",
         "code": "HSADONE",
         "short": {
             "en": "SADANA",
@@ -122,11 +122,11 @@
             "en": "HSA DONE",
             "mm": "ဆဒုံး"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "6q4-EJQW_PHyAO5y",
+        "id": "7aabdb7c-bbd1-49da-940a-d0abc85b8e4f",
         "code": "BHAMO",
         "short": {
             "en": "BAMANA",
@@ -136,25 +136,12 @@
             "en": "BHA MO",
             "mm": "ဗန်းမော်"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
+    
     {
-        "id": "tj8uMpSgk3jLRH7r",
-        "code": "PHA KANT",
-        "short": {
-            "en": "KAMANA",
-            "mm": "ဖကန"
-        },
-        "name": {
-            "en": "PHA KANT",
-            "mm": "ဖားကန့်"
-        },
-        "stateId": "bTuNIfLfchNvk1N_",
-        "stateCode": "1"
-    },
-    {
-        "id": "ibqQAMqgkdONCc1n",
+        "id": "8e58de8e-a796-4d7b-bb33-3caf00d96178",
         "code": "MANSI",
         "short": {
             "en": "MASANA",
@@ -164,11 +151,11 @@
             "en": "MAN SI",
             "mm": "မံစီ"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "JUC5--8SHHor8UKG",
+        "id": "10cbc0ac-6b6d-472a-b14a-920bead51902",
         "code": "LWEGE",
         "short": {
             "en": "LAGANA",
@@ -178,11 +165,11 @@
             "en": "LWE GE",
             "mm": "လွယ်ဂေ"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "2g4sxriajpkYrdUd",
+        "id": "a583d36f-d07b-49a3-88cf-81c4b3d26d9a",
         "code": "NAUNGMOON",
         "short": {
             "en": "NAMANA",
@@ -192,11 +179,11 @@
             "en": "NAUNG MOON",
             "mm": "နောင်မွန်း"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "NbbisKJ6cYqa4j5G",
+        "id": "b395b9cb-d745-4256-9264-5bbef6d48f14",
         "code": "MOMAUK",
         "short": {
             "en": "MAMANA",
@@ -206,11 +193,11 @@
             "en": "MOE MAUK",
             "mm": "မိုးမောက်"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "2xDUSYGUabM4IoOY",
+        "id": "6177461c-5854-43bf-a9cf-f558a9a6b269",
         "code": "KAMINE",
         "short": {
             "en": "KAMATA",
@@ -220,11 +207,11 @@
             "en": "KA MINE",
             "mm": "ကာမိုင်း"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "yuibWtL69cKVlr8G",
+        "id": "16b101f7-aed7-4baf-82b0-b05e16bb83f5",
         "code": "MOGAUNG",
         "short": {
             "en": "MAKATA",
@@ -234,11 +221,11 @@
             "en": "MO GAUNG",
             "mm": "မိုးကောင်း"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "MKSBi-k1gxTibOOA",
+        "id": "fba0f5b1-38a8-4744-9834-81be7366415f",
         "code": "MOHNYIN",
         "short": {
             "en": "MANYANA",
@@ -248,11 +235,11 @@
             "en": "MOH NYIN",
             "mm": "မိုးညှင်း"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "qCWSDti9uzuir6_p",
+        "id": "e3f30e3b-7040-4cbf-a824-f5ebe7056da6",
         "code": "CHIPHWE",
         "short": {
             "en": "KHAPHANA",
@@ -262,11 +249,11 @@
             "en": "CHI PHWE",
             "mm": "ချီဖွေ"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "J3tWOGdc_oe1vO7A",
+        "id": "0f5a6584-0f38-4ce7-a9b0-3f5ad728ff47",
         "code": "HSINBO",
         "short": {
             "en": "SABATA",
@@ -276,11 +263,11 @@
             "en": "SIN BO",
             "mm": "ဆင်ဘို"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "vg2dGu-Edn2Q99gF",
+        "id": "c9f7b5b1-d16e-4af8-b8f4-615fc135f9bf",
         "code": "HSOTLAW",
         "short": {
             "en": "SALANA",
@@ -290,11 +277,11 @@
             "en": "SAW LAW",
             "mm": "ဆော့လော်"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "RGWcrfF94mBI_-LC",
+        "id": "d161a85b-cafb-4b2d-8323-6a758bef288e",
         "code": "INGYANYAN",
         "short": {
             "en": "AHGAYA",
@@ -304,11 +291,11 @@
             "en": "ING YAN YAN",
             "mm": "အင်ဂျန်းယန်"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "9jKUg_YrVbtzcHSB",
+        "id": "ce4da083-745c-43d2-b8c6-4630533026c9",
         "code": "MYITKYINA",
         "short": {
             "en": "MAKANA",
@@ -318,11 +305,11 @@
             "en": "MYIT KYI NA",
             "mm": "မြစ်ကြီးနား"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "QzQngTsUPM6ktfmK",
+        "id": "7cc8f638-fedc-4d5c-8c55-419492cefc8a",
         "code": "SHINBWAYYAN",
         "short": {
             "en": "YABAYA",
@@ -332,11 +319,11 @@
             "en": "SHIN BWAY YAN",
             "mm": "ရှင်ဘွီယန်"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "WelAEipDPFdUMs78",
+        "id": "680054ea-3b0d-423d-a0aa-f949b99cea00",
         "code": "TANAING",
         "short": {
             "en": "TANANA",
@@ -346,11 +333,11 @@
             "en": "TA NAING",
             "mm": "တနိုင်း"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "ES5_U1I71DhYCmpK",
+        "id": "c515c5c6-70ba-43ee-aa17-107522dee759",
         "code": "KHAUNGLANPHOO",
         "short": {
             "en": "KHALAPHA",
@@ -360,11 +347,11 @@
             "en": "KHAUNG LAN PHOO",
             "mm": "ခေါင်လန်ဖူး"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "Pey_NLCfQOXz4qQG",
+        "id": "4ba5a090-2df2-4d07-b833-5cb51b5b72e5",
         "code": "PUTAO",
         "short": {
             "en": "PATAAH",
@@ -374,11 +361,11 @@
             "en": "PU TA O",
             "mm": "ပူတာအို"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "yZyB719It-X-JD_X",
+        "id": "6cbaf0d8-80ed-480d-aa52-b8f67c8f5562",
         "code": "SUMPRABUM",
         "short": {
             "en": "SAPABA",
@@ -388,11 +375,11 @@
             "en": "SUM PRA BUM",
             "mm": "ဆွမ်ပရာဘွမ်"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "rsByqGuC2oGCHzHw",
+        "id": "2a5e33c9-d0d3-4ecc-91d6-4cb14af87a49",
         "code": "SHWEGU",
         "short": {
             "en": "YAKANA",
@@ -402,11 +389,11 @@
             "en": "SHWE GU",
             "mm": "ရွှေကူ"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "QjkdH9SEJlPIcceH",
+        "id": "6881e665-a209-4703-a69d-ca68eacace15",
         "code": "WAINGMAW",
         "short": {
             "en": "WAMANA",
@@ -416,11 +403,11 @@
             "en": "WAING MAW",
             "mm": "ဝိုင်းမော်"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "-8Zyq0kGJcCly-ff",
+        "id": "f182b622-e37e-40ab-8a63-65e04ce9e08d",
         "code": "MYOHLAMYO",
         "short": {
             "en": "MALANA",
@@ -430,11 +417,11 @@
             "en": "MYOHLAMYO",
             "mm": "မြို့လှမြို့"
         },
-        "stateId": "bTuNIfLfchNvk1N_",
+        "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
     {
-        "id": "V7KfFkHzqmuQDsT1",
+        "id": "5afe7157-6be1-45fd-acfa-3013666f3bc1",
         "code": "PARSAUNG",
         "short": {
             "en": "PHASANA",
@@ -444,11 +431,11 @@
             "en": "PAR SAUNG",
             "mm": "ဖားဆောင်း"
         },
-        "stateId": "ta4SEQoCI0DVTK2T",
+        "stateId": "c6cf9bb7-f3ef-49a0-9b0d-2b7983553a72",
         "stateCode": "2"
     },
     {
-        "id": "w-8IYr7okCPo_2GN",
+        "id": "028cdd40-18a9-46b5-9462-561714810771",
         "code": "PHRUSO",
         "short": {
             "en": "PHAYASA",
@@ -458,11 +445,11 @@
             "en": "PHRU SO",
             "mm": "ဖရူးဆိုး"
         },
-        "stateId": "ta4SEQoCI0DVTK2T",
+        "stateId": "c6cf9bb7-f3ef-49a0-9b0d-2b7983553a72",
         "stateCode": "2"
     },
     {
-        "id": "512VwEQXJuCJ9Ey5",
+        "id": "7867df5c-bc9b-483e-ab5a-bde420f59ac3",
         "code": "BAWLAKHE",
         "short": {
             "en": "BALAKHA",
@@ -472,11 +459,11 @@
             "en": "BAW LA KHE",
             "mm": "ဘော်လခဲ"
         },
-        "stateId": "ta4SEQoCI0DVTK2T",
+        "stateId": "c6cf9bb7-f3ef-49a0-9b0d-2b7983553a72",
         "stateCode": "2"
     },
     {
-        "id": "Xz6HhRjc14_XT81P",
+        "id": "7480e27e-5743-458c-808c-154bcc18e746",
         "code": "MEISI",
         "short": {
             "en": "MASANA",
@@ -486,11 +473,11 @@
             "en": "MEISI",
             "mm": "မယ်စီ"
         },
-        "stateId": "ta4SEQoCI0DVTK2T",
+        "stateId": "c6cf9bb7-f3ef-49a0-9b0d-2b7983553a72",
         "stateCode": "2"
     },
     {
-        "id": "7n2jV5MTrmXYyvlE",
+        "id": "65d711c1-90eb-4438-a63c-5504ea6fb563",
         "code": "YWATHIT",
         "short": {
             "en": "YATHANA",
@@ -500,11 +487,11 @@
             "en": "YWATHIT",
             "mm": "ရွာသစ်"
         },
-        "stateId": "ta4SEQoCI0DVTK2T",
+        "stateId": "c6cf9bb7-f3ef-49a0-9b0d-2b7983553a72",
         "stateCode": "2"
     },
     {
-        "id": "xY6oWEw3GNrUMnO8",
+        "id": "d484a143-1dee-42fe-8bc0-8a3a4c6c5a04",
         "code": "LOIKAW",
         "short": {
             "en": "LAKANA",
@@ -514,11 +501,11 @@
             "en": "LOI KAW",
             "mm": "လွိုင်ကော်"
         },
-        "stateId": "ta4SEQoCI0DVTK2T",
+        "stateId": "c6cf9bb7-f3ef-49a0-9b0d-2b7983553a72",
         "stateCode": "2"
     },
     {
-        "id": "5Wf0UDGwPTlrg9VY",
+        "id": "379b741b-17e3-45ea-85e9-a660d495c711",
         "code": "SHARDAW",
         "short": {
             "en": "YATANA",
@@ -528,11 +515,11 @@
             "en": "SHAR DAW",
             "mm": "ရှားတော်"
         },
-        "stateId": "ta4SEQoCI0DVTK2T",
+        "stateId": "c6cf9bb7-f3ef-49a0-9b0d-2b7983553a72",
         "stateCode": "2"
     },
     {
-        "id": "nNyti8Yxqtz53szX",
+        "id": "e31281a1-4a6b-42d1-b12a-e428cc090b01",
         "code": "DIMAWSO",
         "short": {
             "en": "DAMASA",
@@ -542,11 +529,11 @@
             "en": "DI MAW SO",
             "mm": "ဒီမောဆိုး"
         },
-        "stateId": "ta4SEQoCI0DVTK2T",
+        "stateId": "c6cf9bb7-f3ef-49a0-9b0d-2b7983553a72",
         "stateCode": "2"
     },
     {
-        "id": "mL56z6lD5fCD6DlG",
+        "id": "628e105a-9735-4bac-b31c-f2e57379b672",
         "code": "BAWGALI",
         "short": {
             "en": "BAKALA",
@@ -556,11 +543,11 @@
             "en": "BAW GA LI",
             "mm": "ဘောကလိ"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "sw7fLrWawA6t8NZi",
+        "id": "568a4f96-fe69-4aaa-b442-07615936039e",
         "code": "THANDAUNGGYI",
         "short": {
             "en": "THATAKA",
@@ -570,11 +557,11 @@
             "en": "THAN DAUNG GYI",
             "mm": "သံတောင်ကြီး"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "iC5NX-QpfHox0VUg",
+        "id": "0a936c32-85b9-440a-b190-f27ddc8a2216",
         "code": "SUGALI",
         "short": {
             "en": "SAKALA",
@@ -584,11 +571,11 @@
             "en": "SU GA LI",
             "mm": "စုကလိ"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "53OOlTy_ttH8RAT2",
+        "id": "58c857ef-6108-4705-b911-db53f8fc541f",
         "code": "WALEMYAING",
         "short": {
             "en": "WALAMA",
@@ -598,11 +585,11 @@
             "en": "WALE MYAING",
             "mm": "ေ၀ါလင်မြိုင်"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "fA_IV-02Zg8Wd8v3",
+        "id": "116f8984-ed78-4662-a464-bbfbb6cdc79c",
         "code": "BAW GA LI",
         "short": {
             "en": "BAGALA",
@@ -612,11 +599,11 @@
             "en": "BAW GA LI",
             "mm": "ဘော်ဂလိ"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "sI0SmL5VfRgHxmou",
+        "id": "2d178ac6-263d-4c56-b187-62b435c5ba2a",
         "code": "KAWKAREIK",
         "short": {
             "en": "KAKAYA",
@@ -626,11 +613,11 @@
             "en": "KAW KA REIK",
             "mm": "ကော့ကရိတ်"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "GQY_uYyyGKMZmqb9",
+        "id": "91f6fae2-8706-40fd-b9fb-816f87358d6f",
         "code": "PAINGKYON",
         "short": {
             "en": "PAKANA",
@@ -640,11 +627,11 @@
             "en": "PAING KYON",
             "mm": "ပိုင်ကျုံး"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "yl4abNgJKsvQQ4OU",
+        "id": "561ce30d-427a-44f2-aa97-9d8c114d4a0e",
         "code": "HLAINGBWE",
         "short": {
             "en": "LABANA",
@@ -654,11 +641,11 @@
             "en": "HLAING BWE",
             "mm": "လှိုင်းဘွဲ့"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "DzJikNhDk8BI9ti7",
+        "id": "6a87f8b6-bb3d-4537-9346-d5e700d196dc",
         "code": "HPA-AN",
         "short": {
             "en": "BAAHNA",
@@ -668,11 +655,11 @@
             "en": "HPA-AN",
             "mm": "ဘားအံ"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "yOXyuybt0xd7c31P",
+        "id": "3bf0af4b-a254-4134-b664-28f03e644f10",
         "code": "LEIKTHO",
         "short": {
             "en": "LATHANA",
@@ -682,11 +669,11 @@
             "en": "LEIKTHO",
             "mm": "လိပ်သို"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "ngHF07USecW-Qt4P",
+        "id": "502a62fc-908d-4ac1-804a-bffa6ce7d0eb",
         "code": "SHANYWATHIT",
         "short": {
             "en": "YAYATHA",
@@ -696,11 +683,11 @@
             "en": "SHAN YWA THIT",
             "mm": "ရှမ်းရွာသစ်"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "xUfysVWy8Hkc9xz1",
+        "id": "ec5865bc-8695-4867-b402-2d6b16d3151e",
         "code": "KYAIDON",
         "short": {
             "en": "KADANA",
@@ -710,11 +697,11 @@
             "en": "KYAI DON",
             "mm": "ကျုံဒိုး"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "HEt6V2wZjeSx3s6N",
+        "id": "9edf0fa1-2e24-4cb3-8f10-bb4d37c2c4a8",
         "code": "KYARINSEIKKYI",
         "short": {
             "en": "KASAKA",
@@ -724,11 +711,11 @@
             "en": "KYAR IN SEIK KYI",
             "mm": "ကြာအင်းဆိပ်ကြီး"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "VfSJHkvNBd0ltQM2",
+        "id": "d22a022c-e32a-4b17-b68f-a3b964d05916",
         "code": "THANTAUNG",
         "short": {
             "en": "THATANA",
@@ -738,11 +725,11 @@
             "en": "THANTAUNG",
             "mm": "သံတောင်"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "LRV3Buop3b0Z69LV",
+        "id": "7319dd61-2ce2-413b-a0d2-fddb8e69c283",
         "code": "PAYARTHONEZU",
         "short": {
             "en": "BATHASA",
@@ -752,11 +739,11 @@
             "en": "PA YAR THONE ZU",
             "mm": "ဘုရားသုံးဆူ"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "XEusP7vrIsmq1uOn",
+        "id": "c75df79f-7284-4750-9980-ca538c0c21c2",
         "code": "MYAWADY",
         "short": {
             "en": "MAWATA",
@@ -766,11 +753,11 @@
             "en": "MYA WA DY",
             "mm": "မြဝတီ"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "oMquaPZ-Uc31Hhbn",
+        "id": "047b74a0-37d2-437f-a478-47afd377408c",
         "code": "KAMAMAUNG",
         "short": {
             "en": "KAMAMA",
@@ -780,11 +767,11 @@
             "en": "KA MA MAUNG",
             "mm": "ကမမောင်"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "i5eLS_GpQOipTmx_",
+        "id": "997f317c-9751-410b-863a-c803eecf12ca",
         "code": "PHARPON-KAYIN",
         "short": {
             "en": "PHAPANA",
@@ -794,11 +781,11 @@
             "en": "PHARPON-KAYIN",
             "mm": "ဖာပွန်"
         },
-        "stateId": "1dzIVEs684iyjetc",
+        "stateId": "754272ac-c086-4858-aaf7-e562807ac284",
         "stateCode": "3"
     },
     {
-        "id": "hzqcOq54St_ybBFO",
+        "id": "2c8440f2-36cb-4000-9191-89e94aab6fed",
         "code": "PALETWA",
         "short": {
             "en": "PALAWA",
@@ -808,11 +795,11 @@
             "en": "PA LET WA",
             "mm": "ပလက်ဝ"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "M2O6RzO6lpSPguln",
+        "id": "8f042873-ffae-4ac1-9a80-c6ccdebf08cb",
         "code": "CIKHA",
         "short": {
             "en": "KAKHANA",
@@ -822,11 +809,11 @@
             "en": "CIKHA",
             "mm": "ကျီခါး"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "crDH_EsA2PLyt6bL",
+        "id": "2aa00629-f6ff-43f8-9675-29f1fc514fe5",
         "code": "FALAM",
         "short": {
             "en": "PHALANA",
@@ -836,11 +823,11 @@
             "en": "FA LAM",
             "mm": "ဖလမ်း"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "LeY1Rll3hJ3x_FCc",
+        "id": "1d177a44-c5a1-492f-8973-1097b3dd4883",
         "code": "TEDIM",
         "short": {
             "en": "TATANA",
@@ -850,11 +837,11 @@
             "en": "TEDIM",
             "mm": "တီးတိန်"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "5JuhhzYwRfjIHWt2",
+        "id": "1b7ed4c1-8cab-4780-84ac-608d879ada56",
         "code": "TONZAUNG",
         "short": {
             "en": "TAZANA",
@@ -864,11 +851,11 @@
             "en": "TON ZAUNG",
             "mm": "တွန်းဇံ"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "pDbUU8bOj-7Xf5jM",
+        "id": "1b2d5ce5-0571-4f24-9ed6-3da46a2d5109",
         "code": "MATUPI",
         "short": {
             "en": "MATAPA",
@@ -878,11 +865,11 @@
             "en": "MA TU PI",
             "mm": "မတူပီ"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "XEg2ZWYrZF40CkBE",
+        "id": "6ef47304-02e0-4453-b092-18b244872c6b",
         "code": "MINDAT",
         "short": {
             "en": "MATANA",
@@ -892,11 +879,11 @@
             "en": "MINDAT",
             "mm": "မင်းတပ်"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "9D4N0ndMiSebAJgW",
+        "id": "28876b03-f230-4bfe-b7d0-ae02c00ae4a1",
         "code": "SAMI",
         "short": {
             "en": "SAMANA",
@@ -906,11 +893,11 @@
             "en": "SAMI",
             "mm": "စမီး"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "du3_6nkkO30kM4k3",
+        "id": "85a8fb87-0f17-401e-9f0a-4249ae4f53bf",
         "code": "KANPALET",
         "short": {
             "en": "KAPALA",
@@ -920,11 +907,11 @@
             "en": "KAN PA LET",
             "mm": "ကန်ပက်လက်"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "7s8T3BMNfJaEyxsY",
+        "id": "bbd585e6-faf2-4c78-8d57-597a375c1ca5",
         "code": "RIHKHUADAL",
         "short": {
             "en": "YAKHADA",
@@ -934,11 +921,11 @@
             "en": "RIH KHUA DAL",
             "mm": "ရခူးဒဲ"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "7QyePxaRYn8xT47x",
+        "id": "5d256f7e-6368-41ef-bf08-cfaafce77d56",
         "code": "HAKA",
         "short": {
             "en": "HAKHANA",
@@ -948,11 +935,11 @@
             "en": "HAKA",
             "mm": "ဟားခါး"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "EIz_tVK6aZTDM-n3",
+        "id": "b8c5b8e0-c097-4e86-bcf5-dc729a7119a6",
         "code": "HTANTALANG",
         "short": {
             "en": "HTATALA",
@@ -962,11 +949,11 @@
             "en": "HTAN TA LANG",
             "mm": "ထန်တလန်"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "7n1zhWPjs-CRI5Gt",
+        "id": "8867d7ae-a5eb-4efb-b94e-57d422e34b76",
         "code": "YAYSWAR",
         "short": {
             "en": "YAZANA",
@@ -976,11 +963,11 @@
             "en": "YAYSWAR",
             "mm": "ရေဇွာ"
         },
-        "stateId": "aVHfHbYrrdNZu9bW",
+        "stateId": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "stateCode": "4"
     },
     {
-        "id": "JhgQlvV0F6yjfxuj",
+        "id": "c01317c9-78ad-4963-bcb4-c0f281ac481d",
         "code": "PINLEBU",
         "short": {
             "en": "PALABA",
@@ -990,11 +977,11 @@
             "en": "PIN LE BU",
             "mm": "ပင်လယ်ဘူး"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "mjFI1i0HGAlgzjGK",
+        "id": "0fca4939-9a05-47b5-bd8d-e3c1fa8b25a1",
         "code": "PANSAUNG",
         "short": {
             "en": "PASANA",
@@ -1004,11 +991,11 @@
             "en": "PANSAUNG",
             "mm": "ပန်ဆောင်း"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "vRiPXJmJ-OfP6wAV",
+        "id": "acb38634-57b2-4e87-ae3c-b6323923abce",
         "code": "AYARTAW",
         "short": {
             "en": "AHYATA",
@@ -1018,11 +1005,11 @@
             "en": "A YAR TAW",
             "mm": "အရာတော်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "4F67ogW_s-niHErq",
+        "id": "a01ff8cf-cdd3-497a-9d42-91a09cc58376",
         "code": "KHAMPAT",
         "short": {
             "en": "KHAPANA",
@@ -1032,11 +1019,11 @@
             "en": "KHAM PAT",
             "mm": "ခမ်းပတ်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "LY7MoRt2PTd9fbdi",
+        "id": "01c27c3a-e683-48d3-a106-746ed65bd982",
         "code": "KYAUKMYAUNG-SAGAING",
         "short": {
             "en": "KAMANA",
@@ -1046,11 +1033,11 @@
             "en": "KYAUKMYAUNG-SAGAING",
             "mm": "ကျောက်မြောင်း"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "yTgN79JQOvg8XOUO",
+        "id": "e51f2b60-6d97-4ffb-a4c2-6659342ce1cb",
         "code": "MYOTHIT-SAGAING",
         "short": {
             "en": "MATHANA",
@@ -1060,11 +1047,11 @@
             "en": "MYO THIT-SAGAING",
             "mm": "မြို့သစ်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "g_1mgcXHtsujek_q",
+        "id": "39535d91-3fd2-4199-8372-844246f156be",
         "code": "HOMALIN",
         "short": {
             "en": "HAMALA",
@@ -1074,11 +1061,11 @@
             "en": "HO MA LIN",
             "mm": "ဟုမ္မလင်း"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "wJBGcj1QJ8oDi_IH",
+        "id": "14cc8d83-b5ff-474b-badc-db4a418c0d72",
         "code": "BANMAUK",
         "short": {
             "en": "BAMANA",
@@ -1088,11 +1075,11 @@
             "en": "BAN MAUK",
             "mm": "ဗန်းမောက်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "P8WRYnOsZYAbY9fB",
+        "id": "1219a858-e331-417d-9b68-f94a258afc2e",
         "code": "MYAUNG",
         "short": {
             "en": "MAMANA",
@@ -1102,11 +1089,11 @@
             "en": "MYAUNG",
             "mm": "မြောင်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "RQlhceAep1VXf-Pu",
+        "id": "4d7f0ac5-5899-4be6-a09b-a652d03fcfcc",
         "code": "SALINGYI",
         "short": {
             "en": "SALAKA",
@@ -1116,11 +1103,11 @@
             "en": "SA LIN GYI",
             "mm": "ဆားလင်းကြီး"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "vvXeYDWCXWhxx11v",
+        "id": "614010f9-c26e-4823-ad29-d1e110f30b7e",
         "code": "NGANZUN",
         "short": {
             "en": "NGAZANA",
@@ -1130,11 +1117,11 @@
             "en": "NGAN ZUN",
             "mm": "ငါန်းဇွန်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "iFI9Mqtoo4OWtjW6",
+        "id": "1f674494-21ce-41b7-9937-d899a6cdeb0f",
         "code": "YEU",
         "short": {
             "en": "YAOUNA",
@@ -1144,11 +1131,11 @@
             "en": "YE U",
             "mm": "ရေဦး"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "k2QCAkYMe2UQ__Fh",
+        "id": "dc348b7e-8a17-4640-a1b2-cefb4e6bcf90",
         "code": "KALAY",
         "short": {
             "en": "KALAHTA",
@@ -1158,11 +1145,11 @@
             "en": "KA LAY",
             "mm": "ကလေး"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "wsjC90s0uT5orvQw",
+        "id": "d00ab2f2-53d4-41aa-8080-8b07a593ae40",
         "code": "YWATHITGYI",
         "short": {
             "en": "YATHAKA",
@@ -1172,11 +1159,11 @@
             "en": "YWA THIT GYI",
             "mm": "ရွာသစ်ကြီး"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "FWm8GYPBQ3ErNORF",
+        "id": "b65fbc67-4f7f-4255-a9fd-01984b1fc60b",
         "code": "SWAMMARA",
         "short": {
             "en": "HSAMARA",
@@ -1186,11 +1173,11 @@
             "en": "SWAMMARA",
             "mm": "ဆွမ္မရာ"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "OWv56MGVrX7XGOwS",
+        "id": "ec9cee63-3d45-4efd-8a0a-0f42fbcf1a19",
         "code": "SAGAING",
         "short": {
             "en": "SAKANA",
@@ -1200,11 +1187,11 @@
             "en": "SA GAING",
             "mm": "စစ်ကိုင်း"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "-JDGUjHFP0ed6v5O",
+        "id": "48cebe08-5d29-48b7-b2a1-23fee208f155",
         "code": "MAWLAIK",
         "short": {
             "en": "MALANA",
@@ -1214,11 +1201,11 @@
             "en": "MAWLAIK",
             "mm": "မော်လိုက်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "Alsd1ObVlnrxOqrJ",
+        "id": "36194fe0-8b95-4d8b-9c79-b61947cd3131",
         "code": "YINMARPIN",
         "short": {
             "en": "YAMAPA",
@@ -1228,11 +1215,11 @@
             "en": "YIN MAR PIN",
             "mm": "ယင်းမာပင်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "IAUnGPwR027W2_wL",
+        "id": "33214fad-f317-4a93-8630-8f3b1600238c",
         "code": "KAWLIN",
         "short": {
             "en": "KALATA",
@@ -1242,11 +1229,11 @@
             "en": "KAWLIN",
             "mm": "ကောလင်း"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "dBAb82g6xMcStYau",
+        "id": "09ed3611-d381-46eb-a0df-bcf9f8c03410",
         "code": "KYUNHLA",
         "short": {
             "en": "KALANA",
@@ -1256,11 +1243,11 @@
             "en": "KYUNHLA",
             "mm": "ကျွန်းလှ"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "YvNu1EdzE9wYxnFK",
+        "id": "30bcc7c9-5383-4ae1-9c6a-c80cb9f0c840",
         "code": "HKAMTI",
         "short": {
             "en": "KHATANA",
@@ -1270,11 +1257,11 @@
             "en": "HKAMTI",
             "mm": "ခန္တီး"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "Pzr_A68MOEgSPA21",
+        "id": "e05c5044-1f6a-4e2a-a89f-ac61c73d7fe3",
         "code": "HTANPARKWAY",
         "short": {
             "en": "HTAPAKHA",
@@ -1284,11 +1271,11 @@
             "en": "HTAN PAR KWAY",
             "mm": "ထန်ပါခွေ"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "-YY8UUdcaMKyZKdH",
+        "id": "d771e645-7141-4b89-997b-e9eebc57b191",
         "code": "LAHE",
         "short": {
             "en": "LAHANA",
@@ -1298,11 +1285,11 @@
             "en": "LAHE",
             "mm": "လေဟေ"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "9g345tIdnxUmmufn",
+        "id": "c5b197b4-7b83-4e00-beb0-b1ef826c38de",
         "code": "LESHI",
         "short": {
             "en": "LAYANA",
@@ -1312,11 +1299,11 @@
             "en": "LE SHI",
             "mm": "လေရှီး"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "u9odDjYskhnqGyPo",
+        "id": "08bd42cf-50f7-4bf6-ab52-4b0d90a51f74",
         "code": "NANYUN",
         "short": {
             "en": "NAYANA",
@@ -1326,11 +1313,11 @@
             "en": "NAN YUN",
             "mm": "နန်းယွန်း"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "x1nbdbSilCIiTGmR",
+        "id": "d3a83d7a-a100-45b4-a5b2-6320f9ae9b33",
         "code": "KALEWA",
         "short": {
             "en": "KALAWA",
@@ -1340,11 +1327,11 @@
             "en": "KALEWA",
             "mm": "ကလေးဝ"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "26wLO7jJW10Qou3c",
+        "id": "754edc96-95ea-4eeb-85e4-dddb97ee3ea4",
         "code": "MINKIN",
         "short": {
             "en": "MAKANA",
@@ -1354,11 +1341,11 @@
             "en": "MIN KIN",
             "mm": "မင်းကင်း"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "klSwT1oH_su_6f28",
+        "id": "1d740441-758f-45cf-aead-757fb9e709ea",
         "code": "HTIGYAING",
         "short": {
             "en": "HTAKHANA",
@@ -1368,11 +1355,11 @@
             "en": "HTI GYAING",
             "mm": "ထီးချိုင့်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "kJOqgpHu_Ou-nsw1",
+        "id": "ceab280d-72d3-4590-9a03-190aa30a3f36",
         "code": "INDAW",
         "short": {
             "en": "AHTANA",
@@ -1382,11 +1369,11 @@
             "en": "IN DAW-SAGAING",
             "mm": "အင်းတော်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "fNn81PTzG4BzIZHk",
+        "id": "2a708450-86e2-4f18-8174-8c4cd43ed9e2",
         "code": "KATHA",
         "short": {
             "en": "KATHANA",
@@ -1396,11 +1383,11 @@
             "en": "KA THA",
             "mm": "ကသာ"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "4uiPBMb4P45-KIKy",
+        "id": "077f6eaf-5a0f-45da-a20d-5b342a2471e8",
         "code": "WUNTHO",
         "short": {
             "en": "WATHANA",
@@ -1410,11 +1397,11 @@
             "en": "WUNTHO",
             "mm": "ဝန်းသို"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "mzMZCuxyylpYpz2C",
+        "id": "7f90f9f2-4384-4072-b59c-10f3b3f321cc",
         "code": "PHAUNGPYIN",
         "short": {
             "en": "PHAPANA",
@@ -1424,11 +1411,11 @@
             "en": "PHAUNG PYIN",
             "mm": "ဖောင်းပြင်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "BH37AcqtgC7Ug_ld",
+        "id": "83a9210b-1f60-4625-b0c2-b07c04e1dbbd",
         "code": "CHAUNGOO",
         "short": {
             "en": "KHAOUTA",
@@ -1438,11 +1425,11 @@
             "en": "CHAUNG OO",
             "mm": "ချောင်းဦး"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "QgCH59oskLO2MoOY",
+        "id": "9a80b2bc-e451-4a85-beb9-37d200cae98c",
         "code": "MONYWA",
         "short": {
             "en": "MAYANA",
@@ -1452,11 +1439,11 @@
             "en": "MON YWA",
             "mm": "မုံရွာ"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "1OrTVMg1p0cszLFL",
+        "id": "1aad77a8-d93f-4f83-b579-c4e0f65c806f",
         "code": "DEPAYIN",
         "short": {
             "en": "DAPAYA",
@@ -1466,11 +1453,11 @@
             "en": "DE PA YIN",
             "mm": "ဒီပဲယင်း"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "lhNIgqUOKb56afyE",
+        "id": "4a072346-a3f6-471a-96dd-87358767c533",
         "code": "KAMBALU",
         "short": {
             "en": "KABALA",
@@ -1480,11 +1467,11 @@
             "en": "KAM BA LU",
             "mm": "ကန့်ဘလူ"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "FIwnV9Io6oxzj9ke",
+        "id": "0776064c-37a8-43bf-8b69-10112ff0aef2",
         "code": "KHINU",
         "short": {
             "en": "KHAOUNA",
@@ -1494,11 +1481,11 @@
             "en": "KHIN U",
             "mm": "ခင်ဦး"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "JPfgft1uKXujn2Qr",
+        "id": "89f68414-94ec-4f0a-98bc-b2f30e6de315",
         "code": "SHWEBO",
         "short": {
             "en": "YABANA",
@@ -1508,11 +1495,11 @@
             "en": "SHWE BO",
             "mm": "ရွှေဘို"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "iaa9zF8aiwKKV_L_",
+        "id": "929c970b-7c05-4c7e-8d99-4c33f4922be5",
         "code": "TANSEI",
         "short": {
             "en": "TASANA",
@@ -1522,11 +1509,11 @@
             "en": "TAN SEI",
             "mm": "တန့်ဆည်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "hbv3gfxKHHIByrb1",
+        "id": "8bef47f8-ce10-4322-88e1-efc245a5e9eb",
         "code": "WETLET",
         "short": {
             "en": "WALANA",
@@ -1536,11 +1523,11 @@
             "en": "WET LET",
             "mm": "ဝက်လက်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "iBa2GG6GAfM1w4Tu",
+        "id": "eda8821a-f197-4393-b248-7aeda631a5bc",
         "code": "BUTALIN",
         "short": {
             "en": "BATALA",
@@ -1550,11 +1537,11 @@
             "en": "BU TA LIN",
             "mm": "ဘုတလင်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "9ht_wfDAhF0JEaMr",
+        "id": "2791a885-4d92-40bd-acb6-48b5bbf0c94f",
         "code": "TAMU",
         "short": {
             "en": "TAMANA",
@@ -1564,11 +1551,11 @@
             "en": "TAMU",
             "mm": "တမူး"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "D2kXH8zBQlWZoNL7",
+        "id": "74b935d1-755d-4d6a-b61e-4e837690b33b",
         "code": "KANI",
         "short": {
             "en": "KANANA",
@@ -1578,11 +1565,11 @@
             "en": "KANI",
             "mm": "ကနီ"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "qIsjbicMvI2_jLF3",
+        "id": "3555fc12-7fbd-4376-9f42-a1301f86fbcb",
         "code": "PALAE",
         "short": {
             "en": "PALANA",
@@ -1592,11 +1579,11 @@
             "en": "PALAE",
             "mm": "ပုလဲ"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "TIfpoGgsqV_IlB3r",
+        "id": "7d2628ab-470c-4730-9f7a-70d9370ef91d",
         "code": "MOPINE LOOT",
         "short": {
             "en": "MAPALA",
@@ -1606,11 +1593,11 @@
             "en": "MOPINE LOOT",
             "mm": "မိုပိုင်းလွတ်"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "gn5XjF2LJNsL3k4V",
+        "id": "0816dde0-fe7d-47df-a58f-e4e51883a4f2",
         "code": "MINMU",
         "short": {
             "en": "MAMATA",
@@ -1620,11 +1607,11 @@
             "en": "MINMU",
             "mm": "မြင်းမူ"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "O4KgfLPTpN5w3WBe",
+        "id": "8c1a2a02-fddf-4575-b7c9-c684b4a71219",
         "code": "KHAN TEE(UPPER)",
         "short": {
             "en": "DAHANA",
@@ -1634,11 +1621,11 @@
             "en": "DON HEE",
             "mm": "ဒုံဟီး"
         },
-        "stateId": "EbUz7oziqo6OB5pL",
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "stateCode": "5"
     },
     {
-        "id": "VUxj0QjS1YcjTo6-",
+        "id": "f06dd6da-5d05-41d0-8cb5-46fa6abfbec1",
         "code": "KYUNSU",
         "short": {
             "en": "KASANA",
@@ -1648,11 +1635,11 @@
             "en": "KYUN SU",
             "mm": "ကျွန်းစု"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "oQ8xGCkKsQ4OVIYB",
+        "id": "b0aa64ec-68ec-4193-aa55-df6da7385654",
         "code": "MYEIK",
         "short": {
             "en": "MAMANA",
@@ -1662,11 +1649,11 @@
             "en": "MYEIK",
             "mm": "မြိတ်"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "Ppv50cDzzlRxNmae",
+        "id": "8e0c6229-0411-4299-9392-d8517efa4822",
         "code": "MYEIKASHAE",
         "short": {
             "en": "MAAHYA",
@@ -1676,11 +1663,11 @@
             "en": "MYEIK A SHE",
             "mm": "မြိတ်အရှေ့"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "4rCC9V4PSd4YsAJh",
+        "id": "f5b9dca3-1842-432f-a72a-e1447101a428",
         "code": "TANINTHARYI",
         "short": {
             "en": "TANATHA",
@@ -1690,11 +1677,11 @@
             "en": "TA NIN THAR YI-THA",
             "mm": "တနင်္သာရီ"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "cCye9cIXevApXJlQ",
+        "id": "7774a3fb-3fed-48fe-999c-85c0d3179730",
         "code": "PYIGYIMANDAING",
         "short": {
             "en": "PAKAMA",
@@ -1704,11 +1691,11 @@
             "en": "PYI GYI MAN DAING",
             "mm": "ပြည်ကြီးမဏ္ဍိုင်"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "cS52I0lfMyvTWzMG",
+        "id": "b7582738-605e-4683-8733-c9213eff6f65",
         "code": "PALAUK",
         "short": {
             "en": "PALATA",
@@ -1718,11 +1705,11 @@
             "en": "PA LAUK",
             "mm": "ပလောက်"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "HIveIJYbrI1EbOUT",
+        "id": "69491c0e-7cd1-409e-bebd-08cf6c051a13",
         "code": "YEBYU",
         "short": {
             "en": "YAPHANA",
@@ -1732,11 +1719,11 @@
             "en": "YE BYU",
             "mm": "ရေဖြူ"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "Ryn-PPekVDXpAEDf",
+        "id": "1e070343-4413-4470-900f-c83aa9449121",
         "code": "KAWTHOUNG",
         "short": {
             "en": "KATHANA",
@@ -1746,11 +1733,11 @@
             "en": "KAW THOUNG",
             "mm": "ကော့သောင်း"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "fLdBC3RFRhjHX4QB",
+        "id": "b5e80ee2-2c29-465b-863e-51a6ad658b57",
         "code": "TANINTHARYI-YA",
         "short": {
             "en": "TATHAYA",
@@ -1760,11 +1747,11 @@
             "en": "TA NIN THAR YI",
             "mm": "တနင်္သာရီ"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "__xkpK1HophRS7cF",
+        "id": "41188b1e-cac6-4f23-a0f3-24c902471fd1",
         "code": "NGAYOKEKAUNG-TANINTHARYI",
         "short": {
             "en": "NGAYAKA",
@@ -1774,11 +1761,11 @@
             "en": "NGA YOKE KAUNG - TA NIN THAR YI",
             "mm": "ငရုတ်ကောင်း - တနင်္သာရီ"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "4lVk74GIFgGJik73",
+        "id": "544affc7-de50-4d68-abfb-8bb29246b364",
         "code": "MYEIKANOUT",
         "short": {
             "en": "MAAHNA",
@@ -1788,11 +1775,11 @@
             "en": "MYEIK A NOUT",
             "mm": "မြိတ်အနောက်"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "aawkfxJd8P2EXcpM",
+        "id": "79c6444a-730d-4b1a-9619-2153efc8bcb2",
         "code": "KARATHURI",
         "short": {
             "en": "KAYAYA",
@@ -1802,11 +1789,11 @@
             "en": "KA RA THU RI",
             "mm": "ကရသုရိ"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "Lxgvg1lRviXj2hts",
+        "id": "4c17ff7a-2fc0-43f5-b245-0df60554f9a3",
         "code": "LOUNGLON",
         "short": {
             "en": "LALANA",
@@ -1816,11 +1803,11 @@
             "en": "LOUNG LON",
             "mm": "လောင်းလုံ"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "VE1dfr8VmbWC7bBD",
+        "id": "c67d0115-409a-49bf-a551-a3baa8a62c6d",
         "code": "PALAW",
         "short": {
             "en": "PALANA",
@@ -1830,11 +1817,11 @@
             "en": "PALAW",
             "mm": "ပုလော"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "G82DW13qbQyudW-1",
+        "id": "cc24a1ce-7017-402c-a104-956e1bc381ba",
         "code": "KHAMAUKKYI",
         "short": {
             "en": "KHAMAKA",
@@ -1844,11 +1831,11 @@
             "en": "KHA MAUK KYI",
             "mm": "ခမောက်ကြီး"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "tp6aiGIW6qVI57Gx",
+        "id": "76df4782-6e46-4991-b565-9afd5e54c9d8",
         "code": "DAWEI",
         "short": {
             "en": "HTAWANA",
@@ -1858,11 +1845,11 @@
             "en": "DA WEI",
             "mm": "ထားဝယ်"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "5shTcXaLOO7usWtn",
+        "id": "744a57b1-c7cf-4f97-8bb7-7d6df1e3de69",
         "code": "KALEINAUNG",
         "short": {
             "en": "KALAAH",
@@ -1872,11 +1859,11 @@
             "en": "KA LEIN AUNG",
             "mm": "ကလိန်အောင်"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "CyEy8bq2KXD6WXsa",
+        "id": "fecd2909-cc2b-44c4-86a1-a1c376c1a81e",
         "code": "MYITTA",
         "short": {
             "en": "MATANA",
@@ -1886,11 +1873,11 @@
             "en": "MYIT TA",
             "mm": "မေတာ"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "j6sVngCzR4IPqRB6",
+        "id": "022d8508-c756-4f84-a823-69a0384d6223",
         "code": "THAYETCHAUNG",
         "short": {
             "en": "THAYAKHA",
@@ -1900,11 +1887,11 @@
             "en": "THA YET CHAUNG",
             "mm": "သရက်ချောင်း"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "sSxbuoBNIUhYJbNk",
+        "id": "443d1574-4e53-4f60-9db3-a1b85c178449",
         "code": "BOKEPYIN",
         "short": {
             "en": "BAPANA",
@@ -1914,11 +1901,11 @@
             "en": "BOKE PYIN",
             "mm": "ဘုတ်ပြင်း"
         },
-        "stateId": "X8rt_XwuTgAggCju",
+        "stateId": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "stateCode": "6"
     },
     {
-        "id": "UpGyPd6L25VEdPd3",
+        "id": "234828bc-d543-4c5d-b48d-7a0eb8f74d28",
         "code": "SHWEGYIN",
         "short": {
             "en": "YAKANA",
@@ -1928,11 +1915,11 @@
             "en": "SHWEG YIN",
             "mm": "ရွှေကျင်"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "ZT984n-G_XLezmO6",
+        "id": "a1f90f0c-55c2-4ce5-8136-1a6498618233",
         "code": "KAWA",
         "short": {
             "en": "KAWANA",
@@ -1942,11 +1929,11 @@
             "en": "KA WA",
             "mm": "ကဝ"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "C_dmO3JjxIJVZdNj",
+        "id": "d0461e39-312f-4de8-bf62-a1bc62788ee7",
         "code": "PAUNDE",
         "short": {
             "en": "PATATA",
@@ -1956,11 +1943,11 @@
             "en": "PAUN DE",
             "mm": "ပေါင်းတည်"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "TlduR30XkXtXbhfo",
+        "id": "7fa34e8d-32da-46b8-b5ee-8ebeb4429c6c",
         "code": "KYAUKKYI",
         "short": {
             "en": "KAKANA",
@@ -1970,11 +1957,11 @@
             "en": "KYAUK KYI",
             "mm": "ကျောက်ကြီး"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "-VzMq7MK3J6reN4x",
+        "id": "b78230a1-48ff-4e41-927b-41ae7bc77af5",
         "code": "MINHLA-THAYAWADY",
         "short": {
             "en": "MALANA",
@@ -1984,11 +1971,11 @@
             "en": "MIN HLA",
             "mm": "မင်းလှ"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "c7eSHFdzmh_ZIvf5",
+        "id": "b1537a05-2c4f-443d-87b4-b5b6a0facbef",
         "code": "DAIKU",
         "short": {
             "en": "DAOUNA",
@@ -1998,11 +1985,11 @@
             "en": "DAIK U",
             "mm": "ဒိုက်ဦး"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "QGuKr1seDZSSpu-U",
+        "id": "c14eba01-bd43-4ecc-94c9-2287e9f0ab21",
         "code": "KYAUKTAGA",
         "short": {
             "en": "KATAKHA",
@@ -2012,11 +1999,11 @@
             "en": "KYAUK TA GA",
             "mm": "ကျောက်တံခါး"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "rhBMvVSYNlHhHT8j",
+        "id": "c6e254ac-3188-46e3-98ef-a55f8a8f6b41",
         "code": "TANATPIN",
         "short": {
             "en": "THANAPA",
@@ -2026,11 +2013,11 @@
             "en": "TANATPIN",
             "mm": "သနပ်ပင်"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "p1pZ6RWsTbPyQibO",
+        "id": "45d99cdf-6361-4f0c-b03f-759f29d2287b",
         "code": "WAW",
         "short": {
             "en": "WAMANA",
@@ -2040,11 +2027,11 @@
             "en": "WAW",
             "mm": "ဝေါ"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "iBIC-ue3p-hAAjDT",
+        "id": "9d2aba53-675f-49d6-9086-428e798322e1",
         "code": "PADAUNG",
         "short": {
             "en": "PATANA",
@@ -2054,11 +2041,11 @@
             "en": "PA DAUNG",
             "mm": "ပန်းတောင်း"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "uHs8NPhl809Nlgr9",
+        "id": "14c3daeb-c34a-4a2f-96ed-633791c4f6e0",
         "code": "SHWEDAUNG",
         "short": {
             "en": "YATANA",
@@ -2068,11 +2055,11 @@
             "en": "SHWE DAUNG",
             "mm": "ရွှေတောင်"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "-CbHiLiNdbyIoDWi",
+        "id": "3b690cae-0403-4a48-b93a-0c2e8285c5b9",
         "code": "GYOBINGAUK",
         "short": {
             "en": "KAPAKA",
@@ -2082,11 +2069,11 @@
             "en": "GYO BIN GAUK",
             "mm": "ကြို့ပင်ကောက်"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "-27Lh6FIUe_iMun5",
+        "id": "95b509fd-e806-4d83-b24d-941029951a72",
         "code": "MONYO",
         "short": {
             "en": "MANYANA",
@@ -2096,11 +2083,11 @@
             "en": "MONYO",
             "mm": "မိုးညို"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "M3kMDS86cRDzLn1U",
+        "id": "b099715b-d951-4722-b573-e0e0cc057e28",
         "code": "ZIGON",
         "short": {
             "en": "ZAKANA",
@@ -2110,11 +2097,11 @@
             "en": "ZIGON",
             "mm": "ဇီးကုန်း"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "PrLQtsR_v5CDj1Dr",
+        "id": "36f10237-b782-4188-a143-92691eaa1e7e",
         "code": "HTANTAPIN",
         "short": {
             "en": "HTATAPA",
@@ -2124,11 +2111,11 @@
             "en": "HTAN TA PIN",
             "mm": "ထန်းတပင်"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "821GRLWIQ9Aa6657",
+        "id": "ef301542-e903-4d87-8145-f4b0626d0e16",
         "code": "PYU",
         "short": {
             "en": "PHAMANA",
@@ -2138,11 +2125,11 @@
             "en": "PYU",
             "mm": "ဖြူး"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "_y6hCtHBCIuNaAcU",
+        "id": "95c67321-2c5f-4a09-b190-aa2365ddbf22",
         "code": "TOUNGOO",
         "short": {
             "en": "TANGANA",
@@ -2152,11 +2139,11 @@
             "en": "TOUNGOO",
             "mm": "တောင်ငူ"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "d7g19L0K4Z7iDKr7",
+        "id": "8f3fe949-1f77-45c3-8585-f0e09c7bc986",
         "code": "YAEDASHE",
         "short": {
             "en": "YATAYA",
@@ -2166,11 +2153,11 @@
             "en": "YAE DA SHE",
             "mm": "ရေတာရှည်"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "YYL-AhnQfi-W-c5j",
+        "id": "ce808d4b-8337-4370-922b-6be16ffdafef",
         "code": "LETPADAN",
         "short": {
             "en": "LAPATA",
@@ -2180,11 +2167,11 @@
             "en": "LET PA DAN",
             "mm": "လက်ပံတန်း"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "ehJklS2qpFDjXA3w",
+        "id": "164b11f5-8721-481d-98d3-b2434776cac0",
         "code": "OKPO",
         "short": {
             "en": "AHPHANA",
@@ -2194,11 +2181,11 @@
             "en": "OKPO",
             "mm": "အုတ်ဖို"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "Ci_V0duRSfL9k0e2",
+        "id": "45eedbd4-b10d-4a38-8827-f421709a4d86",
         "code": "THEGON",
         "short": {
             "en": "THAKANA",
@@ -2208,11 +2195,11 @@
             "en": "THE GON",
             "mm": "သဲကုန်း"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "O1gjsyITz72gvxcm",
+        "id": "c75d969d-38b7-487a-8adc-f4e330e88c74",
         "code": "PAUKKHAUNG",
         "short": {
             "en": "PAKHATA",
@@ -2222,25 +2209,11 @@
             "en": "PAUKKHAUNG",
             "mm": "ပေါက်ခေါင်း"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "SUCOHZqGZDJkUfOI",
-        "code": "OKPHAT",
-        "short": {
-            "en": "AHPHANA",
-            "mm": "အဖန"
-        },
-        "name": {
-            "en": "OK PHAT",
-            "mm": "အုတ်ဖျက်"
-        },
-        "stateId": "zBMPM_jGuwbus35I",
-        "stateCode": "7"
-    },
-    {
-        "id": "sHvIn8plwy-U9nnB",
+        "id": "87955908-02d7-4c70-a9d0-f70e2dec3468",
         "code": "THONSAE",
         "short": {
             "en": "THASANA",
@@ -2250,11 +2223,11 @@
             "en": "THON SAE",
             "mm": "သုံးဆယ်"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "ZHSzwEabWO-B2dw_",
+        "id": "0c29304b-766b-42e9-b354-d036f602cc4e",
         "code": "KAYTUMATI",
         "short": {
             "en": "KATATA",
@@ -2264,11 +2237,11 @@
             "en": "KAY TU MA TI",
             "mm": "ကေတုမတီ"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "7CaefjA3UboaXAT5",
+        "id": "2e9508dd-adb9-42ee-afc2-74ed3ab43f46",
         "code": "KUAUKKONE",
         "short": {
             "en": "KAKANA",
@@ -2278,11 +2251,11 @@
             "en": "KUAUK KONE",
             "mm": "​ကျောက်ကုန်း"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "04QudjFQ5UBP4tGm",
+        "id": "dd62466e-eff3-4c2f-8044-076b5f81e227",
         "code": "BAGO",
         "short": {
             "en": "PAKHANA",
@@ -2292,11 +2265,11 @@
             "en": "BAGO",
             "mm": "ပဲခူး"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "onEU1_dRNHW4DyTq",
+        "id": "bd9e38ba-5ee2-4662-81d6-615fd2f06154",
         "code": "PYAY",
         "short": {
             "en": "PAMANA",
@@ -2306,11 +2279,11 @@
             "en": "PYAY",
             "mm": "ပြည်"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "OAVACVgdGLOkVHou",
+        "id": "b89e7af1-467c-43cf-b846-4e7687af02de",
         "code": "THAYAWADY",
         "short": {
             "en": "THAWATA",
@@ -2320,11 +2293,11 @@
             "en": "THA YA WA DY",
             "mm": "သာယာဝတီ"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "PsHaEttTtrWpvdO5",
+        "id": "fdd76389-b025-4e0d-805c-5890b3c44d99",
         "code": "NYAUNGLEBIN",
         "short": {
             "en": "NYALAPA",
@@ -2334,11 +2307,11 @@
             "en": "NYAUNG LE BIN",
             "mm": "ညောင်လေးပင်"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "4_X2AfTojfceN7Kz",
+        "id": "1454beef-af76-4539-916a-4c2664927905",
         "code": "OATWIN",
         "short": {
             "en": "AHTANA",
@@ -2348,11 +2321,11 @@
             "en": "OA TWIN",
             "mm": "အုတ်တွင်း"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "NWb7HcLUSYMVB4xx",
+        "id": "0ef94014-8fae-4029-aab9-e6711e35e1c0",
         "code": "NATTALIN",
         "short": {
             "en": "NATALA",
@@ -2362,11 +2335,11 @@
             "en": "NAT TA LIN",
             "mm": "နတ်တလင်း"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "i_7MrNemGTYJSCP8",
+        "id": "e1c9b56f-3cb8-4dc6-8030-fb2cd6c7b6ee",
         "code": "PYUNTANSAR",
         "short": {
             "en": "PATASA",
@@ -2376,11 +2349,11 @@
             "en": "PYUN TAN SAR",
             "mm": "ပြွန်တန်ဆာ"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "RhlPpoepmQgdWjOe",
+        "id": "34ccf339-f258-4cca-8b3f-e344b210fc88",
         "code": "MADAUNK",
         "short": {
             "en": "MADANA",
@@ -2390,11 +2363,11 @@
             "en": "MA DAUNK",
             "mm": "မဒေါက်"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "IYmG827ZQpD1tb8K",
+        "id": "2fdeb8cd-21f1-41e7-9a36-41852dc7e7b0",
         "code": "PAENWEKONE",
         "short": {
             "en": "PANAKA",
@@ -2404,11 +2377,11 @@
             "en": "PAE NWE KONE",
             "mm": "ပဲနွယ်ကုန်း"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "UK3d5u7Ty8FTgCHR",
+        "id": "34e689db-15ec-412b-bc81-eac297a36783",
         "code": "PAUNGTALAE",
         "short": {
             "en": "PATALA",
@@ -2418,11 +2391,11 @@
             "en": "PAUNG TA LAE",
             "mm": "ပေါင်းတလည်"
         },
-        "stateId": "zBMPM_jGuwbus35I",
+        "stateId": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "stateCode": "7"
     },
     {
-        "id": "o0z5cVWPkfga0pyE",
+        "id": "0d27abfe-767f-409a-ba98-10ea8541f5bc",
         "code": "MINBU",
         "short": {
             "en": "MABANA",
@@ -2432,11 +2405,11 @@
             "en": "MIN BU",
             "mm": "မင်းဘူး"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "-nNgh5Szy3N2LskT",
+        "id": "75bd4ca0-a654-42e6-81d0-c22f85618239",
         "code": "NGAPHAE",
         "short": {
             "en": "NGAPHANA",
@@ -2446,11 +2419,11 @@
             "en": "NGA PHAE",
             "mm": "ငဖဲ"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "v0ZputQ6bhO_vhJd",
+        "id": "349ced23-912b-4adb-ab20-01a4a1c04f73",
         "code": "PWINTPHYU",
         "short": {
             "en": "PAPHANA",
@@ -2460,11 +2433,11 @@
             "en": "PWINT PHYU",
             "mm": "ပွင့်ဖြူ"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "Qd-lgt1oEldKNE3f",
+        "id": "63f3d1a5-aa93-44f4-9ecb-cc95bd41fb85",
         "code": "SAKU",
         "short": {
             "en": "SAKANA",
@@ -2474,11 +2447,11 @@
             "en": "SA KU",
             "mm": "စကု"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "Sn67HyZFmmxqFSDL",
+        "id": "14d39ce6-7b49-4720-9826-fc7149f387e8",
         "code": "SALIN",
         "short": {
             "en": "SALANA",
@@ -2488,11 +2461,11 @@
             "en": "SA LIN",
             "mm": "စလင်း"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "yUNhDY1bl1rX7fvG",
+        "id": "32254c05-af90-4eb3-9786-2cfa1336e842",
         "code": "MYAING",
         "short": {
             "en": "MAMANA",
@@ -2502,11 +2475,11 @@
             "en": "MYAING",
             "mm": "မြိုင်"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "5M0UcVWxY26ER3nY",
+        "id": "214e6c28-a0ad-458e-9d5f-576e75232f5b",
         "code": "PAUK",
         "short": {
             "en": "PAMANA",
@@ -2516,11 +2489,11 @@
             "en": "PAUK",
             "mm": "ပေါက်"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "1PPglEpG0LyA9wOV",
+        "id": "05694515-0bcb-4e63-ab80-0a37f58db74f",
         "code": "YAYSAKYO",
         "short": {
             "en": "YASAKA",
@@ -2530,11 +2503,11 @@
             "en": "YAY SA KYO",
             "mm": "ရေစကြို"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "u3XHrGVuLkP932L1",
+        "id": "06143446-8300-4baf-9cab-6641b4d07726",
         "code": "KAMMA",
         "short": {
             "en": "KAMANA",
@@ -2544,11 +2517,11 @@
             "en": "KAM MA",
             "mm": "ကံမ"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "HpbZ9_MMh6YUbCI_",
+        "id": "432fa540-34d9-4afb-b3eb-33b18e439dd6",
         "code": "MINHLA-MAGWAY",
         "short": {
             "en": "MALANA",
@@ -2558,11 +2531,11 @@
             "en": "MIN HLA-MAGWAY",
             "mm": "မင်းလှ"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "qy7AtOaGjDKGprio",
+        "id": "4f67f90a-bf06-4681-9392-52e3013baba2",
         "code": "THAYET",
         "short": {
             "en": "THAYANA",
@@ -2572,11 +2545,11 @@
             "en": "THA YET",
             "mm": "သရက်"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "fUxJOjaAiiy0356D",
+        "id": "16ce33e3-bd58-414f-925b-df78eaa7ce33",
         "code": "SINPAUNGWAE",
         "short": {
             "en": "SAPAWA",
@@ -2586,11 +2559,11 @@
             "en": "SIN PAUNG WAE",
             "mm": "ဆင်ပေါင်ဝဲ"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "_c7XH023HJPZvcJh",
+        "id": "b7222119-5cf8-412a-8b5d-19a93e5b6a57",
         "code": "HSAW",
         "short": {
             "en": "SAMANA",
@@ -2600,11 +2573,11 @@
             "en": "HSAW",
             "mm": "ဆော"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "Eh1eTvWgbavFg45U",
+        "id": "61b9be83-9d74-46c5-a29f-f5a00427efc4",
         "code": "MINTONE",
         "short": {
             "en": "MATANA",
@@ -2614,11 +2587,11 @@
             "en": "MIN TONE",
             "mm": "မင်းတုန်း"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "FNrPp_Z5o4gNZklS",
+        "id": "17ead9df-f332-4fbf-884e-f03275ef2114",
         "code": "TAUNGDWINGYI",
         "short": {
             "en": "TATAKA",
@@ -2628,11 +2601,11 @@
             "en": "TAUNG DWIN GYI",
             "mm": "တောင်တွင်းကြီး"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "DK9mE0XT7ZYgvTQM",
+        "id": "8fcaf666-93d2-4de8-b4a3-7eda3bf3f038",
         "code": "HTILIN",
         "short": {
             "en": "HTALANA",
@@ -2642,11 +2615,11 @@
             "en": "HTI LIN",
             "mm": "ထီးလင်း"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "w86KZCx2ugIvayhp",
+        "id": "c4fa5e62-76d3-49fd-9048-bd5094975f71",
         "code": "CHAUK",
         "short": {
             "en": "KHAMANA",
@@ -2656,11 +2629,11 @@
             "en": "CHAUK",
             "mm": "ချောက်"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "CVkO0hqyM-0pgWDn",
+        "id": "cf019e34-098b-4c60-a836-1fdf3cd2bbc4",
         "code": "MYAYHTAE",
         "short": {
             "en": "MAHTANA",
@@ -2670,11 +2643,11 @@
             "en": "MYAY HTAE",
             "mm": "မြေထဲ"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "3NHkosvrHv8S-1ha",
+        "id": "3c0d6727-3728-4718-98cf-95c0a8dfc817",
         "code": "AUNGLAN",
         "short": {
             "en": "AHLANA",
@@ -2684,11 +2657,11 @@
             "en": "AUNG LAN",
             "mm": "အောင်လံ"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "qeA9kgXZQYVd04SF",
+        "id": "df06ac73-b8d9-4640-99a6-0ea2c74a3ed8",
         "code": "MYOTHIT-MAGWAY",
         "short": {
             "en": "MATHANA",
@@ -2698,11 +2671,11 @@
             "en": "MYO THIT-MAGWAY",
             "mm": "မြို့သစ်"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "u7FQzukIDn1kf2zl",
+        "id": "26c4c3ce-46f2-4494-9a8a-7ee47479d098",
         "code": "PAKOKKU",
         "short": {
             "en": "PAKHAKA",
@@ -2712,11 +2685,11 @@
             "en": "PA KOK KU",
             "mm": "ပခုက္ကူ"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "Ti55O51SEo0BvjPc",
+        "id": "09e9d193-d39c-4724-9ee3-e4125ad92bc0",
         "code": "MAGWAY",
         "short": {
             "en": "MAKANA",
@@ -2726,11 +2699,11 @@
             "en": "MA GWAY",
             "mm": "မကွေး"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "tsFnZj8yaujKVydq",
+        "id": "c54fac66-dfba-4d1d-9886-5f82ac020b2b",
         "code": "SEIKPHYU",
         "short": {
             "en": "SAPHANA",
@@ -2740,11 +2713,11 @@
             "en": "SEIK PHYU",
             "mm": "ဆိပ်ဖြူ"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "FkVx4E-5dJ8FqTag",
+        "id": "3837f9f6-20d4-4833-9712-ee9982f81ba4",
         "code": "SAYTOTTARA",
         "short": {
             "en": "SATAYA",
@@ -2754,11 +2727,11 @@
             "en": "SAY TOT TA RA",
             "mm": "စေတုတ္တရာ"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "CYhfYyTEGDaD7YA7",
+        "id": "007b3ce6-5ff0-49b5-93dd-a2c826782207",
         "code": "YAYNANCHAUNG",
         "short": {
             "en": "YANAKHA",
@@ -2768,11 +2741,11 @@
             "en": "YAY NAN CHAUNG",
             "mm": "ရေနံချောင်း"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "6X-2nBE2egyCnITm",
+        "id": "ce43438a-382d-4175-9ecd-9c728cb86fd3",
         "code": "GANGAW",
         "short": {
             "en": "GAGANA",
@@ -2782,11 +2755,11 @@
             "en": "GAN GAW",
             "mm": "ဂန့်ဂေါ"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "GqjXbKk_8a3dpAJr",
+        "id": "8d775441-834f-4110-895c-bb18e0cc2114",
         "code": "KYAUKHTU",
         "short": {
             "en": "KAHTANA",
@@ -2796,11 +2769,11 @@
             "en": "KYAUK HTU",
             "mm": "ကျောက်ထု"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "baal5VnZ-P1vZRQ8",
+        "id": "8b82a74f-73e1-4878-924b-4e1a38114c25",
         "code": "YAW",
         "short": {
             "en": "YAMANA",
@@ -2810,11 +2783,11 @@
             "en": "YAW",
             "mm": "ယော"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "91IeSpgF5_2X6v2N",
+        "id": "8da54493-74bc-4232-8d21-7d0fe5eefd98",
         "code": "NATMAUK",
         "short": {
             "en": "NAMANA",
@@ -2824,11 +2797,11 @@
             "en": "NAT MAUK",
             "mm": "နတ်မောက်"
         },
-        "stateId": "u431U0SGuX9lkur-",
+        "stateId": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "stateCode": "8"
     },
     {
-        "id": "Yy-x1u7JXiC0mRLN",
+        "id": "f32a8e6a-054e-4357-acac-ecac424d36c6",
         "code": "KYAUKSE",
         "short": {
             "en": "KASANA",
@@ -2838,11 +2811,11 @@
             "en": "KYAUK SE",
             "mm": "ကျောက်ဆည်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "s24xhSz9-fi9r8i5",
+        "id": "e805cf19-1c42-4331-aef2-398d62c7a9a4",
         "code": "MYITTHAR",
         "short": {
             "en": "MATHANA",
@@ -2852,11 +2825,11 @@
             "en": "MYIT THAR",
             "mm": "မြစ်သား"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "wdr4b2Cn4LEmA6pU",
+        "id": "af7e5330-a2d7-4920-8cea-af87689c6b54",
         "code": "AUNGMYETHARZAN",
         "short": {
             "en": "AHMAZA",
@@ -2866,11 +2839,11 @@
             "en": "AUNG MYE THAR ZAN",
             "mm": "အောင်မြေသာဇံ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "dJZW945YDHGv3-eQ",
+        "id": "bb1d2342-5e15-4935-b107-2576504b98be",
         "code": "CHANMYATHARZI",
         "short": {
             "en": "KHAMASA",
@@ -2880,11 +2853,11 @@
             "en": "CHAN MYA THAR ZI",
             "mm": "ချမ်းမြေ့သာစည်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "9QdAyBnMDEqdW1zz",
+        "id": "2b9c5e28-58fa-47a5-8ddd-04d6489f2064",
         "code": "MAHAAUNGMYE",
         "short": {
             "en": "MAHAMA",
@@ -2894,11 +2867,11 @@
             "en": "MA HA AUNG MYE",
             "mm": "မဟာအောင်မြေ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "DKdjQ8olqz-vpfiy",
+        "id": "474e030a-cd81-4ccf-8210-1baeded50deb",
         "code": "ZABUTHIRI",
         "short": {
             "en": "ZABATHA",
@@ -2908,11 +2881,11 @@
             "en": "ZA BU THIRI",
             "mm": "ဇမ္ဗူသီရိ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "ynThlvLeMFOR0N8I",
+        "id": "f2e0659a-fb7d-4cb8-b8f9-b8621068bb8d",
         "code": "KYAUKPADAUNG",
         "short": {
             "en": "KAPATA",
@@ -2922,11 +2895,11 @@
             "en": "KYAUK PA DAUNG",
             "mm": "ကျောက်ပန်းတောင်း"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "_8EmrD5ns9rLwYPm",
+        "id": "1af14156-0c94-492e-9964-c9a6e283a372",
         "code": "PATHEINGYI",
         "short": {
             "en": "PATHAKA",
@@ -2936,11 +2909,11 @@
             "en": "PA THEIN GYI",
             "mm": "ပုသိမ်ကြီး"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "ZpnOLsYWQmCb-RHM",
+        "id": "c5a38773-293b-4c75-8598-c872294c4132",
         "code": "TADAU",
         "short": {
             "en": "TATAOU",
@@ -2950,11 +2923,11 @@
             "en": "TADAU",
             "mm": "တံတားဦး"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "447CkZG492J8TwnW",
+        "id": "2fb06b91-14fe-46ac-87f4-51ad10b7fbc5",
         "code": "SINGAING",
         "short": {
             "en": "SAKATA",
@@ -2964,11 +2937,11 @@
             "en": "SIN GAING",
             "mm": "စဉ့်ကိုင်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "zCAl687RBvKXg9vF",
+        "id": "ddccf85b-64d3-4cfc-9bbb-a87cf5565f58",
         "code": "SINKU",
         "short": {
             "en": "SAKANA",
@@ -2978,11 +2951,11 @@
             "en": "SIN KU",
             "mm": "စဉ့်ကူး"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "gN77WiQ859GFd4r0",
+        "id": "cc10fe64-4f76-4a3b-a03d-d340b9243b11",
         "code": "OTTARATHIRI",
         "short": {
             "en": "AUTATHA",
@@ -2992,11 +2965,11 @@
             "en": "OT TA RA THIRI",
             "mm": "ဥတ္တရသီရိ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "xn3kFcvdyd3mh4Gq",
+        "id": "bf90d664-9f5a-4b29-a1be-b6fce3025bd3",
         "code": "POBBATHIRI",
         "short": {
             "en": "PABATHA",
@@ -3006,11 +2979,11 @@
             "en": "POB BA THIRI",
             "mm": "ပုဗ္ဗသီရိ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "I7D-R0RwijzMAyvQ",
+        "id": "280becc6-a75c-4bcc-b161-98dfb44ab674",
         "code": "KUME",
         "short": {
             "en": "KAMANA",
@@ -3020,11 +2993,11 @@
             "en": "KU ME",
             "mm": "ကူမဲ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "WzRc32_yKbZ5S0F3",
+        "id": "1ed4b0e5-a258-48d0-99be-d6fa62715869",
         "code": "MAYMYO",
         "short": {
             "en": "MAMANA",
@@ -3034,11 +3007,11 @@
             "en": "MAY MYO",
             "mm": "မေမြို့"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "rq4exxAlROXKaNgl",
+        "id": "1b489b00-9895-4c3e-be73-362738844458",
         "code": "MANNSHAEMYAUK",
         "short": {
             "en": "MAYAMA",
@@ -3048,11 +3021,11 @@
             "en": "MANN SHAE MYAUK",
             "mm": "မန်းရှေ့မြောက်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "VMEyAxuTkt1-qyEV",
+        "id": "1a3423e5-15fc-41e4-bd1a-26dc6e8afc05",
         "code": "AMARAPURA",
         "short": {
             "en": "AHMAYA",
@@ -3062,11 +3035,11 @@
             "en": "A MA RA PU RA",
             "mm": "အမရပူရ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "VuCC5mC1Enm9NP3m",
+        "id": "8236dee3-62e6-4e9a-a547-a138ffd0fcca",
         "code": "NATOGYI",
         "short": {
             "en": "NAHTAKA",
@@ -3076,11 +3049,11 @@
             "en": "NA TO GYI",
             "mm": "နွားထိုးကြီး"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "BhYX-gtw-pd8GucA",
+        "id": "a3dbbfe6-1f39-436f-999c-0ba9b5044e42",
         "code": "MANNNAUKMYAUK",
         "short": {
             "en": "MANAMA",
@@ -3090,11 +3063,11 @@
             "en": "MANN NAUK MYAUK",
             "mm": "မန်းနောက်မြောက်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "dJucp8ldRbUocA0Q",
+        "id": "005c4762-a7fb-446f-990e-0c8ccd6a6a18",
         "code": "MANNNAUKTAUNG",
         "short": {
             "en": "MANATA",
@@ -3104,11 +3077,11 @@
             "en": "MANN NAUK TAUNG",
             "mm": "မန်းနောက်တောင်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "SNJTEZYEYYdSwdje",
+        "id": "331f8f03-c276-451c-aa62-c0d89deef4cb",
         "code": "MANNSHAEAUNG",
         "short": {
             "en": "MAYATA",
@@ -3118,11 +3091,11 @@
             "en": "MANN SHAE TAUNG",
             "mm": "မန်းရှေ့တောင်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "ctjxT1TVs-1j13z9",
+        "id": "488a72e8-fdee-4500-8c76-04442252630d",
         "code": "TATKON",
         "short": {
             "en": "TAKANA",
@@ -3132,11 +3105,11 @@
             "en": "TATKON",
             "mm": "တပ်ကုန်း"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "wMEvpIt1m0slHoPa",
+        "id": "dd82a199-1d9c-48a7-8d32-bbefeb6c3793",
         "code": "NYAUNGU",
         "short": {
             "en": "NYAOUNA",
@@ -3146,11 +3119,11 @@
             "en": "NYAUNG U",
             "mm": "ညောင်ဦး"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "VCeESLKeSCpbL2j9",
+        "id": "cada2a54-bc34-4923-8caa-acb43f2fbb29",
         "code": "MEIKTILA",
         "short": {
             "en": "MAHTALA",
@@ -3160,11 +3133,11 @@
             "en": "MEI KTI LA",
             "mm": "မိတ္ထီလာ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "2eZdnlvemYpeWH9j",
+        "id": "f9cc0084-974e-4829-849f-c30f08fc1818",
         "code": "WUNDWIN",
         "short": {
             "en": "WATANA",
@@ -3174,11 +3147,11 @@
             "en": "WUN DWIN",
             "mm": "ဝမ်းတွင်း"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "N-hNSUVP3h5LaI7r",
+        "id": "6097ae2d-ec62-4547-a342-aaae652a2515",
         "code": "TAGAUNG",
         "short": {
             "en": "TAKATA",
@@ -3188,11 +3161,11 @@
             "en": "TA GAUNG",
             "mm": "တကောင်း"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "w62qDkRBDwbiKMy8",
+        "id": "74141e1f-22bc-49b1-aa5b-b1acc3a57f56",
         "code": "PYIGYITAKHUN",
         "short": {
             "en": "PAKAKHA",
@@ -3202,11 +3175,11 @@
             "en": "PYI GYI TA KHUN",
             "mm": "ပြည်ကြီးတံခွန်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "rsGsFgXbYHgi8-9h",
+        "id": "cb49a4fa-c148-4f29-8fa6-3b1fe82b3d04",
         "code": "THAZI",
         "short": {
             "en": "THASANA",
@@ -3216,11 +3189,11 @@
             "en": "THA ZI",
             "mm": "သာစည်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "xlYsO9DL2khUNFkS",
+        "id": "72e63061-d8e2-4781-b17c-593bbf0a3946",
         "code": "MYINGYAN",
         "short": {
             "en": "MAKHANA",
@@ -3230,11 +3203,11 @@
             "en": "MYIN GYAN",
             "mm": "မြင်းခြံ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "I1b39XFHcpDNdncy",
+        "id": "40617a7c-131f-498f-9e08-1ef53f541cee",
         "code": "NGAZUN",
         "short": {
             "en": "NGAZANA",
@@ -3244,11 +3217,11 @@
             "en": "NGAN ZUN",
             "mm": "ငါန်းဇွန်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "hynvIcJ4p69iGeLO",
+        "id": "d71db851-cf8c-42e2-b604-a6f250644919",
         "code": "NGATHAYAUK",
         "short": {
             "en": "NGATHAYA",
@@ -3258,11 +3231,11 @@
             "en": "NGA THA YAUK",
             "mm": "ငါးသရောက်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "7FdSE4aRiwcHPyLW",
+        "id": "bddacced-1bde-458a-a2a6-eefb31068c46",
         "code": "MOGOK",
         "short": {
             "en": "MAKANA",
@@ -3272,11 +3245,11 @@
             "en": "MOGOK",
             "mm": "မိုးကုတ်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "dWmV8TALPKlT7X1W",
+        "id": "91e42a0e-4ba8-4828-9982-fc0403687f1a",
         "code": "PYINOOLWIN",
         "short": {
             "en": "PAOULA",
@@ -3286,11 +3259,11 @@
             "en": "PYIN OO LWIN",
             "mm": "ပြင်‌ဦးလွင်‌"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "HwGp-N5JK1eKCfF6",
+        "id": "1d4c1065-2098-4fb1-9511-ceb28aebf73b",
         "code": "THABEIKKYIN",
         "short": {
             "en": "THAPAKA",
@@ -3300,11 +3273,11 @@
             "en": "THA BEIK KYIN",
             "mm": "သပိတ်ကျင်း"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "IhhrvLN4RGPE_oI7",
+        "id": "19420ae2-14f2-44d4-8b4d-d1a65840575a",
         "code": "PYAWBWE",
         "short": {
             "en": "PABANA",
@@ -3314,11 +3287,11 @@
             "en": "PYAW BWE",
             "mm": "ပျော်ဘွယ်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "aV3n30bpYpfjftPe",
+        "id": "b56723a9-d326-489b-999f-321a96a47be0",
         "code": "YAMETHIN",
         "short": {
             "en": "YAMATHA",
@@ -3328,11 +3301,11 @@
             "en": "YA ME THIN",
             "mm": "ရမည်းသင်း"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "DQlUKc6ejvr4pYhu",
+        "id": "49a30097-7a71-4662-a9ee-d6ad7774bf9a",
         "code": "DEKKHINATHIRI",
         "short": {
             "en": "DAKHATHA",
@@ -3342,11 +3315,11 @@
             "en": "DEK KHI NA THIRI",
             "mm": "ဒက္ခိဏသီရိ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "vdYRqAR_EDMdkFvy",
+        "id": "a96dfd0f-2f5e-4770-bcb8-3c31457a0591",
         "code": "LEWE",
         "short": {
             "en": "LAWANA",
@@ -3356,11 +3329,11 @@
             "en": "LEWE",
             "mm": "လယ်ဝေး"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "jiUCUunNLErLnvyj",
+        "id": "d97d2016-9ffc-41d2-994d-60c60e49b5a7",
         "code": "PYINMANA",
         "short": {
             "en": "PAMANA",
@@ -3370,11 +3343,11 @@
             "en": "PYIN MA NA",
             "mm": "ပျဉ်းမနား"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "LqfEkS4_G1K-Kxnm",
+        "id": "1fc2b866-78af-45c8-bcd3-68e809c9cb82",
         "code": "ZEYARTHIRI",
         "short": {
             "en": "ZAYATHA",
@@ -3384,11 +3357,11 @@
             "en": "ZE YAR THIRI",
             "mm": "ဇေယျာသီရိ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "S-YlIvEXHe4FMHu_",
+        "id": "55bf8e82-9f69-4129-8d69-c4bb7205adb5",
         "code": "MADAYA",
         "short": {
             "en": "MATAYA",
@@ -3398,11 +3371,11 @@
             "en": "MA DA YA",
             "mm": "မတ္တရာ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "fdcDWBEXcCmIv96M",
+        "id": "a2659d00-7234-4f38-b77a-7216a1e77946",
         "code": "TAUNGTHA",
         "short": {
             "en": "TATHANA",
@@ -3412,11 +3385,11 @@
             "en": "TAUNG THA",
             "mm": "တောင်သာ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "5XPfw_dpPtzZ0fdL",
+        "id": "6ae0e9d7-4d3a-4689-b672-eb8c08eaff7a",
         "code": "MAHLAING",
         "short": {
             "en": "MALANA",
@@ -3426,11 +3399,11 @@
             "en": "MA HLAING",
             "mm": "မလှိုင်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "QLG4vgvPJVOnirhy",
+        "id": "777c844d-5613-4dd0-b491-f77b869f9a7c",
         "code": "CHANAYETHARZAN",
         "short": {
             "en": "KHAAHZA",
@@ -3440,11 +3413,11 @@
             "en": "CHAN AYE THAR ZAN",
             "mm": "ချမ်းအေးသာဇံ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "UP2KQOz9vaE_20FG",
+        "id": "00bc19a1-3cf7-4e4e-b019-904d109b0f6d",
         "code": "BAGAN",
         "short": {
             "en": "-",
@@ -3454,11 +3427,11 @@
             "en": "BAGAN",
             "mm": "ပုဂံ"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "A2i3KO_tPsZdZJX4",
+        "id": "211b098f-b64a-4c00-80a2-3df2b2ffe539",
         "code": "SHWEKYIN",
         "short": {
             "en": "YAKANA",
@@ -3468,11 +3441,11 @@
             "en": "SHWEKYIN",
             "mm": "ရွှေကျင်"
         },
-        "stateId": "5PflwjWItczLTOof",
+        "stateId": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "stateCode": "9"
     },
     {
-        "id": "3ZFbwzx4RgIWwqzz",
+        "id": "7baed85c-ee56-421b-b572-d312fd87b157",
         "code": "BILIN",
         "short": {
             "en": "BALANA",
@@ -3482,11 +3455,11 @@
             "en": "BI LIN",
             "mm": "ဘီလင်း"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "dfN0sOQvvrCtv0l-",
+        "id": "e0b5e5b4-48d0-456f-8e8f-19b448379fd0",
         "code": "PAUNG",
         "short": {
             "en": "PAMANA",
@@ -3496,11 +3469,11 @@
             "en": "PAUNG",
             "mm": "ပေါင်"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "IteUPxE6EGnDqbbn",
+        "id": "b2d108b2-dee6-4ca0-b21b-f4aeeae8d2fc",
         "code": "YE",
         "short": {
             "en": "YAMANA",
@@ -3510,11 +3483,11 @@
             "en": "YE",
             "mm": "ရေး"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "KpItim_6rbvbe0zU",
+        "id": "ab143ac4-9e22-4fc3-80ed-6a8d0d4bef34",
         "code": "KYAIKKHAMI",
         "short": {
             "en": "KAKHAMA",
@@ -3524,11 +3497,11 @@
             "en": "KYAIK KHA MI",
             "mm": "ကျိုက်ခမီ"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "ZymwfgXhM8w_XbHW",
+        "id": "6cea2648-4229-4695-aada-95226c6c3496",
         "code": "LAMINE",
         "short": {
             "en": "LAMANA",
@@ -3538,11 +3511,11 @@
             "en": "LA MINE",
             "mm": "လမိုင်း"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "LnLFtCrD8ijGqvVG",
+        "id": "e567201f-a6ce-4c7e-80ea-0d619eb472c0",
         "code": "CHAUNGZON",
         "short": {
             "en": "KHASANA",
@@ -3552,11 +3525,11 @@
             "en": "CHAUNG ZON",
             "mm": "ချောင်းဆုံ"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "hxWvHrSQsRSUXq1S",
+        "id": "9caa91a8-055d-4250-abf0-114351881897",
         "code": "KYAIKEMARAW",
         "short": {
             "en": "KAMAYA",
@@ -3566,11 +3539,11 @@
             "en": "KYAIKE MA RAW",
             "mm": "ကျိုက်မရော"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "RNlgtOGsd2L6G1LH",
+        "id": "31f08a9b-dac5-4a7d-960a-133a1e7f974c",
         "code": "MAWLAMYINE",
         "short": {
             "en": "MALAMA",
@@ -3580,11 +3553,11 @@
             "en": "MAW LA MYINE",
             "mm": "မော်လမြိုင်"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "7rgFP6a0MuSiivau",
+        "id": "8b500d8a-6645-4dfa-b266-fe3be86d1333",
         "code": "MUDON",
         "short": {
             "en": "MADANA",
@@ -3594,11 +3567,11 @@
             "en": "MUDON",
             "mm": "မုဒုံ"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "BRsNzV8svoNFVpdm",
+        "id": "8ca7a5b3-b1b4-42c6-a325-07a99e2aed00",
         "code": "THANBYUZAYAT",
         "short": {
             "en": "THAPHAYA",
@@ -3608,11 +3581,11 @@
             "en": "THAN BYU ZA YAT",
             "mm": "သံဖြူဇရပ်"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "ICN-j5aDsNvHfpt7",
+        "id": "4b1dcc8a-bc8c-4f33-905e-12e2837a758a",
         "code": "KYAIKTO",
         "short": {
             "en": "KAHTANA",
@@ -3622,11 +3595,11 @@
             "en": "KYAIK TO",
             "mm": "ကျိုက်ထို"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "r1P1_FN5TOTfeYfX",
+        "id": "6f647619-1b9b-48eb-8905-68b4ef836417",
         "code": "THAHTON",
         "short": {
             "en": "THAHTANA",
@@ -3636,11 +3609,11 @@
             "en": "THAHTON",
             "mm": "သထုံ"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "Oc3qZ6TAbDCGzm9X",
+        "id": "98bdf4f7-0623-44a6-b3d1-b2127822e722",
         "code": "KHAWZAR",
         "short": {
             "en": "KHAZANA",
@@ -3650,11 +3623,11 @@
             "en": "KHAW ZAR",
             "mm": "ခေါဇာ"
         },
-        "stateId": "uQgglJ-AhohYQJNB",
+        "stateId": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "stateCode": "10"
     },
     {
-        "id": "hXv7BUQLa1ORBS85",
+        "id": "e61c5f30-722e-4787-a648-e767943b5297",
         "code": "GWA",
         "short": {
             "en": "GAMANA",
@@ -3664,11 +3637,11 @@
             "en": "GWA",
             "mm": "ဂွ"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "a5kASAP5stP2BOXC",
+        "id": "ad7303db-740f-4ab9-ba60-5c4c9ad5a773",
         "code": "MYEBON",
         "short": {
             "en": "MAPATA",
@@ -3678,11 +3651,11 @@
             "en": "MYE BON",
             "mm": "မြေပုံ"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "CLmdR7dJaNiP4N0J",
+        "id": "99e56bd7-0feb-418f-b4bc-d35927df882f",
         "code": "TAUNGPYO",
         "short": {
             "en": "TAPAWA",
@@ -3692,11 +3665,11 @@
             "en": "TAUNG PYO",
             "mm": "တောင်ပြိုလက်ဝဲဒ"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "Vl5ebxQn_qxGzpI7",
+        "id": "a5cbcdd4-e1b3-4847-991c-37e5390078cc",
         "code": "THANDWE",
         "short": {
             "en": "THATANA",
@@ -3706,11 +3679,11 @@
             "en": "THAN DWE",
             "mm": "သံတွဲ"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "8WA5b_JGAQGWvLwI",
+        "id": "c7580c4f-4c06-4f91-b9e3-e17526fbd2c3",
         "code": "BUTHIDAUNG",
         "short": {
             "en": "BATHATA",
@@ -3720,25 +3693,25 @@
             "en": "BU THI DAUNG",
             "mm": "ဘူးသီးတောင်"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "_gdnz83gPR0qaX-o",
+        "id": "0d9ce12b-95f8-446c-a1a8-a2b71e46e01c",
         "code": "MAUNG TAW",
         "short": {
-            "en": "BATHATA",
-            "mm": "ဘသတ"
+            "en": "MATANA",
+            "mm": "မတန"
         },
         "name": {
             "en": "MAUNGTAW",
             "mm": "မောင်းတော"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "TEzcGfrBKh9W5LSZ",
+        "id": "94d2019d-5547-4ae3-89f3-e2cdafc48a33",
         "code": "PONNAGYUN-1",
         "short": {
             "en": "PANATA",
@@ -3748,11 +3721,11 @@
             "en": "PON NA GYUN",
             "mm": "ပုဏ္ဏားကျွန်း"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "iuBuiTI1hatSutwf",
+        "id": "6b14db14-2e98-4750-84c4-b5cc8c49bb17",
         "code": "SITTWAY",
         "short": {
             "en": "SATANA",
@@ -3762,11 +3735,11 @@
             "en": "SIT TWAY",
             "mm": "စစ်တွေ"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "NJ_UUyhsZ69urvuk",
+        "id": "d90820de-c7c4-492f-9275-8217db34a2be",
         "code": "KYEINTALI",
         "short": {
             "en": "KATALA",
@@ -3776,11 +3749,11 @@
             "en": "KYEI NTA LI",
             "mm": "ကျိန္တလီ"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "DZ5iTDGEf_wPK_yO",
+        "id": "cebeb87c-d6ac-425b-90aa-4619114b79ae",
         "code": "AN",
         "short": {
             "en": "AHMANA",
@@ -3790,11 +3763,11 @@
             "en": "AN",
             "mm": "အမ်း"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "NkEsafi60YXgB1R8",
+        "id": "2b808647-2741-4ae5-9727-442d57b2b697",
         "code": "KYAUKPYU",
         "short": {
             "en": "KAPHANA",
@@ -3804,11 +3777,11 @@
             "en": "KYAUK PYU",
             "mm": "ကျောက်ဖြူ"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "B0xizr4QR0mRAsW8",
+        "id": "be3edd26-aaac-48f7-baad-2c8b8ca2ba95",
         "code": "MANNAUNG",
         "short": {
             "en": "MAAHNA",
@@ -3818,11 +3791,11 @@
             "en": "MANN AUNG",
             "mm": "မာန်အောင်"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "mUE3fc36BsLh3vIf",
+        "id": "d6c6f7a2-da44-4fc9-b8a5-252a1567e191",
         "code": "YANBYE",
         "short": {
             "en": "YABANA",
@@ -3832,11 +3805,11 @@
             "en": "YAN BYE",
             "mm": "ရမ်းဗြဲ"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "sFmS8GnBmMYJsLHR",
+        "id": "1ca8b552-2756-4763-b707-b45b2e0113d9",
         "code": "MAUNGTAW",
         "short": {
             "en": "MATANA",
@@ -3846,11 +3819,11 @@
             "en": "MAUNG TAW",
             "mm": "မောင်းတော"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "Fv6N-Md2_3a6_EMr",
+        "id": "af9b98e4-f652-4de2-9c61-8a830ef92c51",
         "code": "MINBYA",
         "short": {
             "en": "MAPANA",
@@ -3860,11 +3833,11 @@
             "en": "MIN BYA",
             "mm": "မင်းပြား"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "bhbhsMrZf1Hlxbi4",
+        "id": "d59c4666-ef11-4be4-aad8-35b8c30cc9f5",
         "code": "MYAUKU",
         "short": {
             "en": "MAOUNA",
@@ -3874,11 +3847,11 @@
             "en": "MYAUK U",
             "mm": "မြောက်ဦး"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "MXNQnSonoZpxcQmJ",
+        "id": "14f1a4b8-40c2-477b-a180-02990fd8d6cb",
         "code": "PAUKTAW",
         "short": {
             "en": "PATANA",
@@ -3888,11 +3861,11 @@
             "en": "PAUK TAW",
             "mm": "ပေါက်တော"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "KD_Y4qXlsHogtPK8",
+        "id": "6f1bac7b-7c76-4a2e-acae-2c632240af32",
         "code": "PONNAGYUN",
         "short": {
             "en": "PANAKA",
@@ -3902,11 +3875,11 @@
             "en": "PON NA GYUN",
             "mm": "ပုဏ္ဏားကျွန်း"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "jOUXDbW0H4OhAQMU",
+        "id": "d52672b7-40b6-4581-a28a-616bac68d9ae",
         "code": "YATHEDAUNG",
         "short": {
             "en": "YATHATA",
@@ -3916,11 +3889,11 @@
             "en": "YA THE DAUNG",
             "mm": "ရသေ့တောင်"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "jX1hM22WVl_-_IHj",
+        "id": "e92cca3d-62c3-4031-b59a-1ce95300f7ae",
         "code": "KYAUKTAW",
         "short": {
             "en": "KATANA",
@@ -3930,11 +3903,11 @@
             "en": "KYAUK TAW",
             "mm": "ကျောက်တော်"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "ibFQDVT8iPws8DVW",
+        "id": "a48773d6-ae55-4f61-abb2-33467c1c2693",
         "code": "TOUNGUP",
         "short": {
             "en": "TAKANA",
@@ -3944,11 +3917,11 @@
             "en": "TOUNGUP",
             "mm": "တောင်ကုတ်"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "M3ufwykApSG0IO8n",
+        "id": "c499db12-0677-4e89-9279-c9f367a69f67",
         "code": "MAEI",
         "short": {
             "en": "MAAHTA",
@@ -3958,11 +3931,11 @@
             "en": "MAEI",
             "mm": "မအီ"
         },
-        "stateId": "OfeDuBL9FsUHKi8j",
+        "stateId": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "stateCode": "11"
     },
     {
-        "id": "iDAG41mvlUp7D0Qy",
+        "id": "ecb3fe37-35e3-41e7-bc43-71dd2e4113bb",
         "code": "DAGONMYOTHIT(EAST)",
         "short": {
             "en": "DAGAYA",
@@ -3972,11 +3945,11 @@
             "en": "DAGON MYOTHIT(EAST)",
             "mm": "ဒဂုံမြို့သစ် (အရှေ့)"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "_4sJlYCailnh394X",
+        "id": "1a534ddd-590a-4000-9412-5df59955521e",
         "code": "DAWBON",
         "short": {
             "en": "DAPANA",
@@ -3986,11 +3959,11 @@
             "en": "DAW BON",
             "mm": "ဒေါပုံ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "_Agvhuwan67YtEIt",
+        "id": "2d5bfd88-403b-4e0d-b072-307896f70781",
         "code": "SOUTHOKKALAPA",
         "short": {
             "en": "OUKATA",
@@ -4000,11 +3973,11 @@
             "en": "SOUTH OKKALAPA",
             "mm": "တောင်ဥက္ကလာ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "KAMe9hxWURfLzOu2",
+        "id": "d8ec5cf3-52b1-4709-870d-a4543c830e29",
         "code": "THAKAYTA",
         "short": {
             "en": "THAKATA",
@@ -4014,11 +3987,11 @@
             "en": "THA KAY TA",
             "mm": "သာကေတ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "-v8PkAOXg8VmBrGE",
+        "id": "32d4ca63-2784-4db7-b797-e9d18dcef21e",
         "code": "THINGANGYUN",
         "short": {
             "en": "THAGAKA",
@@ -4028,11 +4001,11 @@
             "en": "THIN GAN GYUN",
             "mm": "သင်္ဃန်းကျွန်း"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "9-gh-5mvajAICDVj",
+        "id": "ce2834d4-c8f6-43fc-badb-e527a9c36f96",
         "code": "YANKIN",
         "short": {
             "en": "YAKANA",
@@ -4042,11 +4015,11 @@
             "en": "YAN KIN",
             "mm": "ရန်ကင်း"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "KxYyjXCcKG9YPMXS",
+        "id": "40f360ce-6da4-4b6f-8d7c-651081114afb",
         "code": "HMAWBY",
         "short": {
             "en": "MABANA",
@@ -4056,11 +4029,11 @@
             "en": "HMAWBY",
             "mm": "မှော်ဘီ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "IgnX35_WOSUU5VDK",
+        "id": "a7107bf8-97c6-4515-93e1-6d488cb792d9",
         "code": "MINGALADON",
         "short": {
             "en": "MAGADA",
@@ -4070,11 +4043,11 @@
             "en": "MIN GA LA DON",
             "mm": "မင်္ဂလာဒုံ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "pwd98xktrwoB9r_p",
+        "id": "a2129312-5f93-4814-baae-8ea113bb4711",
         "code": "SHWEPYITHA",
         "short": {
             "en": "YAPATHA",
@@ -4084,11 +4057,11 @@
             "en": "SHWE PYI THA",
             "mm": "ရွှေပြည်သာ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "wNDgPSwNpyuw976f",
+        "id": "2e40935b-45f2-4d50-a9f6-22e97df3ab48",
         "code": "TAIKKYI",
         "short": {
             "en": "TAKANA",
@@ -4098,11 +4071,11 @@
             "en": "TAIKKYI",
             "mm": "တိုက်ကြီး"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "W-AROOoTuOy-t1s3",
+        "id": "0b1fd623-ed65-410b-b237-b9a1295c1e7a",
         "code": "DALA",
         "short": {
             "en": "DALANA",
@@ -4112,11 +4085,11 @@
             "en": "DALA",
             "mm": "ဒလ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "Rx0yPNNtvqGUrbiu",
+        "id": "8cef5e09-2178-4231-8748-d3b21b0df425",
         "code": "KUNGYANGON",
         "short": {
             "en": "KAKHAKA",
@@ -4126,11 +4099,11 @@
             "en": "KUN GYAN GON",
             "mm": "ကွမ်းခြံကုန်း"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "wFAAKH5JvFbJvff2",
+        "id": "4a6316a4-86b0-44c1-aa29-d0fb9351496b",
         "code": "THANLYIN",
         "short": {
             "en": "THALANA",
@@ -4140,11 +4113,11 @@
             "en": "THAN LYIN",
             "mm": "သန်လျင်"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "XG00tDKHHiYtaBk6",
+        "id": "9e7c5ca9-6258-40ea-8d6c-9df84a2f8a72",
         "code": "THONGWA",
         "short": {
             "en": "THAKHANA",
@@ -4154,11 +4127,11 @@
             "en": "THON GWA",
             "mm": "သုံးခွ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "pMXkEkxPi_-0OxUO",
+        "id": "5a0a6617-befd-425d-a94b-3f82df7f7269",
         "code": "TWANTAY",
         "short": {
             "en": "TATANA",
@@ -4168,11 +4141,11 @@
             "en": "TWAN TAY",
             "mm": "တွံတေး"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "c-Oxfy5rbPXNudl_",
+        "id": "6073ba68-549a-40c4-84f4-7515b4a9b236",
         "code": "BAHAN",
         "short": {
             "en": "BAHANA",
@@ -4182,11 +4155,11 @@
             "en": "BAHAN",
             "mm": "ဗဟန်း"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "8Y7cH7ZIMdDScbKl",
+        "id": "50f8ce58-4d3a-47d1-b871-a642b448b609",
         "code": "HLAING",
         "short": {
             "en": "LAMANA",
@@ -4196,11 +4169,11 @@
             "en": "HLAING",
             "mm": "လှိုင်"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "OjJkyZqewximexrE",
+        "id": "3d8cf71d-e0bb-4957-af21-24ac2549928d",
         "code": "KYAUKTADA",
         "short": {
             "en": "KATATA",
@@ -4210,11 +4183,11 @@
             "en": "KYAUK TA DA",
             "mm": "ကျောက်တံတား"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "7xuMGxFX_CCYK-J1",
+        "id": "b8653689-ceb6-4cd2-9500-eda4942c95a8",
         "code": "KYIMYINDINE",
         "short": {
             "en": "KAMATA",
@@ -4224,11 +4197,11 @@
             "en": "KYI MYIN DINE",
             "mm": "ကြည့်မြင်တိုင်"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "YIiRkpSlTrPj2FT0",
+        "id": "443d19f5-aa8c-4311-a702-a9490fe87da7",
         "code": "LATHA",
         "short": {
             "en": "LATHANA",
@@ -4238,11 +4211,11 @@
             "en": "LATHA",
             "mm": "လသာ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "gWYtrRsyMtQEzgJK",
+        "id": "9d2d951f-3f82-4f51-a42f-ebec61084487",
         "code": "MAYANGON",
         "short": {
             "en": "MAYAKA",
@@ -4252,11 +4225,11 @@
             "en": "MAYAN GON",
             "mm": "မရမ်းကုန်း"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "cVe5VrIN8yHOZW_7",
+        "id": "a436f783-6133-4476-92db-6cabb0f4f76a",
         "code": "HTANTABIN",
         "short": {
             "en": "HTATAPA",
@@ -4266,11 +4239,11 @@
             "en": "HTAN TA BIN",
             "mm": "ထန်းတပင်"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "64RVmkzB8opdqNWG",
+        "id": "78b693f0-af2e-4c62-81e5-93d5b982d556",
         "code": "TAMWAY",
         "short": {
             "en": "TAMANA",
@@ -4280,11 +4253,11 @@
             "en": "TA MWAY",
             "mm": "တာမွေ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "Uk2JoaMQq2mQSzxL",
+        "id": "bf809612-1d9a-4284-929a-990f38dd0ab8",
         "code": "HLINETHAYA",
         "short": {
             "en": "LATHAYA",
@@ -4294,11 +4267,11 @@
             "en": "HLINE THA YA",
             "mm": "လှိုင်သာယာ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "kRhoTjBgXZg1Yiz1",
+        "id": "c27f5265-3219-4d33-9366-566166c73a00",
         "code": "SANGYOUNG",
         "short": {
             "en": "SAKHANA",
@@ -4308,11 +4281,11 @@
             "en": "SAN GYOUNG",
             "mm": "စမ်းချောင်း"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "0EL9r8HLdKldiYAK",
+        "id": "02d00c0c-ef27-413e-bd3e-0e951382e180",
         "code": "BOTAHTAUNG",
         "short": {
             "en": "BATAHTA",
@@ -4322,11 +4295,11 @@
             "en": "BO TA HTAUNG",
             "mm": "ဗိုလ်တထောင်"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "x6CTcduRa3RIQ-UG",
+        "id": "e332aad5-e3ab-47ad-bb4c-6c15f49c100f",
         "code": "SEIKKYI/KHANAUNGTO",
         "short": {
             "en": "SAKAKHA",
@@ -4336,11 +4309,11 @@
             "en": "SEIKKYI/KHANAUNGTO",
             "mm": "ဆိပ်ကြီးခနောင်တို"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "V1hY619qSyGNpqVw",
+        "id": "70cc533c-6e0b-436d-937e-a5f846dde33f",
         "code": "KAMAYUT",
         "short": {
             "en": "KAMAYA",
@@ -4350,11 +4323,11 @@
             "en": "KA MA YUT",
             "mm": "ကမာရွတ်"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "hTRvooxvhMF95MIX",
+        "id": "0f54e3dc-e8f1-4008-81e8-c682fefcd187",
         "code": "COCOGYUN",
         "short": {
             "en": "KAKAKA",
@@ -4364,11 +4337,11 @@
             "en": "CO CO GYUN",
             "mm": "ကိုကိုးကျွန်း"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "DYk8ijZlc2dtbGeZ",
+        "id": "08a53ca9-fd8f-4e1b-b97a-927c038a3dd7",
         "code": "DAGON",
         "short": {
             "en": "DAGANA",
@@ -4378,11 +4351,11 @@
             "en": "DAGON",
             "mm": "ဒဂုံ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "oKLw6WHQSvfdQVgj",
+        "id": "6bfdfd0a-0591-4561-90a5-1e401fdacc02",
         "code": "MINGALATAUNGNYUNT",
         "short": {
             "en": "MAGATA",
@@ -4392,11 +4365,11 @@
             "en": "MINGALA TAUNG NYUNT",
             "mm": "မင်္ဂလာ‌တောင်ညွန့်"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "oAIpEryyl6pOobUS",
+        "id": "96db8bf7-2e4d-4c7a-a508-abf730c7c2bd",
         "code": "NORTHOKKALAPA",
         "short": {
             "en": "OUKAMA",
@@ -4406,11 +4379,11 @@
             "en": "NORTH OKKALAPA",
             "mm": "မြောက်ဥက္ကလာ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "dKFgvJZN0z3Qffve",
+        "id": "d6a3f4e1-b6cd-4903-9413-7e517a822cbd",
         "code": "KHAYAN",
         "short": {
             "en": "KHAYANA",
@@ -4420,11 +4393,11 @@
             "en": "KHAYAN",
             "mm": "ခရမ်း"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "PKvlyTQgNvm1kZ2e",
+        "id": "d557eeef-f815-4de3-add4-ff8f9f24c7e0",
         "code": "SOUTHDAGON",
         "short": {
             "en": "DAGATA",
@@ -4434,11 +4407,11 @@
             "en": "SOUTH DAGON",
             "mm": "ဒဂုံမြို့သစ် (တောင်)"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "ZUAjaf3uH78FqtCJ",
+        "id": "f2665003-406a-4d91-8183-ef87562a719e",
         "code": "NORTHDAGON",
         "short": {
             "en": "DAGAMA",
@@ -4448,11 +4421,11 @@
             "en": "NORTH DAGON",
             "mm": "ဒဂုံမြို့သစ် (မြောက်)"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "nniwTR3vq2uB9de5",
+        "id": "aabc56fe-08bf-405a-8cea-985d7d15c1ed",
         "code": "LANMADAW",
         "short": {
             "en": "LAMATA",
@@ -4462,11 +4435,11 @@
             "en": "LAN MA DAW",
             "mm": "လမ်းမတော်"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "ozGRPYKD2UYfSduC",
+        "id": "2bf5496f-4091-4c81-8ec6-85c500dd86c8",
         "code": "DAGONMYOTHIT(SEIKKAN)",
         "short": {
             "en": "DAGASA",
@@ -4476,11 +4449,11 @@
             "en": "DAGON MYOTHIT(SEIKKAN)",
             "mm": "ဒဂုံဆိပ်ကမ်း"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "YuxsuAcI3DHipJaf",
+        "id": "1caf1248-feae-4adc-873f-d3078639db60",
         "code": "HLEGU",
         "short": {
             "en": "LAKANA",
@@ -4490,25 +4463,25 @@
             "en": "HLEGU",
             "mm": "လှည်းကူး"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "KZFQuHHRo7fanPlq",
+        "id": "652f38bf-84db-49eb-88c4-60149d790deb",
         "code": "SHWEPAUKKAN",
         "short": {
-            "en": "OUKAMA",
-            "mm": "ဥကမ"
+            "en": "YAPAKA",
+            "mm": "ရပက"
         },
         "name": {
             "en": "SHWE PAUK KAN",
             "mm": "ရွှေပေါက်ကံ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "7sTroQM7vfZnm0F9",
+        "id": "be66f8ae-545a-4752-8adf-7cdf98842667",
         "code": "SEIKKAN",
         "short": {
             "en": "SAKANA",
@@ -4518,11 +4491,11 @@
             "en": "SEIKKAN",
             "mm": "ဆိပ်ကမ်း"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "oeaNIvKbSL7pEy_O",
+        "id": "24fe48ca-8aa3-4c0e-b8da-f6fc0c2c7f2a",
         "code": "PABEDAN",
         "short": {
             "en": "PABATA",
@@ -4532,11 +4505,11 @@
             "en": "PA BE DAN",
             "mm": "ပန်းဘဲတန်း"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "rAJ6wXly9AWfqysi",
+        "id": "93a20128-763c-4c3c-98f4-6b2b71ff996d",
         "code": "PAZUNTAUNG",
         "short": {
             "en": "PAZATA",
@@ -4546,11 +4519,11 @@
             "en": "PA ZUN TAUNG",
             "mm": "ပုဇွန်တောင်"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "tBH7Joa7ckmBNwpd",
+        "id": "57a11b1f-2737-404b-9c30-26c3fdadd181",
         "code": "INSEIN",
         "short": {
             "en": "AHSANA",
@@ -4560,11 +4533,11 @@
             "en": "INSEIN",
             "mm": "အင်းစိန်"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "p9d5igJorVIy2w8M",
+        "id": "f06a4cb6-2062-4088-abb0-355e1045df01",
         "code": "AHLON",
         "short": {
             "en": "AHLANA",
@@ -4574,11 +4547,11 @@
             "en": "AHLON",
             "mm": "အလုံ"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "YxyWBsDrCAzgbSAZ",
+        "id": "e69cf9dc-e895-4055-b398-e33dcc20fdf9",
         "code": "KAWHMU",
         "short": {
             "en": "KAMANA",
@@ -4588,11 +4561,11 @@
             "en": "KAW HMU",
             "mm": "ကော့မှူး"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "9zwTEJmARZAq32fK",
+        "id": "adc92289-f5f4-4b69-8725-2c2d34cf9312",
         "code": "KYAUKTAN",
         "short": {
             "en": "KATANA",
@@ -4602,11 +4575,11 @@
             "en": "KYAUK TAN",
             "mm": "ကျောက်တန်း"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "8n9pK6cxtHoVd3_B",
+        "id": "64f58142-5dce-45db-a705-3c08d2414981",
         "code": "TATAR",
         "short": {
             "en": "TATAHTA",
@@ -4616,11 +4589,11 @@
             "en": "TATAR",
             "mm": "တံတား"
         },
-        "stateId": "Zvxm3m8cAwCeDgz1",
+        "stateId": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "stateCode": "12"
     },
     {
-        "id": "cGKynSQJAgrRJ6Wn",
+        "id": "c348652f-1ede-4c19-ba75-4aef6c0f9bd9",
         "code": "PANGLONG",
         "short": {
             "en": "PALANA",
@@ -4630,11 +4603,11 @@
             "en": "PANG LONG",
             "mm": "ပင်လုံ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "6uqpDBxXoMx9EvK0",
+        "id": "5fba2ac3-1232-4aa6-b64f-cce6d4e26b17",
         "code": "MANTON",
         "short": {
             "en": "MATATA",
@@ -4644,25 +4617,25 @@
             "en": "MAN TON",
             "mm": "မန်တုံ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "HeAxc7XUS8RkGgfu",
+        "id": "b659595d-74e6-4adf-8b30-42da8a7f89a0",
         "code": "MINEYE",
         "short": {
-            "en": "MAYANA",
-            "mm": "မရန"
+            "en": "MAYATA",
+            "mm": "မရတ"
         },
         "name": {
             "en": "MINE YE",
             "mm": "မိုင်းရယ်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "CiNgv2LY4cV1PIca",
+        "id": "e43d94ce-0a17-4646-9402-2c36c6844373",
         "code": "NAPHANG",
         "short": {
             "en": "NAPHANA",
@@ -4672,25 +4645,11 @@
             "en": "NA PHANG",
             "mm": "နားဖန့်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "QsZfm51DL_syLEhb",
-        "code": "MINEYAN",
-        "short": {
-            "en": "MAYANA",
-            "mm": "မယန"
-        },
-        "name": {
-            "en": "MINE YAN",
-            "mm": "မိုင်းယန်"
-        },
-        "stateId": "DZ1kOrvrt-7LntG4",
-        "stateCode": "13"
-    },
-    {
-        "id": "u3caa414o1ouInJM",
+        "id": "4a431576-4410-414a-8a8c-3c16751dce10",
         "code": "PHEKON",
         "short": {
             "en": "PHAKHANA",
@@ -4700,11 +4659,11 @@
             "en": "PHE KON",
             "mm": "ဖယ်ခုံ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "yK9qb86bmqL1dR86",
+        "id": "4e71f429-4103-427d-92a1-ae2528d103ee",
         "code": "KARLI",
         "short": {
             "en": "KALADA",
@@ -4714,11 +4673,11 @@
             "en": "KARLI",
             "mm": "ကာလီ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "SR1cgGZhRfE2GxSv",
+        "id": "94e96de9-45c9-4fe0-9f09-517899a41465",
         "code": "KYAUKTALONGYI",
         "short": {
             "en": "KATALA",
@@ -4728,25 +4687,11 @@
             "en": "KYAUK TA LON GYI",
             "mm": "ကျောက်တလုံးကြီး"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "-3irfvmlk3QdiNhJ",
-        "code": "MINESAN-MONSAN",
-        "short": {
-            "en": "MASATA",
-            "mm": "မစတ"
-        },
-        "name": {
-            "en": "MINESAN-MONSAN",
-            "mm": "မိုင်းစံ"
-        },
-        "stateId": "DZ1kOrvrt-7LntG4",
-        "stateCode": "13"
-    },
-    {
-        "id": "RwmbIFLuvSjor95X",
+        "id": "93e3342a-a770-40c0-a08d-542190f7250b",
         "code": "MINEPHYAT",
         "short": {
             "en": "MAPHANA",
@@ -4756,11 +4701,11 @@
             "en": "MINE PHYAT",
             "mm": "မိုင်းဖြတ်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "QmrGUfcnaRW06U5b",
+        "id": "aa5471dd-4822-4ff3-b834-05a394da7e8c",
         "code": "TALAY",
         "short": {
             "en": "TALANA",
@@ -4770,25 +4715,11 @@
             "en": "TA LAY",
             "mm": "တာလေ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "lfwo4BHmTvU4am25",
-        "code": "MAUKME",
-        "short": {
-            "en": "MAMANA",
-            "mm": "မမန"
-        },
-        "name": {
-            "en": "MAUK ME",
-            "mm": "မောက်မယ်"
-        },
-        "stateId": "DZ1kOrvrt-7LntG4",
-        "stateCode": "13"
-    },
-    {
-        "id": "iNeqXK1Ae-IcMr5Z",
+        "id": "02e178f7-d4e3-4dff-aa8e-5f8e24a5ffaa",
         "code": "CHINSHWEHAW",
         "short": {
             "en": "KHAYAHA",
@@ -4798,25 +4729,11 @@
             "en": "CHIN SHWE HAW",
             "mm": "ချင်းရွှေဟော်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "ccwXdiDxMIYURMFO",
-        "code": "PANYAN",
-        "short": {
-            "en": "PAYANA",
-            "mm": "တခလ"
-        },
-        "name": {
-            "en": "PANYAN",
-            "mm": "တာချီလိတ်"
-        },
-        "stateId": "DZ1kOrvrt-7LntG4",
-        "stateCode": "13"
-    },
-    {
-        "id": "_hqk2Z1PsQM3GQN_",
+        "id": "1979077c-fc7b-401c-9cf4-d652cb1d224f",
         "code": "NYAUNGTAYAR",
         "short": {
             "en": "-",
@@ -4826,11 +4743,11 @@
             "en": "NYAUNG TA YAR",
             "mm": "ညောင်တရာ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "pwLLM4xGBExqRAWU",
+        "id": "8e0743a0-8e4e-4c00-9a7c-e82ee9d2eaea",
         "code": "MAWHTIKE",
         "short": {
             "en": "MAHTATA",
@@ -4840,11 +4757,11 @@
             "en": "MAW HTIKE",
             "mm": "မော်ထိုက်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "jyLhxqYbb4Y-wpQF",
+        "id": "132328b3-c0c2-4158-a29b-6cb199980126",
         "code": "MINE KOKE",
         "short": {
             "en": "MAKHATA",
@@ -4854,11 +4771,11 @@
             "en": "MINE KOKE",
             "mm": "မိုင်းခုတ်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "RQcTT-3ZuXn5KgvM",
+        "id": "9c879428-91a5-4067-ab9a-04778dd59f1b",
         "code": "AUNGPAN",
         "short": {
             "en": "AHPANA",
@@ -4868,11 +4785,11 @@
             "en": "AUNG PAN",
             "mm": "အောင်ပန်း"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "XkxZbqLH9IZrVC5s",
+        "id": "0f017195-1d04-49de-81e3-4b82b83a8037",
         "code": "AYETHARYAR",
         "short": {
             "en": "AHTHAYA",
@@ -4882,11 +4799,11 @@
             "en": "AYE THAR YAR",
             "mm": "အေးသာယာ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "NGK8eW-N-W8yZgK0",
+        "id": "0ea1bb58-730e-461a-95fd-d24f1121a61d",
         "code": "HEHO",
         "short": {
             "en": "HAHANA",
@@ -4896,11 +4813,11 @@
             "en": "HEHO",
             "mm": "ဟဲဟိုး"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "bNgbwzIbRiLNQuJg",
+        "id": "8e514c35-d6e9-4cd0-90c6-ac0e45d512f0",
         "code": "KALAW",
         "short": {
             "en": "KALANA",
@@ -4910,11 +4827,11 @@
             "en": "KA LAW",
             "mm": "က‌လော"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "FbIvm68X3U3mB2hb",
+        "id": "c1e85001-ee10-4e31-943f-966d7f006f8a",
         "code": "MINEPAUK",
         "short": {
             "en": "MAPAHTA",
@@ -4924,11 +4841,11 @@
             "en": "MINE PAUK",
             "mm": "မိုင်းပေါက်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "97Z783GG4y2GmuUf",
+        "id": "ee79b5cb-0f68-4c7f-90d4-dbbb51ef15ac",
         "code": "KENGTAUNG",
         "short": {
             "en": "KATATA",
@@ -4938,11 +4855,11 @@
             "en": "KENG TAUNG",
             "mm": "ကျိုင်းတောင်း"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "oMS2Q6J4_wa56jPm",
+        "id": "b3493040-1442-4fbe-ab30-a22b5664e9ef",
         "code": "YATSAUK",
         "short": {
             "en": "YASANA",
@@ -4952,11 +4869,11 @@
             "en": "YAT SAUK",
             "mm": "ရက်စောက်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "twRnXz36Lcd2I6ux",
+        "id": "53483fcb-2699-4e6e-97ca-36aa05e19587",
         "code": "MINESAT",
         "short": {
             "en": "MASANA",
@@ -4966,11 +4883,11 @@
             "en": "MINE SAT",
             "mm": "မိုင်းဆတ်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "uSSRQosMmJvIyWPX",
+        "id": "5fb14e60-4ff0-4f3f-92b1-cdbaa53ebbe8",
         "code": "MINETONE",
         "short": {
             "en": "MATANA",
@@ -4980,11 +4897,11 @@
             "en": "MINE TONE",
             "mm": "မိုင်းတုံ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "9HzCkgfxR5QYbZRI",
+        "id": "292c1f78-3fb5-4ada-92d9-f9bc2e332753",
         "code": "MYINMU",
         "short": {
             "en": "MAMANA",
@@ -4994,11 +4911,11 @@
             "en": "MYIN MU",
             "mm": "မြင်းမူ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
-        "stateCode": "13"
+        "stateId": "2b20411c-d0fc-4647-b442-63f94855b57a",
+        "stateCode": "5"
     },
     {
-        "id": "Ethe3bgatSl0-Rnq",
+        "id": "613c3e93-31c4-454b-9321-56c3aebaec43",
         "code": "MINE YAL",
         "short": {
             "en": "MARATA",
@@ -5008,11 +4925,11 @@
             "en": "MINE YAL",
             "mm": "မိုင်းရယ်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "aPqbSUOOlAklv7io",
+        "id": "8807cd29-cac4-4e93-9dca-6c6a200859aa",
         "code": "MONEKHA",
         "short": {
             "en": "-",
@@ -5022,11 +4939,11 @@
             "en": "MONE KHA",
             "mm": "မုန်းခ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "Py1oGQov2TsfCGZ6",
+        "id": "3f296b81-570c-4e2f-b597-4d66e419a042",
         "code": "SHWENYAUNG",
         "short": {
             "en": "YANYANA",
@@ -5036,11 +4953,11 @@
             "en": "SHWE NYAUNG",
             "mm": "ရွှေညောင်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "nZLSh5y4NkngUgxb",
+        "id": "2ea36ce7-d8ee-4f26-afe3-53e6aa6d9607",
         "code": "NANTIT",
         "short": {
             "en": "-",
@@ -5050,11 +4967,11 @@
             "en": "NAN TIT",
             "mm": "နန်တစ်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "PRG6AMRZ_16upoPY",
+        "id": "aaff665a-3c39-4fea-8060-3cfaf090e4e2",
         "code": "KHOLAN",
         "short": {
             "en": "KHALANA",
@@ -5064,11 +4981,11 @@
             "en": "KHO LAN",
             "mm": "ခိုလန်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "jjfOa6t--G_6PzWj",
+        "id": "869bffd7-3f9d-487d-a061-cedb4621ebd5",
         "code": "MINE HTONE",
         "short": {
             "en": "MAHTANA",
@@ -5078,11 +4995,11 @@
             "en": "MINE HTONE",
             "mm": "မိုင်းထုံ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "lx1vTOGIeFoZCD5a",
+        "id": "509345a9-d93a-4ba8-a2ee-be94632db865",
         "code": "PAN LAUNG",
         "short": {
             "en": "PALAHTA",
@@ -5092,11 +5009,11 @@
             "en": "PAN LONG",
             "mm": "ပန်လုံ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "eTGyff_a8h-bDxb4",
+        "id": "57468f13-55b5-4f48-85c9-b729e703af37",
         "code": "TONETAR",
         "short": {
             "en": "TATANA",
@@ -5106,11 +5023,11 @@
             "en": "TONE TAR",
             "mm": "တုန်တာ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "oECwG4VQz8QTGRPL",
+        "id": "b6711b1d-aec2-4c49-bf68-1c2f2ff9796b",
         "code": "MINE YAUNG",
         "short": {
             "en": "MAYAHTA",
@@ -5120,11 +5037,11 @@
             "en": "MINE YAUNG",
             "mm": "မိုင်းယောင်း"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "nWJTiPaOvya2fdfd",
+        "id": "138665b6-4b03-42d6-9019-8e460af6de13",
         "code": "MANKAN",
         "short": {
             "en": "MAKAHTA",
@@ -5134,11 +5051,11 @@
             "en": "MANKAN",
             "mm": "မန္ကန္"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "mooTznEddVE3oyEa",
+        "id": "5e11aae0-d87f-4554-b0bf-4573dacc6241",
         "code": "KUNLON",
         "short": {
             "en": "KALATA",
@@ -5148,11 +5065,11 @@
             "en": "KUN LON",
             "mm": "ကွမ်းလုံ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "MaerUsWhYIwAWyFG",
+        "id": "6196008f-873c-49e8-89c6-8dc24480b0ea",
         "code": "LAUKINE",
         "short": {
             "en": "LAKANA",
@@ -5162,11 +5079,11 @@
             "en": "LAU KINE",
             "mm": "လောက်ကိုင်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "YgL1aw4MpTPyWVMy",
+        "id": "0c02cfe3-bc52-4e44-826e-8308193bb026",
         "code": "TACHILEIK",
         "short": {
             "en": "TAKHALA",
@@ -5176,11 +5093,11 @@
             "en": "TA CHI LEIK",
             "mm": "တာချီလိတ်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "unoGo4FBiB9-Kupc",
+        "id": "e579e511-d030-4a5d-87bd-ff5001533d55",
         "code": "KUTKAI",
         "short": {
             "en": "KAKHANA",
@@ -5190,11 +5107,11 @@
             "en": "KUT KAI",
             "mm": "ကွက်ခိုင်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "rnpk9R0BhAPA9Y-r",
+        "id": "a567902f-3ab3-4739-b63f-827a7e2e4635",
         "code": "MINEKOKE",
         "short": {
             "en": "MAKANA",
@@ -5204,11 +5121,11 @@
             "en": "MINE KOKE",
             "mm": "မိုင်းကော"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "eZJrP4m1KTo9yOTe",
+        "id": "f7e629e9-d8dc-4013-945a-c68898e258aa",
         "code": "KEHSI",
         "short": {
             "en": "KATHANA",
@@ -5218,11 +5135,11 @@
             "en": "KEHSI",
             "mm": "ကျေးသီ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "nRdydABz957Vidfn",
+        "id": "1b8e6fbc-41d8-4622-bbaa-21e2875a2ca1",
         "code": "HOMANE",
         "short": {
             "en": "HAMANA",
@@ -5232,11 +5149,11 @@
             "en": "HO MANE",
             "mm": "ဟိုမိန်း"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "Slv-0GjHKCJXG34f",
+        "id": "a77ea888-1e1b-4f5a-b8bf-76d2772de230",
         "code": "MONEKOE",
         "short": {
             "en": "MAKATA",
@@ -5246,11 +5163,11 @@
             "en": "MONE KOE",
             "mm": "မုန်းကိုး"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "3S_I9rN7DzNAADdc",
+        "id": "5b65d59f-dce9-4ea6-ad74-bac074cbf949",
         "code": "NANHSAM-NORTH",
         "short": {
             "en": "NAHSANA",
@@ -5260,11 +5177,11 @@
             "en": "NANHSAM-NORTH",
             "mm": "နမ့်ဆန်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "pELariH_u43L5iCj",
+        "id": "de528412-319b-4466-8109-21687f846bc3",
         "code": "PINDAYA",
         "short": {
             "en": "PATAYA",
@@ -5274,11 +5191,11 @@
             "en": "PIN DA YA",
             "mm": "ပင်းတယ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "R3jmS07-FcUCBEgH",
+        "id": "a49a5e61-21bc-497b-a4ac-b72f487eee5f",
         "code": "LECHAR",
         "short": {
             "en": "LAKHANA",
@@ -5288,11 +5205,11 @@
             "en": "LE CHAR",
             "mm": "လဲချား"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "qL9Y9sl2S86xVVLy",
+        "id": "75fff6a5-c1d4-4c57-8a63-b1d5339bf59e",
         "code": "NAMKHAM",
         "short": {
             "en": "NAKHANA",
@@ -5302,11 +5219,11 @@
             "en": "NAM KHAM",
             "mm": "နန့်ခမ်း"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "zqy8NN6yZS5tp924",
+        "id": "d1752ea5-3d71-4ae5-92af-7340c7f6bfcd",
         "code": "MINEMAW",
         "short": {
             "en": "MAMAHTA",
@@ -5316,11 +5233,11 @@
             "en": "MINE MAW",
             "mm": "မိုင်းမော"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "2d0Kj2a4ZhRnmwlo",
+        "id": "4ce484eb-8975-40ad-a3d6-9bf0517677a8",
         "code": "MINEYAUNG",
         "short": {
             "en": "MAYATA",
@@ -5330,11 +5247,11 @@
             "en": "MINE YAUNG",
             "mm": "မိုင်းယောင်း"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "YBcxm7JXP86eKVHD",
+        "id": "81d3b35b-416e-44c6-990f-9613ec78e619",
         "code": "HOPAN",
         "short": {
             "en": "HAPATA",
@@ -5344,11 +5261,11 @@
             "en": "HO PAN",
             "mm": "ဟိုပန်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "HkXF3uhqwdCB2Hc-",
+        "id": "148e807a-547f-446b-ad33-fa229e49057a",
         "code": "PANLON",
         "short": {
             "en": "PALATA",
@@ -5358,11 +5275,11 @@
             "en": "PAN LON",
             "mm": "ပန်းလောင်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "RODwSIYll3IMW1ot",
+        "id": "74ea5ec7-292c-4092-8630-fbc3505c54f8",
         "code": "PANWINE",
         "short": {
             "en": "PAWANA",
@@ -5372,11 +5289,11 @@
             "en": "PAN WINE",
             "mm": "ပန်ဝိုင်း"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "k2fLF3uERdPmEGzB",
+        "id": "cd4eb136-6060-4e11-a517-eebfb324c223",
         "code": "KENGTUNG",
         "short": {
             "en": "KATANA",
@@ -5386,11 +5303,11 @@
             "en": "KENG TUNG",
             "mm": "ကျိုင်းတုံ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "Sqt3pTF5ARckJPHS",
+        "id": "abb53dd8-8d6c-4176-b27a-e5a73e1a9a33",
         "code": "MINEKAT",
         "short": {
             "en": "MAKHANA",
@@ -5400,11 +5317,11 @@
             "en": "MINE KAT",
             "mm": "မိုင်းခပ်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "J4kYY2Is7zc1UE0X",
+        "id": "c48ea2ca-e8d3-42aa-bce9-91587db2d781",
         "code": "MINELAR",
         "short": {
             "en": "MALANA",
@@ -5414,11 +5331,11 @@
             "en": "MINE LAR",
             "mm": "မိုင်းလား"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "b70YGTl0IGSXlK0H",
+        "id": "81ba5299-9244-49b8-bf9d-b146de14268e",
         "code": "HSIPAW",
         "short": {
             "en": "THAPANA",
@@ -5428,11 +5345,11 @@
             "en": "HSI PAW",
             "mm": "သီပေါ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "ra3h1Z2QG3-az8lD",
+        "id": "cb2962b0-eca4-4717-8f91-8932b265679d",
         "code": "KYAUKME",
         "short": {
             "en": "KAMANA",
@@ -5442,11 +5359,11 @@
             "en": "KYAUK ME",
             "mm": "ကျောက်မဲ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "j1i36EwOuqicUllI",
+        "id": "9094c05c-d8cf-457a-82e7-92bfa1f8f267",
         "code": "MABANE",
         "short": {
             "en": "MABANA",
@@ -5456,11 +5373,11 @@
             "en": "MA BANE",
             "mm": "မဘိန်း"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "pSlRHT5xmI33LctC",
+        "id": "63dfe5fb-f4ee-4b78-ba39-b54c5fddf137",
         "code": "MINELON",
         "short": {
             "en": "MALATA",
@@ -5470,11 +5387,11 @@
             "en": "MINE LON",
             "mm": "မိုင်းလုံ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "l85EqD3xGZCq01q9",
+        "id": "eb60ab61-3dbf-415b-a306-82e4755d5dab",
         "code": "MINENGAW",
         "short": {
             "en": "MANGANA",
@@ -5484,11 +5401,11 @@
             "en": "MINE NGAW",
             "mm": "မိုင်းငေါ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "ierX9yzC3nDJxnwb",
+        "id": "e68046e6-26a8-48c1-90bb-7d394d831b3d",
         "code": "MOMEIK",
         "short": {
             "en": "MAMATA",
@@ -5498,11 +5415,11 @@
             "en": "MO MEIK",
             "mm": "မိုးမိတ်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "lzbJIXlZ1qTOz-O4",
+        "id": "4c681488-47ac-497b-9fff-cd83748aaa7e",
         "code": "NAMTU",
         "short": {
             "en": "NAMATA",
@@ -5512,11 +5429,11 @@
             "en": "NA M TU",
             "mm": "နမ္မတူ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "4rgnjqkaCMYRGt_-",
+        "id": "ef421dff-4ef9-49bb-81e7-f19d249e9911",
         "code": "NAUNGKHIO",
         "short": {
             "en": "NAKHATA",
@@ -5526,11 +5443,11 @@
             "en": "NAUNG KHIO",
             "mm": "နောင်ချို"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "nDtuyKgcOizNAEGv",
+        "id": "a530aa89-5767-4b99-a727-e83907f1c694",
         "code": "LASHIO",
         "short": {
             "en": "LAYANA",
@@ -5540,11 +5457,11 @@
             "en": "LASHIO",
             "mm": "လားရှိုး"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "Ece5M61rFgFKKXCf",
+        "id": "e70239aa-eca3-4e97-b95d-66e730cd5901",
         "code": "TANTYAN",
         "short": {
             "en": "TAYANA",
@@ -5554,11 +5471,11 @@
             "en": "TANTYAN",
             "mm": "တန့်ယန်း"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "QHtZNDsv8GoGNlxF",
+        "id": "6dcdd991-76c1-478a-94d2-e0d6f08d3254",
         "code": "THEINNI",
         "short": {
             "en": "THANANA",
@@ -5568,11 +5485,11 @@
             "en": "THEIN NI",
             "mm": "သိန္နီ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "kNzKQzngDxzc_g4n",
+        "id": "07ec81f8-8b55-4060-a9b9-1b3b611bfc7a",
         "code": "KONGYAN",
         "short": {
             "en": "KAKANA",
@@ -5582,11 +5499,11 @@
             "en": "KON GYAN",
             "mm": "ကွမ်းယန်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "dednit0-iOqBoGwN",
+        "id": "4352aa7d-13c2-4f84-a78e-aee78c0a1a34",
         "code": "LINKHE",
         "short": {
             "en": "LAKHATA",
@@ -5596,11 +5513,11 @@
             "en": "LIN KHE",
             "mm": "လင်ခေး"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "kcpYBbyP4ahFBikz",
+        "id": "ee41fb74-72fa-456d-8ebf-4c9f5fc89a01",
         "code": "MINEPAN",
         "short": {
             "en": "MAPANA",
@@ -5610,11 +5527,11 @@
             "en": "MINEPAN",
             "mm": "မိုင်းပန်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "N9hZ4B1JjHnHU3NM",
+        "id": "51f229c4-3cfe-492d-ab96-36aad137d7df",
         "code": "MONE",
         "short": {
             "en": "MANANA",
@@ -5624,11 +5541,11 @@
             "en": "MONE",
             "mm": "မိုးနဲ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "B1SVY8koTJ_VlCEU",
+        "id": "45804c15-377f-43f5-8821-98c65bcc4fc2",
         "code": "KUNHING",
         "short": {
             "en": "KAHANA",
@@ -5638,11 +5555,11 @@
             "en": "KUN HING",
             "mm": "ကွန်ဟိန်း"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "gjt-eUneXWMpIgQc",
+        "id": "d2e13448-39ca-4fc1-b69e-8c9899b3dc41",
         "code": "LOILIN",
         "short": {
             "en": "LALANA",
@@ -5652,39 +5569,11 @@
             "en": "LOILIN",
             "mm": "လွိုင်လင်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "aFcAdCmjZ-bKvmVz",
-        "code": "MINENAUNG",
-        "short": {
-            "en": "MANATA",
-            "mm": "မနန"
-        },
-        "name": {
-            "en": "MINE NAUNG",
-            "mm": "မိုင်းနောင်"
-        },
-        "stateId": "DZ1kOrvrt-7LntG4",
-        "stateCode": "13"
-    },
-    {
-        "id": "88OdT1frFeY7_ZUA",
-        "code": "MANKHAN",
-        "short": {
-            "en": "MAKHANA",
-            "mm": "မခန"
-        },
-        "name": {
-            "en": "MAN KHAN",
-            "mm": "မန်းခမ်း"
-        },
-        "stateId": "DZ1kOrvrt-7LntG4",
-        "stateCode": "13"
-    },
-    {
-        "id": "U0_ur1lIzWjV2ADv",
+        "id": "cde3d252-6454-47d7-93d3-aaa3e98003dc",
         "code": "MANPHANT",
         "short": {
             "en": "MAPHATA",
@@ -5694,25 +5583,11 @@
             "en": "MAN PHANT",
             "mm": "မန်ဖန့်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "lqjtOzS5Z4GJ4pa0",
-        "code": "MONGKAI",
-        "short": {
-            "en": "MAKHANA",
-            "mm": "မခန"
-        },
-        "name": {
-            "en": "MONG KAI",
-            "mm": "မောက်ခိုင်"
-        },
-        "stateId": "DZ1kOrvrt-7LntG4",
-        "stateCode": "13"
-    },
-    {
-        "id": "jpN7zRVJuIl3V541",
+        "id": "13c095c5-3488-42b9-9043-f0820ced333c",
         "code": "NANHSAM-SOUTH",
         "short": {
             "en": "NASANA",
@@ -5722,25 +5597,11 @@
             "en": "NANHSAM-SOUTH",
             "mm": "နမ့်စန်(တောင်)"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "z1kCmRwK-olJAdV6",
-        "code": "MAKMAN",
-        "short": {
-            "en": "MAMANA",
-            "mm": "မမန"
-        },
-        "name": {
-            "en": "MAK MAN",
-            "mm": "မက်မန်း"
-        },
-        "stateId": "DZ1kOrvrt-7LntG4",
-        "stateCode": "13"
-    },
-    {
-        "id": "_tjiuRhWdmL-sXgd",
+        "id": "ddbbe8b0-125e-471e-bf40-c01a8cf21713",
         "code": "PANSAN-PANKHAM",
         "short": {
             "en": "PASANA",
@@ -5750,11 +5611,11 @@
             "en": "PANSAN-PANKHAM",
             "mm": "ပန်ဆန်း(PanKham)"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "eHqpnYz0-u1E0vTI",
+        "id": "73959fcb-a2be-4c05-a028-c74107f252b9",
         "code": "MINEYU",
         "short": {
             "en": "-",
@@ -5764,11 +5625,11 @@
             "en": "MINE YU",
             "mm": "မိုင်းယု"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "AfESFXWJjB9FH6Ot",
+        "id": "420ccdcb-11f8-4655-b4cd-6afe11b44fd7",
         "code": "MINEPYIN",
         "short": {
             "en": "MAPATA",
@@ -5778,11 +5639,11 @@
             "en": "MINE PYIN",
             "mm": "မိုင်းပျင်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "KEVqGlyQX-V6w8vd",
+        "id": "83504f4a-fa50-4370-9497-f3439598eb8d",
         "code": "PONPARKYIN",
         "short": {
             "en": "PAPAKA",
@@ -5792,11 +5653,11 @@
             "en": "PON PAR KYIN",
             "mm": "ပုံပါကျင်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "O3TrQxAaV4sFFEAT",
+        "id": "6c52ebf6-36b1-46c6-89a1-eae7beed2cce",
         "code": "MANHERO",
         "short": {
             "en": "MAHAYA",
@@ -5806,11 +5667,11 @@
             "en": "MAN HE RO",
             "mm": "မဟီရိုး"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "B388bH0vLz1CVtdj",
+        "id": "d2779ded-b3df-4327-9550-eeb404932c15",
         "code": "MUSE",
         "short": {
             "en": "MASATA",
@@ -5820,11 +5681,11 @@
             "en": "MUSE",
             "mm": "မူဆယ်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "laKI-DMGrxAcWtVc",
+        "id": "38bea073-6f67-46e8-9c16-d1b1910c7e9d",
         "code": "PANSAI",
         "short": {
             "en": "PASATA",
@@ -5834,11 +5695,11 @@
             "en": "PANSAI(KYU KUTE)",
             "mm": "ပန်ဆိုင်း"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "aIiMGptnH6-xT3YV",
+        "id": "cf8b51ff-bfb2-4e83-97c7-25d1b2c55928",
         "code": "TAMOENYE",
         "short": {
             "en": "TAMANYA",
@@ -5848,11 +5709,11 @@
             "en": "TA MOE NYE",
             "mm": "တာမိုးညဲ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "0Xgb-3ZA7UXd5py7",
+        "id": "bf550c44-981d-4392-8f56-5aef49e439ff",
         "code": "KENGLAT",
         "short": {
             "en": "KALAHTA",
@@ -5862,11 +5723,11 @@
             "en": "KENG LAT",
             "mm": "ကျိုင်းလပ်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "jVEitq7luKsmFbW0",
+        "id": "9e79c49f-031c-48aa-b879-3c2dfd0292f6",
         "code": "HOPON",
         "short": {
             "en": "HAPANA",
@@ -5876,11 +5737,11 @@
             "en": "HO PON",
             "mm": "ဟိုပုန်း"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "UIeRzGItYbDwevv2",
+        "id": "8a1b5750-2095-4f01-a551-0558d82e629a",
         "code": "HSIHSENG",
         "short": {
             "en": "SASANA",
@@ -5890,11 +5751,11 @@
             "en": "HSI HSENG",
             "mm": "ဆီဆိုင်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "cKrCIIk-xBHBHm9l",
+        "id": "085ad6b1-96a0-489c-8f7e-c57665f0e807",
         "code": "INDAW-SHAN",
         "short": {
             "en": "AHTANA",
@@ -5904,11 +5765,11 @@
             "en": "IN DAW-SHAN",
             "mm": "အင်းတော်"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "DIX4SD_4SgwVW5dI",
+        "id": "234989ab-82e4-4088-9144-214e852fe0f6",
         "code": "NAUNGTAYAR",
         "short": {
             "en": "NATAYA",
@@ -5918,11 +5779,11 @@
             "en": "NAUNG TA YAR",
             "mm": "နောင်တရား"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "pPt0PjH7VcpXEW8V",
+        "id": "ca0936b8-b8b4-46bf-9ef4-6b750f6a9109",
         "code": "NYAUNGSHWE",
         "short": {
             "en": "NYAYANA",
@@ -5932,25 +5793,12 @@
             "en": "NYAUNG SHWE",
             "mm": "ညောင်ရွှေ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
+    
     {
-        "id": "cyl1wyyPSjVlUYxj",
-        "code": "PINLAUNG",
-        "short": {
-            "en": "PALATA",
-            "mm": "ပလန"
-        },
-        "name": {
-            "en": "PIN LAUNG",
-            "mm": "ပင်လောင်း"
-        },
-        "stateId": "DZ1kOrvrt-7LntG4",
-        "stateCode": "13"
-    },
-    {
-        "id": "ryEwHwXSMDy_IdxI",
+        "id": "80e33be9-4b89-4fd4-8520-779b97910994",
         "code": "TAUNGGYI",
         "short": {
             "en": "TAKANA",
@@ -5960,11 +5808,11 @@
             "en": "TAUNGGYI",
             "mm": "တောင်ကြီး"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "o5Prz-0-THjK0Bdi",
+        "id": "b53c8dce-6e15-4fb5-b6d0-6adcc70443cf",
         "code": "YWARNGAN",
         "short": {
             "en": "YANGANA",
@@ -5974,11 +5822,11 @@
             "en": "YWARNGAN",
             "mm": "ရွာငံ"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "kIt1DulFzNwO0yGA",
+        "id": "0335dda0-cdb1-492c-8d52-d85d64566e0b",
         "code": "MINESHU",
         "short": {
             "en": "MAYANA",
@@ -5988,11 +5836,11 @@
             "en": "MINESHU",
             "mm": "မိုင်းရှူး"
         },
-        "stateId": "DZ1kOrvrt-7LntG4",
+        "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
     {
-        "id": "Ab7FuIcZfrXWiHGd",
+        "id": "07c7d169-76f9-4a71-a22a-abcc470dc065",
         "code": "KYONPYAW",
         "short": {
             "en": "KAPANA",
@@ -6002,11 +5850,11 @@
             "en": "KYON PYAW",
             "mm": "ကျုံပျော်"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "K0N4SNKcHRXDqv3W",
+        "id": "72baf2dc-d269-43b6-8360-121838d598fe",
         "code": "PHYAPON",
         "short": {
             "en": "PHAPANA",
@@ -6016,11 +5864,11 @@
             "en": "PHYA PON",
             "mm": "ဖျာပုံ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "UbriNmK5yZsZbYQ4",
+        "id": "7f0fd300-21b8-49f1-9a18-4f9fdaf3c894",
         "code": "PANTANAW",
         "short": {
             "en": "PATANA",
@@ -6030,11 +5878,11 @@
             "en": "PAN TA NAW",
             "mm": "ပန်းတနော်"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "ZQe21g4ADRB6MaKe",
+        "id": "795a6791-0dce-4366-ad0e-cbb8fa528dea",
         "code": "EINME",
         "short": {
             "en": "AHMANA",
@@ -6044,11 +5892,11 @@
             "en": "EIN ME",
             "mm": "အိမ်မဲ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "wvzMEKQOxq50JY1l",
+        "id": "89821940-e190-4c29-9f13-dc989e79b8b3",
         "code": "MYANAUNG",
         "short": {
             "en": "MAAHNA",
@@ -6058,11 +5906,11 @@
             "en": "MYAN AUNG",
             "mm": "မြန်အောင်"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "7JX4ZccciV6zDWkR",
+        "id": "29867746-8c4f-4630-8907-054686b14127",
         "code": "NYAUNGDON",
         "short": {
             "en": "NYATANA",
@@ -6072,11 +5920,11 @@
             "en": "NYAUNG DON",
             "mm": "ညောင်တုန်း"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "a8wWxb40G5ZDA-VC",
+        "id": "cdf6c8d7-9215-466c-9967-d0a8eb8a0bfe",
         "code": "HAINGGYIKYUN",
         "short": {
             "en": "HAKAKA",
@@ -6086,11 +5934,11 @@
             "en": "HAING GYI KYUN",
             "mm": "ဟိုင်းကြီးကျွန်း"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "rH7Ghi6WK5zoqttp",
+        "id": "02695f55-9488-4de4-809b-7f5b7f764169",
         "code": "SHWETHAUNGYAN",
         "short": {
             "en": "YATHAYA",
@@ -6100,11 +5948,11 @@
             "en": "SHWE THAUNG YAN",
             "mm": "ရွှေသောင်ရံ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "WmmhEU1dRkL3pQxt",
+        "id": "92853f12-55bc-4a51-bea6-f428a0794292",
         "code": "NGATHAINGCHAUNG",
         "short": {
             "en": "NGATHAKHA",
@@ -6114,11 +5962,11 @@
             "en": "NGA THAING CHAUNG",
             "mm": "ငါးသိုင်းချောင်း"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "aDlGvhYqduAkruBx",
+        "id": "893c7bf8-d244-4770-95f3-b0d93674879d",
         "code": "PATHEIN-EAST",
         "short": {
             "en": "PATHAYA",
@@ -6128,11 +5976,11 @@
             "en": "PATHEIN-EAST",
             "mm": "ပုသိမ် (ရှေ)"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "aIaA4eYkpE1ecbGP",
+        "id": "b9982389-460c-4a25-9cb5-14786c437908",
         "code": "THAPAUNG",
         "short": {
             "en": "THAPANA",
@@ -6142,11 +5990,11 @@
             "en": "THA PAUNG",
             "mm": "သာပေါင်း"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "iz2PhBsjJYP6xaHv",
+        "id": "ed14486f-c5bf-4108-9f38-cfc8008985d5",
         "code": "BOGALE",
         "short": {
             "en": "BAKALA",
@@ -6156,11 +6004,11 @@
             "en": "BO GA LE",
             "mm": "ဘိုကလေး"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "AQH3JPy1jpI9TGmf",
+        "id": "8fc3188b-8e44-4df0-91fd-2b6b00dfbb2d",
         "code": "DANUBYU",
         "short": {
             "en": "DANAPHA",
@@ -6170,11 +6018,11 @@
             "en": "DA NU BYU",
             "mm": "ဓနုဖြူ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "D70HlmKCJbNik2t-",
+        "id": "17f22899-b939-4788-a71e-5a36912f5f84",
         "code": "PYINSALU",
         "short": {
             "en": "PASALA",
@@ -6184,11 +6032,11 @@
             "en": "PYIN SA LU",
             "mm": "ပြင်စလူ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "NwuSiiRdMeQBNoSd",
+        "id": "046bb7f2-46f1-48b2-84ea-61064de490e2",
         "code": "LAYMYETHNA",
         "short": {
             "en": "LAMANA",
@@ -6198,11 +6046,11 @@
             "en": "LAY MYETH NA",
             "mm": "လေးမျက်နှာ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "BNwktzJgqsYgE-EX",
+        "id": "c7ffa1f1-42a9-4a7b-9947-6128afb020cb",
         "code": "INGAPU",
         "short": {
             "en": "AHGAPA",
@@ -6212,11 +6060,11 @@
             "en": "IN GA PU",
             "mm": "အင်္ဂပူ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "jTbmp8sDBAaWcPK8",
+        "id": "8e845a2e-3d35-4d76-aba7-63db379ca2fa",
         "code": "NGAYOKAUNG",
         "short": {
             "en": "NGAYAKA",
@@ -6226,11 +6074,11 @@
             "en": "NGAYOKAUNG",
             "mm": "ငရုတ်ကောင်း"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "64Zu79fXerHjTxd3",
+        "id": "160a68bf-eb31-40e3-873c-8e2a5183852e",
         "code": "NGWEHSAUNG",
         "short": {
             "en": "NGASANA",
@@ -6240,11 +6088,11 @@
             "en": "NGWE HSAUNG",
             "mm": "ငွေဆောင်"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "qkzTGwQT2rfAQQOD",
+        "id": "790fb12e-f333-49b5-973a-0e6c0898df74",
         "code": "LABUTTA",
         "short": {
             "en": "LAPATA",
@@ -6254,11 +6102,11 @@
             "en": "LA BUT TA",
             "mm": "လပတ္တာ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "KPXskF8LqhGQyuKS",
+        "id": "69a6e6e0-85d0-456b-a37d-efa04b479abe",
         "code": "MYAUNGMYA",
         "short": {
             "en": "MAMANA",
@@ -6268,11 +6116,11 @@
             "en": "MYAUNGMYA",
             "mm": "မြောင်းမြ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "HOTw3HGTLPJTjqFF",
+        "id": "878bd528-0ae2-4d0b-9f02-59c578ca5dfe",
         "code": "PATHEIN",
         "short": {
             "en": "PATHAAH",
@@ -6282,11 +6130,11 @@
             "en": "PA THEIN (WEST)",
             "mm": "ပုသိမ် (နောက်)"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "WjP5qEs2AU2jA0CZ",
+        "id": "b0ddf4c0-c28e-411f-9f73-0bd46b517deb",
         "code": "PA THEIN",
         "short": {
             "en": "PATHANA",
@@ -6296,11 +6144,11 @@
             "en": "PATHEIN (WEST)",
             "mm": "ပုသိမ် (နောက်)"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "7sqTxJkg-TkWPFLs",
+        "id": "83c8f481-c96d-432a-bffe-5c40177b7456",
         "code": "MAWLAMYINEGYUN",
         "short": {
             "en": "MAMAKA",
@@ -6310,11 +6158,11 @@
             "en": "MAWLAMYINEGYUN",
             "mm": "မော်လမြိုင်ကျွန်း"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "swkP4WRf5tybANvo",
+        "id": "50b5e6ab-cf45-4df5-bf15-116110a31e1c",
         "code": "KYANGIN",
         "short": {
             "en": "KAKHANA",
@@ -6324,11 +6172,11 @@
             "en": "KYANGIN",
             "mm": "ကြံခင်း"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "LLpvarQOCUThEvfM",
+        "id": "6c30d285-3cef-48ab-9d2c-831a99637f78",
         "code": "KANGYIDAUNT",
         "short": {
             "en": "KAKAHTA",
@@ -6338,11 +6186,11 @@
             "en": "KAN GYI DAUNT",
             "mm": "ကန်ကြီးထောင့်"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "TUcHyp5hpaPKO1gt",
+        "id": "7b4de719-d023-413d-ae44-28800c4000c0",
         "code": "KYAIKLATT",
         "short": {
             "en": "KALANA",
@@ -6352,11 +6200,11 @@
             "en": "KYAIK LATT",
             "mm": "ကျိုက်လတ်"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "ZBs1WX30e9AKSsKJ",
+        "id": "3c3b39ff-ac9b-44ff-a65f-ba4a30c6de41",
         "code": "NGAPUTAW",
         "short": {
             "en": "NGAPATA",
@@ -6366,11 +6214,11 @@
             "en": "NGA PU TAW",
             "mm": "ငပုတော"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "GTsWmvoHBV1h85ze",
+        "id": "c398180f-a4bb-4695-b2f8-1ade1cda4f0a",
         "code": "MAUBIN",
         "short": {
             "en": "MAAHPA",
@@ -6380,11 +6228,11 @@
             "en": "MA U BIN",
             "mm": "မအူပင်"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "0Xv6T6JQvZ-4b2FO",
+        "id": "84125930-3725-47b1-b4bf-5de5be76d6d9",
         "code": "AHMAR",
         "short": {
             "en": "AHMATA",
@@ -6394,11 +6242,11 @@
             "en": "AHMAR",
             "mm": "အမာ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "-K5Ef1xBBAT-Bd2w",
+        "id": "eb22c7d1-122a-4b69-a4c1-445bb6d4e612",
         "code": "HINTHADA",
         "short": {
             "en": "HATHATA",
@@ -6408,11 +6256,11 @@
             "en": "HIN THA DA",
             "mm": "ဟင်္သာတ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "g2Dh7U-i282vKhhP",
+        "id": "dda55891-8151-402f-bf3f-ad35e3b912fa",
         "code": "YEKYI",
         "short": {
             "en": "YAKANA",
@@ -6422,11 +6270,11 @@
             "en": "YE KYI",
             "mm": "ရေကြည်"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "a_ok3tGqSgyQkgNS",
+        "id": "91013b56-2c91-479b-9269-3c4752af6977",
         "code": "KYAUNGON",
         "short": {
             "en": "KAKANA",
@@ -6436,11 +6284,11 @@
             "en": "KYAUN GON",
             "mm": "ကျောင်းကုန်း"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "hGg3Ri7H8khZhbFA",
+        "id": "8c175b22-2b09-4ee1-aec9-e563b2002276",
         "code": "DAYDAYE",
         "short": {
             "en": "DADAYA",
@@ -6450,11 +6298,11 @@
             "en": "DAY DA YE",
             "mm": "ဒေးဒရဲ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "Ak5C9FdDqxK6mgcO",
+        "id": "e81b6d14-6e5a-431a-a13f-21bb08756460",
         "code": "WAKEMA",
         "short": {
             "en": "WAKHAMA",
@@ -6464,11 +6312,11 @@
             "en": "WA KE MA",
             "mm": "ဝါးခယ်မ"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "TAXjsCe80RKje4sL",
+        "id": "0ff25ae2-5844-4164-8e71-17b6e72cf85f",
         "code": "ZALUN",
         "short": {
             "en": "ZALANA",
@@ -6478,11 +6326,11 @@
             "en": "ZA LUN",
             "mm": "ဇလွန်"
         },
-        "stateId": "tY793VdREy9r5xsl",
+        "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
     },
     {
-        "id": "XwJyeh9PqfqFUWph",
+        "id": "48dbb350-d3d4-43e4-aca2-d117760a978a",
         "code": "ZABUTHIRI",
         "short": {
             "en": "ZABATHA",
@@ -6492,11 +6340,11 @@
             "en": "ZA BU THIRI",
             "mm": "ဇမ္ဗူသီရိ"
         },
-        "stateId": "sH0ybsmxNuxmeOT_",
+        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
         "stateCode": "9*"
     },
     {
-        "id": "eemLfSEjOBUT4vDW",
+        "id": "cdd8552f-b205-4ba5-86f9-70063205a02e",
         "code": "OTTARATHIRI",
         "short": {
             "en": "AUTATHA",
@@ -6506,11 +6354,11 @@
             "en": "OT TA RA THIRI",
             "mm": "ဥတ္တရသီရိ"
         },
-        "stateId": "sH0ybsmxNuxmeOT_",
+        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
         "stateCode": "9*"
     },
     {
-        "id": "SJ7t8nydl2BLXCcj",
+        "id": "3608e59b-ce7c-49fa-93ec-ea3a2d52d6c0",
         "code": "POBBATHIRI",
         "short": {
             "en": "PABATHA",
@@ -6520,11 +6368,11 @@
             "en": "POB BA THIRI",
             "mm": "ပုဗ္ဗသီရိ"
         },
-        "stateId": "sH0ybsmxNuxmeOT_",
+        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
         "stateCode": "9*"
     },
     {
-        "id": "EumzaX6wjlH3WIOw",
+        "id": "5ccf78c4-1b46-41d8-99f6-f81f457be0a7",
         "code": "TATKON",
         "short": {
             "en": "TAKANA",
@@ -6534,11 +6382,11 @@
             "en": "TATKON",
             "mm": "တပ်ကုန်း"
         },
-        "stateId": "sH0ybsmxNuxmeOT_",
+        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
         "stateCode": "9*"
     },
     {
-        "id": "iX6euzn6oYZnxucC",
+        "id": "9e3a2cb9-778a-4ae4-8f11-c58a7c77f0d5",
         "code": "DEKKHINATHIRI",
         "short": {
             "en": "DAKHATHA",
@@ -6548,11 +6396,11 @@
             "en": "DEK KHI NA THIRI",
             "mm": "ဒက္ခိဏသီရိ"
         },
-        "stateId": "sH0ybsmxNuxmeOT_",
+        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
         "stateCode": "9*"
     },
     {
-        "id": "UcyG-TtduU0p1TNY",
+        "id": "df8f422f-8691-4f92-84ad-80f531318136",
         "code": "LEWE",
         "short": {
             "en": "LAWANA",
@@ -6562,11 +6410,11 @@
             "en": "LEWE",
             "mm": "လယ်ဝေး"
         },
-        "stateId": "sH0ybsmxNuxmeOT_",
+        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
         "stateCode": "9*"
     },
     {
-        "id": "mhOAOvw2SqGAycTf",
+        "id": "f672fb86-de9e-4e45-b5eb-40066eb973c9",
         "code": "PYINMANA",
         "short": {
             "en": "PAMANA",
@@ -6576,11 +6424,11 @@
             "en": "PYIN MA NA",
             "mm": "ပျဉ်းမနား"
         },
-        "stateId": "sH0ybsmxNuxmeOT_",
+        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
         "stateCode": "9*"
     },
     {
-        "id": "AEdvbbm5rI4jOAoi",
+        "id": "fb03effb-a401-4f97-b3d1-c7209cd30dd7",
         "code": "ZEYARTHIRI",
         "short": {
             "en": "ZAYATHA",
@@ -6590,7 +6438,7 @@
             "en": "ZE YAR THIRI",
             "mm": "ဇေယျာသီရိ"
         },
-        "stateId": "sH0ybsmxNuxmeOT_",
+        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
         "stateCode": "9*"
     }
 ]

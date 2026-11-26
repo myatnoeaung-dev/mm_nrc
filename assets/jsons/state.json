@@ -1,6 +1,6 @@
 [
     {
-        "id": "bTuNIfLfchNvk1N_",
+        "id": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "code": "KACHIN",
         "number": {
             "en": "1",
@@ -12,7 +12,7 @@
         }
     },
     {
-        "id": "ta4SEQoCI0DVTK2T",
+        "id": "c6cf9bb7-f3ef-49a0-9b0d-2b7983553a72",
         "code": "KAYAH",
         "number": {
             "en": "2",
@@ -24,7 +24,7 @@
         }
     },
     {
-        "id": "1dzIVEs684iyjetc",
+        "id": "754272ac-c086-4858-aaf7-e562807ac284",
         "code": "KAYIN",
         "number": {
             "en": "3",
@@ -36,7 +36,7 @@
         }
     },
     {
-        "id": "aVHfHbYrrdNZu9bW",
+        "id": "6feccdec-fe72-4fe6-bdff-62a9f961bbe7",
         "code": "CHIN",
         "number": {
             "en": "4",
@@ -48,7 +48,7 @@
         }
     },
     {
-        "id": "EbUz7oziqo6OB5pL",
+        "id": "2b20411c-d0fc-4647-b442-63f94855b57a",
         "code": "SAGAING",
         "number": {
             "en": "5",
@@ -60,7 +60,7 @@
         }
     },
     {
-        "id": "X8rt_XwuTgAggCju",
+        "id": "5d36bc2d-b9a8-4184-8c20-5be0f8add03a",
         "code": "TANINTHARYI",
         "number": {
             "en": "6",
@@ -72,7 +72,7 @@
         }
     },
     {
-        "id": "zBMPM_jGuwbus35I",
+        "id": "ae3f8298-3c77-40f8-9355-94a3fdd5b2e5",
         "code": "BAGO",
         "number": {
             "en": "7",
@@ -84,7 +84,7 @@
         }
     },
     {
-        "id": "u431U0SGuX9lkur-",
+        "id": "990629d3-914a-48d2-b04f-4d7d1dc9f322",
         "code": "MAGWAY",
         "number": {
             "en": "8",
@@ -96,7 +96,7 @@
         }
     },
     {
-        "id": "5PflwjWItczLTOof",
+        "id": "10fff06a-f6da-4c8e-a3fc-24b42963eb3b",
         "code": "MANDALAY",
         "number": {
             "en": "9",
@@ -108,7 +108,7 @@
         }
     },
     {
-        "id": "uQgglJ-AhohYQJNB",
+        "id": "61b7907a-fea2-4fb1-98a5-f41b0ac4fb7f",
         "code": "MON",
         "number": {
             "en": "10",
@@ -120,7 +120,7 @@
         }
     },
     {
-        "id": "OfeDuBL9FsUHKi8j",
+        "id": "65433ee3-d955-43aa-86c6-664d72c16a5d",
         "code": "RAKHINE",
         "number": {
             "en": "11",
@@ -132,7 +132,7 @@
         }
     },
     {
-        "id": "Zvxm3m8cAwCeDgz1",
+        "id": "f0e983ae-f8c9-47c6-8bd9-732310f5fdb2",
         "code": "YANGON",
         "number": {
             "en": "12",
@@ -144,7 +144,7 @@
         }
     },
     {
-        "id": "DZ1kOrvrt-7LntG4",
+        "id": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "code": "SHAN",
         "number": {
             "en": "13",
@@ -156,7 +156,7 @@
         }
     },
     {
-        "id": "tY793VdREy9r5xsl",
+        "id": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "code": "AYEYAWADY",
         "number": {
             "en": "14",
@@ -168,7 +168,7 @@
         }
     },
     {
-        "id": "sH0ybsmxNuxmeOT_",
+        "id": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
         "code": "NAYPYITAW",
         "number": {
             "en": "9*",
