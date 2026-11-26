@@ -1,4 +1,3 @@
-import 'package:example/mm_nrc_form.dart';
 import 'package:flutter/material.dart';
 import 'package:mm_nrc/mm_nrc.dart';
 
@@ -54,32 +53,13 @@ class MyHomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    print('##¸Build in main');
-    String dropdownvalue = 'Item 1';
-
-    // List of items in our dropdown menu
-    var items = [
-      'Item 1',
-      'Item 2',
-      'Item 3',
-      'Item 4',
-      'Item 5',
-    ];
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
         title: Text(title),
       ),
-      body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            MmNrcForm(
-              items: items,
-              value: dropdownvalue,
-            ),
-          ],
-        ),
+      body: const Center(
+        child: Text('Tap the button to print NRC utility results.'),
       ),
       floatingActionButton: FloatingActionButton(
         onPressed: () async {
