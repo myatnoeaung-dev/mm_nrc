@@ -1,109 +1,231 @@
 import 'package:flutter/material.dart';
-import 'package:mm_nrc/mm_nrc.dart';
+import 'package:mm_nrc/mm_nrc_ui.dart';
 
-void main() {
-  runApp(const MyApp());
+import 'code_block.dart';
+import 'controls_panel.dart';
+import 'demos.dart';
+import 'showcase_settings.dart';
+
+void main() => runApp(const ShowcaseApp());
+
+/// Adaptive widget showcase for package:mm_nrc.
+class ShowcaseApp extends StatefulWidget {
+  const ShowcaseApp({super.key});
+
+  @override
+  State<ShowcaseApp> createState() => _ShowcaseAppState();
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class _ShowcaseAppState extends State<ShowcaseApp> {
+  ShowcaseSettings _settings = const ShowcaseSettings();
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        // This is the theme of your application.
-        //
-        // TRY THIS: Try running your application with "flutter run". You'll see
-        // the application has a purple toolbar. Then, without quitting the app,
-        // try changing the seedColor in the colorScheme below to Colors.green
-        // and then invoke "hot reload" (save your changes or press the "hot
-        // reload" button in a Flutter-supported IDE, or press "r" if you used
-        // the command line to start the app).
-        //
-        // Notice that the counter didn't reset back to zero; the application
-        // state is not lost during the reload. To reset the state, use hot
-        // restart instead.
-        //
-        // This works for code too, not just values: Most code changes can be
-        // tested with just a hot reload.
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-        useMaterial3: true,
+      title: 'mm_nrc showcase',
+      debugShowCheckedModeBanner: false,
+      theme: _settings.theme(Brightness.light),
+      darkTheme: _settings.theme(Brightness.dark),
+      themeMode: _settings.themeMode,
+      // The NRC theme wraps the whole app, so dialogs and sheets opened by
+      // the widgets inherit it too.
+      builder: (context, child) => MmNrcTheme(
+        platform: _settings.platform,
+        locale: _settings.locale,
+        data: _settings.nrcTheme,
+        child: child!,
       ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+      home: ShowcaseHome(
+        settings: _settings,
+        onSettingsChanged: (s) => setState(() => _settings = s),
+      ),
     );
   }
 }
 
-class MyHomePage extends StatelessWidget {
-  // This widget is the home page of your application. It is stateful, meaning
-  // that it has a State object (defined below) that contains fields that affect
-  // how it looks.
+class ShowcaseHome extends StatefulWidget {
+  const ShowcaseHome({
+    super.key,
+    required this.settings,
+    required this.onSettingsChanged,
+  });
 
-  // This class is the configuration for the state. It holds the values (in this
-  // case the title) provided by the parent (in this case the App widget) and
-  // used by the build method of the State. Fields in a Widget subclass are
-  // always marked "final".
+  final ShowcaseSettings settings;
+  final ValueChanged<ShowcaseSettings> onSettingsChanged;
 
-  final String title;
+  @override
+  State<ShowcaseHome> createState() => _ShowcaseHomeState();
+}
 
-  const MyHomePage({super.key, required this.title});
+class _ShowcaseHomeState extends State<ShowcaseHome> {
+  int _selected = 0;
+
+  static const _wide = 1180.0;
+  static const _medium = 760.0;
 
   @override
   Widget build(BuildContext context) {
+    final width = MediaQuery.sizeOf(context).width;
+    final showCatalog = width >= _medium;
+    final showControls = width >= _wide;
+    final controls = ControlsPanel(
+      settings: widget.settings,
+      onChanged: widget.onSettingsChanged,
+    );
+    final catalog = _Catalog(
+      selected: _selected,
+      onSelected: (i) {
+        setState(() => _selected = i);
+        if (!showCatalog) Navigator.of(context).maybePop();
+      },
+    );
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        title: Text(title),
+        title: const Text('mm_nrc widget showcase'),
+        actions: [
+          if (!showControls)
+            Builder(
+              builder: (context) => IconButton(
+                tooltip: 'Customize',
+                icon: const Icon(Icons.tune),
+                onPressed: () => Scaffold.of(context).openEndDrawer(),
+              ),
+            ),
+        ],
       ),
-      body: const Center(
-        child: Text('Tap the button to print NRC utility results.'),
+      drawer: showCatalog ? null : Drawer(child: SafeArea(child: catalog)),
+      endDrawer: showControls
+          ? null
+          : Drawer(width: 340, child: SafeArea(child: controls)),
+      body: Row(
+        children: [
+          if (showCatalog) ...[
+            SizedBox(width: 240, child: catalog),
+            const VerticalDivider(width: 1),
+          ],
+          Expanded(
+            child: _DemoPage(
+              key: ValueKey(_selected),
+              demo: demos[_selected],
+              settings: widget.settings,
+            ),
+          ),
+          if (showControls) ...[
+            const VerticalDivider(width: 1),
+            SizedBox(width: 340, child: controls),
+          ],
+        ],
       ),
-      floatingActionButton: FloatingActionButton(
-        onPressed: () async {
-          Nrc nrc = MmNrc.splitNrc('12/YABANA(နိုင်)222015');
-          print('State Code : ${nrc.stateCode}');
-          print('Township Code : ${nrc.townshipCode}');
-          print('Nrc Type : ${nrc.nrcType}');
-          print('Nrc Number : ${nrc.nrcNo}');
+    );
+  }
+}
 
-          ///Check validation for nrc string
-          print('check nrc ${MmNrc.checkValid(enNrcString: '12/ad(N)222015')}');
+class _Catalog extends StatelessWidget {
+  const _Catalog({required this.selected, required this.onSelected});
 
-          ///Get state by state code
-          StateDivision? state = await MmNrc.getStateByStateCode(
-            stateCode: StateCode.YANGON.code,
-          );
-          print('State Code : ${state?.code}');
-          print('State Name : ${state?.name.en}');
+  final int selected;
+  final ValueChanged<int> onSelected;
 
-          ///Get Township with stateCode
-          Township township = await MmNrc.getNrcTownshipsByStateCode(
-            stateCode: nrc.stateCode,
-          );
-          print('Township EnName : ${township.name.en}');
-          print('Township MmName : ${township.name.mm}');
+  @override
+  Widget build(BuildContext context) {
+    return ListView(
+      padding: const EdgeInsets.symmetric(vertical: 8),
+      children: [
+        for (final (i, demo) in demos.indexed)
+          ListTile(
+            leading: Icon(demo.icon),
+            title: Text(demo.title),
+            selected: i == selected,
+            onTap: () => onSelected(i),
+          ),
+      ],
+    );
+  }
+}
 
-          ///Get Township with township shortcode
-          Township township1 = await MmNrc.getNrcTownshipsByShortCode(
-            shortCode: nrc.townshipCode,
-          );
-          print('Township EnName : ${township1.name.en}');
-          print('Township MmName : ${township1.name.mm}');
+class _DemoPage extends StatelessWidget {
+  const _DemoPage({super.key, required this.demo, required this.settings});
 
-          ///Get Types list that return `N,E,S,T,P,Y`
-          List<Types> types = await MmNrc.types();
-          print(types);
+  final Demo demo;
+  final ShowcaseSettings settings;
 
-          ///Get Type with nrc type
-          Types type = await MmNrc.getNrcTypeByName(nrcType: nrc.nrcType);
-          print('Nrc Type : ${type.name.en} ${type.name.mm}');
-        },
-        tooltip: 'Check',
-        child: const Icon(Icons.print),
+  @override
+  Widget build(BuildContext context) {
+    final text = Theme.of(context).textTheme;
+    return ListView(
+      padding: const EdgeInsets.all(24),
+      children: [
+        Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 960),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(demo.title, style: text.headlineSmall),
+                const SizedBox(height: 8),
+                Text(demo.description, style: text.bodyMedium),
+                const SizedBox(height: 24),
+                _Preview(demo: demo, settings: settings),
+                const SizedBox(height: 24),
+                Text('Usage', style: text.titleMedium),
+                const SizedBox(height: 8),
+                CodeBlock(code: demo.code),
+              ],
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// The live preview, or Material and Cupertino side by side.
+class _Preview extends StatelessWidget {
+  const _Preview({required this.demo, required this.settings});
+
+  final Demo demo;
+  final ShowcaseSettings settings;
+
+  @override
+  Widget build(BuildContext context) {
+    Widget panel(String? title, MmNrcPlatform? platform) => Card(
+      margin: EdgeInsets.zero,
+      child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            if (title != null) ...[
+              Text(title, style: Theme.of(context).textTheme.labelLarge),
+              const SizedBox(height: 16),
+            ],
+            MmNrcTheme.merge(
+              platform: platform,
+              // A fresh key keeps each panel's demo state separate.
+              child: KeyedSubtree(
+                key: ValueKey(platform),
+                child: demo.builder(settings),
+              ),
+            ),
+          ],
+        ),
       ),
+    );
+
+    if (!settings.compare) return panel(null, null);
+    final material = panel('Material', MmNrcPlatform.material);
+    final cupertino = panel('Cupertino', MmNrcPlatform.cupertino);
+    return LayoutBuilder(
+      builder: (context, constraints) => constraints.maxWidth >= 720
+          ? Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(child: material),
+                const SizedBox(width: 16),
+                Expanded(child: cupertino),
+              ],
+            )
+          : Column(children: [material, const SizedBox(height: 16), cupertino]),
     );
   }
 }

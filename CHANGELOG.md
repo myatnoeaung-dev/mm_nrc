@@ -45,6 +45,9 @@
   * `MmNrcDisplay` (compact/expanded, copy) and `MmNrcCard` (list/grid).
 * `MmNrcLocalizations` with English and Myanmar built in; custom labels by
   subclassing, other languages through a `LocalizationsDelegate`.
+* The example app is now an adaptive widget showcase: live previews of
+  every widget, Material/Cupertino side by side, light/dark, English/
+  Myanmar, color, radius, density and state controls, and copyable code.
 
 ### Changed
 

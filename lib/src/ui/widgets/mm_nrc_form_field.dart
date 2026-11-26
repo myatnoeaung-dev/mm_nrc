@@ -276,14 +276,14 @@ class _MmNrcFormFieldState extends State<MmNrcFormField> {
     final l10n =
         widget.localizations ?? MmNrcLocalizations.of(context, widget.locale);
     _updateDigits(l10n);
-    return FormField<MmNrcSelection>(
+    return _ResettableFormField(
       key: _fieldKey,
       initialValue: _controller.value,
       enabled: widget.enabled,
       autovalidateMode: widget.autovalidateMode,
       validator: (selection) => _validate(selection, l10n),
       onSaved: (selection) => widget.onSaved?.call(selection?.value),
-      onReset: () => _update(_initialSelection),
+      whenReset: () => _update(_initialSelection),
       builder: (field) => _layout(style, theme, l10n, field.errorText),
     );
   }
@@ -443,5 +443,36 @@ class _MmNrcFormFieldState extends State<MmNrcFormField> {
           ),
       ],
     );
+  }
+}
+
+/// A [FormField] that reports `FormState.reset`, so the controller can be
+/// reset too.
+///
+/// `FormField.onReset` does the same but needs a newer Flutter than the
+/// package's minimum (3.32).
+class _ResettableFormField extends FormField<MmNrcSelection> {
+  const _ResettableFormField({
+    super.key,
+    required super.builder,
+    required this.whenReset,
+    super.initialValue,
+    super.validator,
+    super.onSaved,
+    super.enabled,
+    super.autovalidateMode,
+  });
+
+  final VoidCallback whenReset;
+
+  @override
+  FormFieldState<MmNrcSelection> createState() => _ResettableFormFieldState();
+}
+
+class _ResettableFormFieldState extends FormFieldState<MmNrcSelection> {
+  @override
+  void reset() {
+    super.reset();
+    (widget as _ResettableFormField).whenReset();
   }
 }
