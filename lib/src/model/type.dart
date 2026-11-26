@@ -5,7 +5,7 @@ import 'name.dart';
 class Types {
   final String id;
   final Name name;
-  Types({
+  const Types({
     required this.id,
     required this.name,
   });

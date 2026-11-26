@@ -139,7 +139,6 @@
         "stateId": "e0ec887c-749a-4d95-98ff-0d56a8c81f6b",
         "stateCode": "1"
     },
-    
     {
         "id": "8e58de8e-a796-4d7b-bb33-3caf00d96178",
         "code": "MANSI",
@@ -4904,8 +4903,8 @@
         "id": "292c1f78-3fb5-4ada-92d9-f9bc2e332753",
         "code": "MYINMU",
         "short": {
-            "en": "MAMANA",
-            "mm": "မမန"
+            "en": "MAMATA",
+            "mm": "မမတ"
         },
         "name": {
             "en": "MYIN MU",
@@ -5796,7 +5795,6 @@
         "stateId": "ff1d8081-1c1b-45e1-a846-04b4e685e86b",
         "stateCode": "13"
     },
-    
     {
         "id": "80e33be9-4b89-4fd4-8520-779b97910994",
         "code": "TAUNGGYI",
@@ -6328,117 +6326,5 @@
         },
         "stateId": "39c56e2e-b784-4a93-b14f-53beadbb750d",
         "stateCode": "14"
-    },
-    {
-        "id": "48dbb350-d3d4-43e4-aca2-d117760a978a",
-        "code": "ZABUTHIRI",
-        "short": {
-            "en": "ZABATHA",
-            "mm": "ဇဗသ"
-        },
-        "name": {
-            "en": "ZA BU THIRI",
-            "mm": "ဇမ္ဗူသီရိ"
-        },
-        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
-        "stateCode": "9*"
-    },
-    {
-        "id": "cdd8552f-b205-4ba5-86f9-70063205a02e",
-        "code": "OTTARATHIRI",
-        "short": {
-            "en": "AUTATHA",
-            "mm": "ဥတသ"
-        },
-        "name": {
-            "en": "OT TA RA THIRI",
-            "mm": "ဥတ္တရသီရိ"
-        },
-        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
-        "stateCode": "9*"
-    },
-    {
-        "id": "3608e59b-ce7c-49fa-93ec-ea3a2d52d6c0",
-        "code": "POBBATHIRI",
-        "short": {
-            "en": "PABATHA",
-            "mm": "ပဗသ"
-        },
-        "name": {
-            "en": "POB BA THIRI",
-            "mm": "ပုဗ္ဗသီရိ"
-        },
-        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
-        "stateCode": "9*"
-    },
-    {
-        "id": "5ccf78c4-1b46-41d8-99f6-f81f457be0a7",
-        "code": "TATKON",
-        "short": {
-            "en": "TAKANA",
-            "mm": "တကန"
-        },
-        "name": {
-            "en": "TATKON",
-            "mm": "တပ်ကုန်း"
-        },
-        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
-        "stateCode": "9*"
-    },
-    {
-        "id": "9e3a2cb9-778a-4ae4-8f11-c58a7c77f0d5",
-        "code": "DEKKHINATHIRI",
-        "short": {
-            "en": "DAKHATHA",
-            "mm": "ဒခသ"
-        },
-        "name": {
-            "en": "DEK KHI NA THIRI",
-            "mm": "ဒက္ခိဏသီရိ"
-        },
-        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
-        "stateCode": "9*"
-    },
-    {
-        "id": "df8f422f-8691-4f92-84ad-80f531318136",
-        "code": "LEWE",
-        "short": {
-            "en": "LAWANA",
-            "mm": "လဝန"
-        },
-        "name": {
-            "en": "LEWE",
-            "mm": "လယ်ဝေး"
-        },
-        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
-        "stateCode": "9*"
-    },
-    {
-        "id": "f672fb86-de9e-4e45-b5eb-40066eb973c9",
-        "code": "PYINMANA",
-        "short": {
-            "en": "PAMANA",
-            "mm": "ပမန"
-        },
-        "name": {
-            "en": "PYIN MA NA",
-            "mm": "ပျဉ်းမနား"
-        },
-        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
-        "stateCode": "9*"
-    },
-    {
-        "id": "fb03effb-a401-4f97-b3d1-c7209cd30dd7",
-        "code": "ZEYARTHIRI",
-        "short": {
-            "en": "ZAYATHA",
-            "mm": "ဇယသ"
-        },
-        "name": {
-            "en": "ZE YAR THIRI",
-            "mm": "ဇေယျာသီရိ"
-        },
-        "stateId": "485b56e3-152f-4a2d-a5f7-e9d2f784765c",
-        "stateCode": "9*"
     }
 ]

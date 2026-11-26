@@ -9,7 +9,7 @@ class Township {
   final Name name;
   final String stateId;
   final String stateCode;
-  Township({
+  const Township({
     required this.id,
     required this.code,
     required this.short,
@@ -94,7 +94,7 @@ class Township {
 class Short {
   final String en;
   final String mm;
-  Short({
+  const Short({
     required this.en,
     required this.mm,
   });

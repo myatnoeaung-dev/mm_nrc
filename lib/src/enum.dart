@@ -1,3 +1,6 @@
+// Public API names predate the lowerCamelCase lint; renaming would break users.
+// ignore_for_file: constant_identifier_names
+
 /// State code enum for State Name and Code
 enum StateCode {
   KACHIN('1', 'KACHIN'),
@@ -14,6 +17,8 @@ enum StateCode {
   YANGON('12', 'YANGON'),
   SHAN('13', 'SHAN'),
   AYEYAWADY('14', 'AYEYAWADY'),
+  @Deprecated('Naypyitaw townships use state code 9 and are listed under '
+      'MANDALAY. No state in the dataset has code 15.')
   NAYPYITAW('15', 'NAYPYITAW');
 
   /// Represent for state code.

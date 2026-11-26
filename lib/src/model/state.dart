@@ -7,7 +7,7 @@ class StateDivision {
   final String code;
   final Number number;
   final Name name;
-  StateDivision({
+  const StateDivision({
     required this.id,
     required this.code,
     required this.number,
@@ -75,7 +75,7 @@ class StateDivision {
 class Number {
   final String en;
   final String mm;
-  Number({
+  const Number({
     required this.en,
     required this.mm,
   });

@@ -1,16 +1,24 @@
-import 'dart:convert';
-
-import 'package:flutter/services.dart';
 import 'package:mm_nrc/src/constants.dart';
+import 'package:mm_nrc/src/core/data/mm_nrc_data.dart';
 import 'package:mm_nrc/src/model/nrc.dart';
 import 'package:mm_nrc/src/model/state.dart';
 import 'package:mm_nrc/src/model/township.dart';
 import 'package:mm_nrc/src/model/type.dart';
 
+/// The original NRC utility API.
+///
+/// These methods are kept for backward compatibility. They are `async`
+/// for historical reasons only; the data is compiled into the package.
+/// New code should prefer the synchronous [MmNrcData] lookups and
+/// `MmNrcParser` / `MmNrcValue`.
 class MmNrc {
   /// Check En Nrc string
   ///
   /// Return `false` if user input nrc string is not valid.
+  ///
+  /// Only checks the English pattern ([Data.enPattern]); it does not verify
+  /// that the state or township exists. Use `MmNrcValidator.isValid` for a
+  /// full check in either script.
   static bool checkValid({required String enNrcString}) {
     RegExp enRegExp = RegExp(Data.enPattern);
     if (enRegExp.hasMatch(enNrcString)) {
@@ -22,6 +30,8 @@ class MmNrc {
   /// Get NRC Township by short code
   ///
   /// Return Township that related with input township short code `LAMANA,YAKANA...`,
+  ///
+  /// Throws a [StateError] if no township matches.
   static Future<Township> getNrcTownshipsByShortCode(
       {required String shortCode}) async {
     List<Township> townshipList = await townships();
@@ -33,6 +43,10 @@ class MmNrc {
   /// Get NRC Township by state code . 1,2,3,4,5...
   ///
   /// Return Township that related with input state code `1,2,3,4..`,
+  ///
+  /// Despite the name, this returns only the first matching township.
+  @Deprecated('Returns only the first township. '
+      'Use MmNrcData.townshipsByStateCode for all of them.')
   static Future<Township> getNrcTownshipsByStateCode(
       {required String stateCode}) async {
     List<Township> townshipList = await townships();
@@ -44,6 +58,10 @@ class MmNrc {
   /// Get NRC Township by state id.
   ///
   /// Return Township that related with input state id,
+  ///
+  /// Despite the name, this returns only the first matching township.
+  @Deprecated('Returns only the first township. '
+      'Use MmNrcData.townshipsOf for all of them.')
   static Future<Township> getNrcTownshipsByStateId(
       {required String stateId}) async {
     List<Township> townshipList = await townships();
@@ -86,6 +104,9 @@ class MmNrc {
   /// Split NRC [stateCode],[townshipCode],[nrcType],[nrcNo]
   ///
   /// Return NRC(stateCode,townshipCode,nrcType,nrcNo)
+  ///
+  /// Does not validate [nrcFullString]. Use `MmNrcParser.tryParse` to get a
+  /// validated, structured value.
   static Nrc splitNrc(String nrcFullString) {
     var list = nrcFullString.split(RegExp(r"[/()]"));
     Nrc nrc = Nrc(
@@ -97,42 +118,15 @@ class MmNrc {
   }
 
   /// Get NRC States
-  static Future<List<StateDivision?>> states() async {
-    final String response = await rootBundle.loadString(Data.state);
-    Iterable data = await json.decode(response);
-    List<StateDivision> states = List<StateDivision>.from(
-        data.map((model) => StateDivision.fromMap(model)));
-    return states;
-  }
+  static Future<List<StateDivision?>> states() async =>
+      List<StateDivision?>.of(MmNrcData.states);
 
   /// Get NRC Townships
-  static Future<List<Township>> townships() async {
-    final String response = await rootBundle.loadString(Data.township);
-    Iterable data = await json.decode(response);
-
-    List<Township> township =
-        List<Township>.from(data.map((model) => Township.fromMap(model)));
-
-    return township;
-  }
+  static Future<List<Township>> townships() async =>
+      List<Township>.of(MmNrcData.townships);
 
   /// Get NRC Types
   ///
   /// Return Type objects list
-  static Future<List<Types>> types() async {
-    final String response = await rootBundle.loadString(Data.type);
-    Iterable data = await json.decode(response);
-    List<Types> type =
-        List<Types>.from(data.map((model) => Types.fromMap(model)));
-
-    return type;
-  }
-
-  // static String convertEnNrcToMMNrc() {
-  //   return '';
-  // }
-
-  // static String convertMmNrcToEnNrc() {
-  //   return '';
-  // }
+  static Future<List<Types>> types() async => List<Types>.of(MmNrcData.types);
 }

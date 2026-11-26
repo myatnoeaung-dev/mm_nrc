@@ -3,7 +3,7 @@ import 'dart:convert';
 class Name {
   final String en;
   final String mm;
-  Name({
+  const Name({
     required this.en,
     required this.mm,
   });
