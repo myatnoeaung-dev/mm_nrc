@@ -411,18 +411,18 @@ class _MmNrcFormFieldState extends State<MmNrcFormField> {
                 Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Expanded(flex: 2, child: state),
+                    Expanded(child: state),
                     gap,
-                    Expanded(flex: 3, child: township),
+                    Expanded(child: township),
                   ],
                 ),
                 gap,
                 Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Expanded(flex: 2, child: type),
+                    Expanded(child: type),
                     gap,
-                    Expanded(flex: 3, child: number),
+                    Expanded(child: number),
                   ],
                 ),
               ],

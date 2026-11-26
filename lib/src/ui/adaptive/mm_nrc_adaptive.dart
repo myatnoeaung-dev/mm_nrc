@@ -246,14 +246,29 @@ class _SelectableTileState extends State<SelectableTile> {
 
 /// Shows [builder] as a bottom sheet on compact widths and as a centered
 /// dialog on wider screens, in the design language of [style].
+///
+/// On compact widths the sheet takes 75% of the screen height when
+/// [fitContent] is false (for scrolling lists), or sizes to its content up
+/// to 90% when true.
 Future<T?> showMmNrcModal<T>({
   required BuildContext context,
   required MmNrcStyle style,
   required WidgetBuilder builder,
   double maxWidth = 480,
   double maxHeight = 640,
+  bool fitContent = false,
 }) {
   final compact = isCompactWidth(context);
+  Widget sheetBody(BuildContext context) {
+    final height = MediaQuery.sizeOf(context).height;
+    return fitContent
+        ? ConstrainedBox(
+            constraints: BoxConstraints(maxHeight: height * 0.9),
+            child: builder(context),
+          )
+        : SizedBox(height: height * 0.75, child: builder(context));
+  }
+
   Widget surface(BuildContext context) => ConstrainedBox(
     constraints: BoxConstraints(maxWidth: maxWidth, maxHeight: maxHeight),
     child: builder(context),
@@ -264,12 +279,7 @@ Future<T?> showMmNrcModal<T>({
         context: context,
         builder: (context) => SafeArea(
           top: false,
-          child: CupertinoPopupSurface(
-            child: SizedBox(
-              height: MediaQuery.sizeOf(context).height * 0.75,
-              child: builder(context),
-            ),
-          ),
+          child: CupertinoPopupSurface(child: sheetBody(context)),
         ),
       );
     }
@@ -295,10 +305,7 @@ Future<T?> showMmNrcModal<T>({
         padding: EdgeInsets.only(
           bottom: MediaQuery.viewInsetsOf(context).bottom,
         ),
-        child: SizedBox(
-          height: MediaQuery.sizeOf(context).height * 0.75,
-          child: builder(context),
-        ),
+        child: sheetBody(context),
       ),
     );
   }

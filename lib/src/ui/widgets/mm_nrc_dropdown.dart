@@ -284,7 +284,11 @@ class _MmNrcDropdownState<T> extends State<MmNrcDropdown<T>> {
         searchCallback: widget.showSearch ? _search : null,
         label: decoration.labelText == null
             ? null
-            : Text(decoration.labelText!),
+            : Text(
+                decoration.labelText!,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
         hintText: decoration.hintText,
         helperText: decoration.helperText,
         errorText: decoration.errorText,

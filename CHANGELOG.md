@@ -1,4 +1,7 @@
-## Unreleased
+## 0.1.0
+
+Adaptive widgets, a Flutter-free core API and a cleaned-up dataset. See
+the README ("Upgrading from 0.0.x") for migration notes on the breaking changes below.
 
 ### Breaking
 
@@ -45,6 +48,8 @@
   * `MmNrcDisplay` (compact/expanded, copy) and `MmNrcCard` (list/grid).
 * `MmNrcLocalizations` with English and Myanmar built in; custom labels by
   subclassing, other languages through a `LocalizationsDelegate`.
+* README rewritten with screenshots; every public API is documented
+  (`public_member_api_docs` is enforced).
 * The example app is now an adaptive widget showcase: live previews of
   every widget, Material/Cupertino side by side, light/dark, English/
   Myanmar, color, radius, density and state controls, and copyable code.
@@ -62,7 +67,16 @@
 * `MmNrc.getNrcTownshipsByStateCode` and `MmNrc.getNrcTownshipsByStateId`
   return only the first township. Use `MmNrcData.townshipsByStateCode` or
   `MmNrcData.townshipsOf`.
+* `StateCode.NAYPYITAW`: Naypyitaw townships use code 9 under Mandalay.
 
-## 0.0.1 - 23-Nov-2023
+## 0.0.3 - 2024-01-30
+
+* Updated the `StateCode` enum.
+
+## 0.0.2 - 2023-12-04
+
+* Formatting and documentation updates.
+
+## 0.0.1 - 2023-11-23
 
 * Initial experimentation

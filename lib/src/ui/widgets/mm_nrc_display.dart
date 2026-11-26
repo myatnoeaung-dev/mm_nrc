@@ -58,7 +58,7 @@ class MmNrcDisplay extends StatefulWidget {
   final TextStyle? style;
 
   /// Style for the names line in [MmNrcDisplayLayout.expanded], merged over
-  /// the inherited hint style.
+  /// the inherited label style.
   final TextStyle? secondaryStyle;
 
   /// Whether to show a button that copies the formatted NRC.
@@ -154,7 +154,7 @@ class _MmNrcDisplayState extends State<MmNrcDisplay> {
         Text(
           '${l10n.townshipName(value.township)}, '
           '${l10n.stateName(value.state)}',
-          style: style.hintStyle
+          style: style.labelStyle
               .copyWith(fontSize: style.errorStyle.fontSize)
               .merge(widget.secondaryStyle),
         ),

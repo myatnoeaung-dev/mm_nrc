@@ -79,6 +79,7 @@ class MmNrcPicker extends StatefulWidget {
       style: style,
       maxWidth: 520,
       maxHeight: 520,
+      fitContent: true,
       builder: (context) => MmNrcPicker(
         initialValue: initialValue,
         title: title,

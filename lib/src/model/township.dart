@@ -2,13 +2,27 @@ import 'dart:convert';
 
 import 'name.dart';
 
+/// A township and its NRC short code.
 class Township {
+  /// Unique id (UUID v4).
   final String id;
+
+  /// Upper-case English code, such as `HLAING`.
   final String code;
+
+  /// NRC short code.
   final Short short;
+
+  /// Display name.
   final Name name;
+
+  /// Id of the [StateDivision] this township belongs to.
   final String stateId;
+
+  /// NRC state number in ASCII digits, such as `12`.
   final String stateCode;
+
+  /// Creates a [Township].
   const Township({
     required this.id,
     required this.code,
@@ -18,6 +32,7 @@ class Township {
     required this.stateCode,
   });
 
+  /// Returns a copy with the given fields replaced.
   Township copyWith({
     String? id,
     String? code,
@@ -36,6 +51,7 @@ class Township {
     );
   }
 
+  /// Converts to a JSON-compatible map.
   Map<String, dynamic> toMap() {
     return <String, dynamic>{
       'id': id,
@@ -47,6 +63,7 @@ class Township {
     };
   }
 
+  /// Creates a [Township] from a map produced by `toMap`.
   factory Township.fromMap(Map<String, dynamic> map) {
     return Township(
       id: map['id'] as String,
@@ -58,8 +75,10 @@ class Township {
     );
   }
 
+  /// Encodes as a JSON string.
   String toJson() => json.encode(toMap());
 
+  /// Decodes a [Township] from a JSON string produced by `toJson`.
   factory Township.fromJson(String source) =>
       Township.fromMap(json.decode(source) as Map<String, dynamic>);
 
@@ -91,25 +110,37 @@ class Township {
   }
 }
 
+/// A township short code in English and Myanmar, such as `LAMANA`
+/// and `လမန`.
 class Short {
+  /// Short code in Latin letters.
   final String en;
+
+  /// Short code in Myanmar script.
   final String mm;
+
+  /// Creates a [Short].
   const Short({required this.en, required this.mm});
 
+  /// Returns a copy with the given fields replaced.
   Short copyWith({String? en, String? mm}) {
     return Short(en: en ?? this.en, mm: mm ?? this.mm);
   }
 
+  /// Converts to a JSON-compatible map.
   Map<String, dynamic> toMap() {
     return <String, dynamic>{'en': en, 'mm': mm};
   }
 
+  /// Creates a [Short] from a map produced by `toMap`.
   factory Short.fromMap(Map<String, dynamic> map) {
     return Short(en: map['en'] as String, mm: map['mm'] as String);
   }
 
+  /// Encodes as a JSON string.
   String toJson() => json.encode(toMap());
 
+  /// Decodes a [Short] from a JSON string produced by `toJson`.
   factory Short.fromJson(String source) =>
       Short.fromMap(json.decode(source) as Map<String, dynamic>);
 
@@ -126,54 +157,3 @@ class Short {
   @override
   int get hashCode => en.hashCode ^ mm.hashCode;
 }
-
-// class Name {
-//   final String en;
-//   final String mm;
-//   Name({
-//     required this.en,
-//     required this.mm,
-//   });
-
-//   Name copyWith({
-//     String? en,
-//     String? mm,
-//   }) {
-//     return Name(
-//       en: en ?? this.en,
-//       mm: mm ?? this.mm,
-//     );
-//   }
-
-//   Map<String, dynamic> toMap() {
-//     return <String, dynamic>{
-//       'en': en,
-//       'mm': mm,
-//     };
-//   }
-
-//   factory Name.fromMap(Map<String, dynamic> map) {
-//     return Name(
-//       en: map['en'] as String,
-//       mm: map['mm'] as String,
-//     );
-//   }
-
-//   String toJson() => json.encode(toMap());
-
-//   factory Name.fromJson(String source) =>
-//       Name.fromMap(json.decode(source) as Map<String, dynamic>);
-
-//   @override
-//   String toString() => 'Name(en: $en, mm: $mm)';
-
-//   @override
-//   bool operator ==(covariant Name other) {
-//     if (identical(this, other)) return true;
-
-//     return other.en == en && other.mm == mm;
-//   }
-
-//   @override
-//   int get hashCode => en.hashCode ^ mm.hashCode;
-// }

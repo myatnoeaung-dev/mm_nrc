@@ -10,22 +10,37 @@ void main() => runApp(const ShowcaseApp());
 
 /// Adaptive widget showcase for package:mm_nrc.
 class ShowcaseApp extends StatefulWidget {
-  const ShowcaseApp({super.key});
+  const ShowcaseApp({
+    super.key,
+    this.initialSettings = const ShowcaseSettings(),
+    this.themeOverride,
+  });
+
+  /// Settings the showcase starts with.
+  final ShowcaseSettings initialSettings;
+
+  /// Adjusts the generated light and dark themes (used for screenshots).
+  final ThemeData Function(ThemeData theme)? themeOverride;
 
   @override
   State<ShowcaseApp> createState() => _ShowcaseAppState();
 }
 
 class _ShowcaseAppState extends State<ShowcaseApp> {
-  ShowcaseSettings _settings = const ShowcaseSettings();
+  late ShowcaseSettings _settings = widget.initialSettings;
+
+  ThemeData _theme(Brightness brightness) {
+    final theme = _settings.theme(brightness);
+    return widget.themeOverride?.call(theme) ?? theme;
+  }
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'mm_nrc showcase',
       debugShowCheckedModeBanner: false,
-      theme: _settings.theme(Brightness.light),
-      darkTheme: _settings.theme(Brightness.dark),
+      theme: _theme(Brightness.light),
+      darkTheme: _theme(Brightness.dark),
       themeMode: _settings.themeMode,
       // The NRC theme wraps the whole app, so dialogs and sheets opened by
       // the widgets inherit it too.

@@ -35,9 +35,6 @@ jobs:
         working-directory: example
         run: flutter test
       - name: Publish dry run
-        # TODO(phase-6): remove continue-on-error once CHANGELOG.md covers the
-        # current version; the dry run exits 65 on any warning.
-        continue-on-error: true
         run: flutter pub publish --dry-run
 
   min-flutter:

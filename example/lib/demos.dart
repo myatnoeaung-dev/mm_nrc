@@ -453,7 +453,7 @@ class _CardDemoState extends State<_CardDemo> {
       children: [
         SegmentedButton<MmNrcCardLayout?>(
           segments: const [
-            ButtonSegment(value: null, label: Text('Responsive')),
+            ButtonSegment(value: null, label: Text('Auto')),
             ButtonSegment(value: MmNrcCardLayout.list, label: Text('List')),
             ButtonSegment(value: MmNrcCardLayout.grid, label: Text('Grid')),
           ],

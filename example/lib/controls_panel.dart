@@ -109,10 +109,19 @@ class ControlsPanel extends StatelessWidget {
           value: s.filled,
           onChanged: (v) => onChanged(s.copyWith(filled: v)),
         ),
-        segmented(
-          {for (final e in ShowcaseSettings.densities.entries) e.value: e.key},
-          s.density,
-          (v) => onChanged(s.copyWith(density: v)),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 4, 16, 0),
+          child: Wrap(
+            spacing: 8,
+            children: [
+              for (final e in ShowcaseSettings.densities.entries)
+                ChoiceChip(
+                  label: Text(e.key),
+                  selected: s.density == e.value,
+                  onSelected: (_) => onChanged(s.copyWith(density: e.value)),
+                ),
+            ],
+          ),
         ),
         section('State'),
         SwitchListTile(
