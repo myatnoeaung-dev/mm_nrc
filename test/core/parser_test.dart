@@ -79,11 +79,13 @@ void main() {
   test('MmNrcParser.parse throws FormatException naming the error', () {
     expect(
       () => MmNrcParser.parse('12/LAMANA(N)12'),
-      throwsA(isA<FormatException>().having(
-        (e) => e.message,
-        'message',
-        contains('invalidNumber'),
-      )),
+      throwsA(
+        isA<FormatException>().having(
+          (e) => e.message,
+          'message',
+          contains('invalidNumber'),
+        ),
+      ),
     );
   });
 

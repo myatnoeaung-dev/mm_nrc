@@ -26,13 +26,20 @@
 * `MmNrcLocale` enum.
 * `Name` is now exported.
 * All models have `const` constructors.
+* New UI entry point `package:mm_nrc/mm_nrc_ui.dart` (re-exports the core
+  library). `package:mm_nrc/mm_nrc.dart` stays free of Flutter imports.
+* Adaptive theming: `MmNrcPlatform` (auto / material / cupertino),
+  `MmNrcThemeData` (also usable as a `ThemeData` extension), `MmNrcTheme`
+  with `MmNrcTheme.merge`, and `MmNrcStyle`, which resolves widget,
+  `MmNrcTheme`, extension and app-theme values in that order.
 
 ### Changed
 
 * Data is compiled into the package instead of loaded with `rootBundle`.
   The `MmNrc` methods keep their signatures and behavior but no longer need
   a Flutter binding. The JSON files remain in `assets/jsons/`.
-* Raised the minimum Flutter version to 3.16.0.
+* Requires Flutter 3.32.0 / Dart 3.8 or later (was Flutter 1.17 / Dart 3.2,
+  which the package could not actually build with). CI tests the minimum.
 
 ### Deprecated
 

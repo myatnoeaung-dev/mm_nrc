@@ -40,6 +40,22 @@ jobs:
         continue-on-error: true
         run: flutter pub publish --dry-run
 
+  min-flutter:
+    name: Minimum Flutter (3.32.0)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          # Keep in sync with environment.flutter in pubspec.yaml.
+          flutter-version: '3.32.0'
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Analyze library
+        run: flutter analyze --no-fatal-infos lib test
+      - run: flutter test
+
   build:
     name: Build example (${{ matrix.target }})
     needs: analyze-and-test

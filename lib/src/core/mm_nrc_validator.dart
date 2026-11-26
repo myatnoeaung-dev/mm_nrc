@@ -22,7 +22,8 @@ abstract final class MmNrcValidator {
     final cleaned = number == null ? '' : MmNrcNormalizer.clean(number);
     if (cleaned.isEmpty) return MmNrcValidationError.empty;
     final digits = MmNrcNormalizer.toEnglishDigits(cleaned);
-    final valid = digits.length == MmNrcParser.numberLength &&
+    final valid =
+        digits.length == MmNrcParser.numberLength &&
         RegExp(r'^[0-9]+$').hasMatch(digits);
     return valid ? null : MmNrcValidationError.invalidNumber;
   }

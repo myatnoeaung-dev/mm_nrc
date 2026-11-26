@@ -73,20 +73,23 @@ class MyHomePage extends StatelessWidget {
           print('check nrc ${MmNrc.checkValid(enNrcString: '12/ad(N)222015')}');
 
           ///Get state by state code
-          StateDivision? state =
-              await MmNrc.getStateByStateCode(stateCode: StateCode.YANGON.code);
+          StateDivision? state = await MmNrc.getStateByStateCode(
+            stateCode: StateCode.YANGON.code,
+          );
           print('State Code : ${state?.code}');
           print('State Name : ${state?.name.en}');
 
           ///Get Township with stateCode
-          Township township =
-              await MmNrc.getNrcTownshipsByStateCode(stateCode: nrc.stateCode);
+          Township township = await MmNrc.getNrcTownshipsByStateCode(
+            stateCode: nrc.stateCode,
+          );
           print('Township EnName : ${township.name.en}');
           print('Township MmName : ${township.name.mm}');
 
           ///Get Township with township shortcode
           Township township1 = await MmNrc.getNrcTownshipsByShortCode(
-              shortCode: nrc.townshipCode);
+            shortCode: nrc.townshipCode,
+          );
           print('Township EnName : ${township1.name.en}');
           print('Township MmName : ${township1.name.mm}');
 

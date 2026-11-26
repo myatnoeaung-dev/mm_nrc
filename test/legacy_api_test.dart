@@ -33,31 +33,42 @@ void main() {
 
   test('splitNrc splits without validating', () {
     final nrc = MmNrc.splitNrc('12/YABANA(နိုင်)222015');
-    expect([nrc.stateCode, nrc.townshipCode, nrc.nrcType, nrc.nrcNo],
-        ['12', 'YABANA', 'နိုင်', '222015']);
+    expect(
+      [nrc.stateCode, nrc.townshipCode, nrc.nrcType, nrc.nrcNo],
+      ['12', 'YABANA', 'နိုင်', '222015'],
+    );
     expect(() => MmNrc.splitNrc('bad'), throwsRangeError);
   });
 
   test('getStateByStateCode', () async {
-    final state =
-        await MmNrc.getStateByStateCode(stateCode: StateCode.YANGON.code);
+    final state = await MmNrc.getStateByStateCode(
+      stateCode: StateCode.YANGON.code,
+    );
     expect(state?.code, 'YANGON');
     expect((await MmNrc.getStateByStateCode(stateCode: '၁၂'))?.code, 'YANGON');
     expect(() => MmNrc.getStateByStateCode(stateCode: '99'), throwsStateError);
   });
 
-  test('township lookups return the first match and throw when missing',
-      () async {
-    final byShort = await MmNrc.getNrcTownshipsByShortCode(shortCode: 'LAMANA');
-    expect(byShort.short.en, 'LAMANA');
-    final byState = await MmNrc.getNrcTownshipsByStateCode(stateCode: '12');
-    expect(byState, MmNrcData.townshipsByStateCode('12').first);
-    final yangon = MmNrcData.stateByNumber('12')!;
-    final byStateId = await MmNrc.getNrcTownshipsByStateId(stateId: yangon.id);
-    expect(byStateId, MmNrcData.townshipsOf(yangon).first);
-    expect(() => MmNrc.getNrcTownshipsByShortCode(shortCode: 'NOPE'),
-        throwsStateError);
-  });
+  test(
+    'township lookups return the first match and throw when missing',
+    () async {
+      final byShort = await MmNrc.getNrcTownshipsByShortCode(
+        shortCode: 'LAMANA',
+      );
+      expect(byShort.short.en, 'LAMANA');
+      final byState = await MmNrc.getNrcTownshipsByStateCode(stateCode: '12');
+      expect(byState, MmNrcData.townshipsByStateCode('12').first);
+      final yangon = MmNrcData.stateByNumber('12')!;
+      final byStateId = await MmNrc.getNrcTownshipsByStateId(
+        stateId: yangon.id,
+      );
+      expect(byStateId, MmNrcData.townshipsOf(yangon).first);
+      expect(
+        () => MmNrc.getNrcTownshipsByShortCode(shortCode: 'NOPE'),
+        throwsStateError,
+      );
+    },
+  );
 
   test('type lookups', () async {
     final n = await MmNrc.getNrcTypeByName(nrcType: 'N');
@@ -69,8 +80,12 @@ void main() {
 
   test('models have const constructors', () {
     const name = Name(en: 'A', mm: 'က');
-    const nrc =
-        Nrc(stateCode: '1', townshipCode: 'A', nrcType: 'N', nrcNo: '1');
+    const nrc = Nrc(
+      stateCode: '1',
+      townshipCode: 'A',
+      nrcType: 'N',
+      nrcNo: '1',
+    );
     expect(name.en, 'A');
     expect(nrc.nrcNo, '1');
   });

@@ -1,0 +1,16 @@
+/// Adaptive Flutter widgets for Myanmar NRC input and display.
+///
+/// Re-exports the core library (`package:mm_nrc/mm_nrc.dart`), so one
+/// import gives both the widgets and the NRC utilities.
+///
+/// Widgets render Material 3 or Cupertino according to [MmNrcPlatform],
+/// and inherit colors, text styles and shapes from the app theme. Customize
+/// them app-wide with [MmNrcTheme] or a `ThemeData` extension
+/// ([MmNrcThemeData]), or per widget.
+library;
+
+export 'mm_nrc.dart';
+export 'src/ui/theme/mm_nrc_platform.dart';
+export 'src/ui/theme/mm_nrc_style.dart';
+export 'src/ui/theme/mm_nrc_theme.dart';
+export 'src/ui/theme/mm_nrc_theme_data.dart';

@@ -5,26 +5,14 @@ import 'name.dart';
 class Types {
   final String id;
   final Name name;
-  const Types({
-    required this.id,
-    required this.name,
-  });
+  const Types({required this.id, required this.name});
 
-  Types copyWith({
-    String? id,
-    Name? name,
-  }) {
-    return Types(
-      id: id ?? this.id,
-      name: name ?? this.name,
-    );
+  Types copyWith({String? id, Name? name}) {
+    return Types(id: id ?? this.id, name: name ?? this.name);
   }
 
   Map<String, dynamic> toMap() {
-    return <String, dynamic>{
-      'id': id,
-      'name': name.toMap(),
-    };
+    return <String, dynamic>{'id': id, 'name': name.toMap()};
   }
 
   factory Types.fromMap(Map<String, dynamic> map) {

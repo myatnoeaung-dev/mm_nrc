@@ -17,8 +17,10 @@ enum StateCode {
   YANGON('12', 'YANGON'),
   SHAN('13', 'SHAN'),
   AYEYAWADY('14', 'AYEYAWADY'),
-  @Deprecated('Naypyitaw townships use state code 9 and are listed under '
-      'MANDALAY. No state in the dataset has code 15.')
+  @Deprecated(
+    'Naypyitaw townships use state code 9 and are listed under '
+    'MANDALAY. No state in the dataset has code 15.',
+  )
   NAYPYITAW('15', 'NAYPYITAW');
 
   /// Represent for state code.

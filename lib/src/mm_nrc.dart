@@ -32,11 +32,14 @@ class MmNrc {
   /// Return Township that related with input township short code `LAMANA,YAKANA...`,
   ///
   /// Throws a [StateError] if no township matches.
-  static Future<Township> getNrcTownshipsByShortCode(
-      {required String shortCode}) async {
+  static Future<Township> getNrcTownshipsByShortCode({
+    required String shortCode,
+  }) async {
     List<Township> townshipList = await townships();
-    Township township = townshipList.firstWhere((element) =>
-        (element.short.en == shortCode || element.short.mm == shortCode));
+    Township township = townshipList.firstWhere(
+      (element) =>
+          (element.short.en == shortCode || element.short.mm == shortCode),
+    );
     return township;
   }
 
@@ -45,13 +48,17 @@ class MmNrc {
   /// Return Township that related with input state code `1,2,3,4..`,
   ///
   /// Despite the name, this returns only the first matching township.
-  @Deprecated('Returns only the first township. '
-      'Use MmNrcData.townshipsByStateCode for all of them.')
-  static Future<Township> getNrcTownshipsByStateCode(
-      {required String stateCode}) async {
+  @Deprecated(
+    'Returns only the first township. '
+    'Use MmNrcData.townshipsByStateCode for all of them.',
+  )
+  static Future<Township> getNrcTownshipsByStateCode({
+    required String stateCode,
+  }) async {
     List<Township> townshipList = await townships();
-    Township township =
-        townshipList.firstWhere((element) => element.stateCode == stateCode);
+    Township township = townshipList.firstWhere(
+      (element) => element.stateCode == stateCode,
+    );
     return township;
   }
 
@@ -60,13 +67,17 @@ class MmNrc {
   /// Return Township that related with input state id,
   ///
   /// Despite the name, this returns only the first matching township.
-  @Deprecated('Returns only the first township. '
-      'Use MmNrcData.townshipsOf for all of them.')
-  static Future<Township> getNrcTownshipsByStateId(
-      {required String stateId}) async {
+  @Deprecated(
+    'Returns only the first township. '
+    'Use MmNrcData.townshipsOf for all of them.',
+  )
+  static Future<Township> getNrcTownshipsByStateId({
+    required String stateId,
+  }) async {
     List<Township> townshipList = await townships();
-    Township township =
-        townshipList.firstWhere((element) => element.stateId == stateId);
+    Township township = townshipList.firstWhere(
+      (element) => element.stateId == stateId,
+    );
     return township;
   }
 
@@ -84,14 +95,16 @@ class MmNrc {
   /// Return Type that related with type name `N,E,S,T,P,Y`
   static Future<Types> getNrcTypeByName({required String nrcType}) async {
     List<Types> typesList = await types();
-    Types type = typesList.firstWhere((element) =>
-        (element.name.en == nrcType || element.name.mm == nrcType));
+    Types type = typesList.firstWhere(
+      (element) => (element.name.en == nrcType || element.name.mm == nrcType),
+    );
     return type;
   }
 
   /// Get NRC State by state code
-  static Future<StateDivision?> getStateByStateCode(
-      {required String stateCode}) async {
+  static Future<StateDivision?> getStateByStateCode({
+    required String stateCode,
+  }) async {
     List<StateDivision?> stateList = await states();
 
     StateDivision? state = stateList.firstWhere(
@@ -110,10 +123,11 @@ class MmNrc {
   static Nrc splitNrc(String nrcFullString) {
     var list = nrcFullString.split(RegExp(r"[/()]"));
     Nrc nrc = Nrc(
-        stateCode: list[0],
-        townshipCode: list[1],
-        nrcType: list[2],
-        nrcNo: list[3]);
+      stateCode: list[0],
+      townshipCode: list[1],
+      nrcType: list[2],
+      nrcNo: list[3],
+    );
     return nrc;
   }
 

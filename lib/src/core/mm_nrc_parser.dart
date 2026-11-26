@@ -91,12 +91,7 @@ abstract final class MmNrcParser {
       return const MmNrcParseResult._(null, MmNrcValidationError.unknownState);
     }
     return MmNrcParseResult._(
-      MmNrcValue(
-        state: state,
-        township: township,
-        type: type,
-        number: number,
-      ),
+      MmNrcValue(state: state, township: township, type: type, number: number),
       null,
     );
   }

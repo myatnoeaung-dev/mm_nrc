@@ -94,33 +94,18 @@ class Township {
 class Short {
   final String en;
   final String mm;
-  const Short({
-    required this.en,
-    required this.mm,
-  });
+  const Short({required this.en, required this.mm});
 
-  Short copyWith({
-    String? en,
-    String? mm,
-  }) {
-    return Short(
-      en: en ?? this.en,
-      mm: mm ?? this.mm,
-    );
+  Short copyWith({String? en, String? mm}) {
+    return Short(en: en ?? this.en, mm: mm ?? this.mm);
   }
 
   Map<String, dynamic> toMap() {
-    return <String, dynamic>{
-      'en': en,
-      'mm': mm,
-    };
+    return <String, dynamic>{'en': en, 'mm': mm};
   }
 
   factory Short.fromMap(Map<String, dynamic> map) {
-    return Short(
-      en: map['en'] as String,
-      mm: map['mm'] as String,
-    );
+    return Short(en: map['en'] as String, mm: map['mm'] as String);
   }
 
   String toJson() => json.encode(toMap());

@@ -70,11 +70,10 @@ abstract final class MmNrcData {
   ///
   /// Accepts ASCII or Myanmar digits.
   static List<Township> townshipsByStateCode(String stateCode) {
-    final code =
-        MmNrcNormalizer.toEnglishDigits(MmNrcNormalizer.clean(stateCode));
-    return List.unmodifiable(
-      kMmNrcTownships.where((t) => t.stateCode == code),
+    final code = MmNrcNormalizer.toEnglishDigits(
+      MmNrcNormalizer.clean(stateCode),
     );
+    return List.unmodifiable(kMmNrcTownships.where((t) => t.stateCode == code));
   }
 
   /// Townships matching an NRC state code and township short code.

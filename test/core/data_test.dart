@@ -36,8 +36,14 @@ void main() {
         MmNrcData.states.map((s) => s.number.en),
         List.generate(14, (i) => '${i + 1}'),
       );
-      expect(MmNrcData.types.map((t) => t.name.en),
-          ['N', 'E', 'P', 'T', 'Y', 'S']);
+      expect(MmNrcData.types.map((t) => t.name.en), [
+        'N',
+        'E',
+        'P',
+        'T',
+        'Y',
+        'S',
+      ]);
     });
 
     test('every id is a unique UUID v4', () {
@@ -65,8 +71,10 @@ void main() {
     });
 
     test('lists are unmodifiable', () {
-      expect(() => MmNrcData.states.add(MmNrcData.states.first),
-          throwsUnsupportedError);
+      expect(
+        () => MmNrcData.states.add(MmNrcData.states.first),
+        throwsUnsupportedError,
+      );
       expect(
         () => MmNrcData.townshipsByStateCode('12').clear(),
         throwsUnsupportedError,
@@ -100,10 +108,10 @@ void main() {
 
     test('findTownships matches English, Myanmar and ၀/ဝ variants', () {
       expect(
-        MmNrcData.findTownships(stateCode: '12', short: 'lamana')
-            .single
-            .name
-            .en,
+        MmNrcData.findTownships(
+          stateCode: '12',
+          short: 'lamana',
+        ).single.name.en,
         'HLAING',
       );
       expect(

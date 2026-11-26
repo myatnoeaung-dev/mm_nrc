@@ -75,33 +75,18 @@ class StateDivision {
 class Number {
   final String en;
   final String mm;
-  const Number({
-    required this.en,
-    required this.mm,
-  });
+  const Number({required this.en, required this.mm});
 
-  Number copyWith({
-    String? en,
-    String? mm,
-  }) {
-    return Number(
-      en: en ?? this.en,
-      mm: mm ?? this.mm,
-    );
+  Number copyWith({String? en, String? mm}) {
+    return Number(en: en ?? this.en, mm: mm ?? this.mm);
   }
 
   Map<String, dynamic> toMap() {
-    return <String, dynamic>{
-      'en': en,
-      'mm': mm,
-    };
+    return <String, dynamic>{'en': en, 'mm': mm};
   }
 
   factory Number.fromMap(Map<String, dynamic> map) {
-    return Number(
-      en: map['en'] as String,
-      mm: map['mm'] as String,
-    );
+    return Number(en: map['en'] as String, mm: map['mm'] as String);
   }
 
   String toJson() => json.encode(toMap());

@@ -23,7 +23,8 @@ void main() {
     variable: 'kMmNrcStates',
     type: 'StateDivision',
     import: 'state.dart',
-    entry: (m) => 'StateDivision('
+    entry: (m) =>
+        'StateDivision('
         'id: ${_s(m['id'])}, '
         'code: ${_s(m['code'])}, '
         'number: Number(en: ${_s(m['number']['en'])}, mm: ${_s(m['number']['mm'])}), '
@@ -36,7 +37,8 @@ void main() {
     variable: 'kMmNrcTownships',
     type: 'Township',
     import: 'township.dart',
-    entry: (m) => 'Township('
+    entry: (m) =>
+        'Township('
         'id: ${_s(m['id'])}, '
         'code: ${_s(m['code'])}, '
         'short: Short(en: ${_s(m['short']['en'])}, mm: ${_s(m['short']['mm'])}), '
@@ -51,7 +53,8 @@ void main() {
     variable: 'kMmNrcTypes',
     type: 'Types',
     import: 'type.dart',
-    entry: (m) => 'Types('
+    entry: (m) =>
+        'Types('
         'id: ${_s(m['id'])}, '
         'name: Name(en: ${_s(m['name']['en'])}, mm: ${_s(m['name']['mm'])}))',
     extraImports: ['name.dart'],
@@ -67,9 +70,9 @@ void _generate({
   required String Function(dynamic map) entry,
   List<String> extraImports = const [],
 }) {
-  final data = jsonDecode(
-    File('assets/jsons/$source.json').readAsStringSync(),
-  ) as List<dynamic>;
+  final data =
+      jsonDecode(File('assets/jsons/$source.json').readAsStringSync())
+          as List<dynamic>;
   final imports = [...extraImports, import]
     ..sort()
     ..removeWhere((e) => e.isEmpty);
@@ -78,8 +81,10 @@ void _generate({
     ..writeln()
     ..writeAll(imports.map((i) => "import '../../model/$i';\n"))
     ..writeln()
-    ..writeln('/// All [$type] entries from `assets/jsons/$source.json`, '
-        'in file order.')
+    ..writeln(
+      '/// All [$type] entries from `assets/jsons/$source.json`, '
+      'in file order.',
+    )
     ..writeln('const List<$type> $variable = [');
   for (final item in data) {
     buffer.writeln('  ${entry(item)},');

@@ -3,33 +3,18 @@ import 'dart:convert';
 class Name {
   final String en;
   final String mm;
-  const Name({
-    required this.en,
-    required this.mm,
-  });
+  const Name({required this.en, required this.mm});
 
-  Name copyWith({
-    String? en,
-    String? mm,
-  }) {
-    return Name(
-      en: en ?? this.en,
-      mm: mm ?? this.mm,
-    );
+  Name copyWith({String? en, String? mm}) {
+    return Name(en: en ?? this.en, mm: mm ?? this.mm);
   }
 
   Map<String, dynamic> toMap() {
-    return <String, dynamic>{
-      'en': en,
-      'mm': mm,
-    };
+    return <String, dynamic>{'en': en, 'mm': mm};
   }
 
   factory Name.fromMap(Map<String, dynamic> map) {
-    return Name(
-      en: map['en'] as String,
-      mm: map['mm'] as String,
-    );
+    return Name(en: map['en'] as String, mm: map['mm'] as String);
   }
 
   String toJson() => json.encode(toMap());

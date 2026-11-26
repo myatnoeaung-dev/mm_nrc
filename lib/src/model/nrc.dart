@@ -5,9 +5,10 @@ class Nrc {
   final String nrcType;
   final String nrcNo;
 
-  const Nrc(
-      {required this.stateCode,
-      required this.townshipCode,
-      required this.nrcType,
-      required this.nrcNo});
+  const Nrc({
+    required this.stateCode,
+    required this.townshipCode,
+    required this.nrcType,
+    required this.nrcNo,
+  });
 }

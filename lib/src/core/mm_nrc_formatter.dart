@@ -31,6 +31,6 @@ abstract final class MmNrcFormatter {
   /// The digit converter for [locale].
   static String Function(String) digits(MmNrcLocale locale) =>
       locale == MmNrcLocale.english
-          ? MmNrcNormalizer.toEnglishDigits
-          : MmNrcNormalizer.toMyanmarDigits;
+      ? MmNrcNormalizer.toEnglishDigits
+      : MmNrcNormalizer.toMyanmarDigits;
 }

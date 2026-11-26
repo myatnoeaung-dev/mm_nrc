@@ -4,8 +4,8 @@ version: 0.0.3
 homepage: https://github.com/myatnoeaung-dev/mm_nrc.git
 
 environment:
-  sdk: '>=3.2.0 <4.0.0'
-  flutter: ">=3.16.0"
+  sdk: '>=3.8.0 <4.0.0'
+  flutter: ">=3.32.0"
 
 dependencies:
   flutter:
